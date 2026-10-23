@@ -1,0 +1,18 @@
+## macOS finder metadata
+**/.DS_Store
+
+## disabled parts of configuration
+**/disabled/
+
+## nix builds & caching
+.direnv
+result
+result-*
+
+## KiCad local-session artifacts and the source archive's embedded history repository
+**/*.kicad_prl
+**/*.kicad_pro.lck
+hardware/BCR2OMR Mega2560 Circuit/.history/
+
+## git pre-commit hooks (handled via cachix/git-hooks)
+.pre-commit-config.yaml
