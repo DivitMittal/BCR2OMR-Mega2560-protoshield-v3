@@ -14,7 +14,7 @@ in {
   }: {
     devshells.default = {
       devshell = rec {
-        name = "{project-name}";
+        name = "BCR2OMR-Mega2560";
         motd = "{202}Welcome to {91}${name} {202}devshell!{reset} \n $(menu)";
         startup = {
           git-hooks.text = ''
@@ -28,6 +28,8 @@ in {
             ## Nix
             nixd
             alejandra
+            ## Electronics design: KiCad GUI and kicad-cli (ERC/DRC, plot, export)
+            kicad
             ;
           ## AI context
           apm = customLib.mkUvxBin pkgs "apm" "--from apm-cli apm";
