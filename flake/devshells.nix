@@ -29,8 +29,6 @@ in {
             nixd
             alejandra
             ## Source and structured-file inspection
-            git
-            neovim
             jq
             ripgrep
             ## Electronics design: KiCad GUI and kicad-cli (ERC/DRC, plot, export)
