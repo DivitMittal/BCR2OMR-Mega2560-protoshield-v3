@@ -1,7 +1,27 @@
-{inputs, ...}: {
+{inputs, ...}: let
+  circuitDir = ../. + "/hardware/BCR2OMR Mega2560 Circuit";
+  schematic = circuitDir + "/BCR2OMR Mega2560 Circuit.kicad_sch";
+  board = circuitDir + "/BCR2OMR Mega2560 Circuit.kicad_pcb";
+in {
   imports = [inputs.git-hooks.flakeModule];
 
   perSystem = {pkgs, ...}: {
+    checks.kicad-integrity = pkgs.runCommand "kicad-integrity" {
+      nativeBuildInputs = [pkgs.kicad];
+    } ''
+      export HOME="$TMPDIR/home"
+      mkdir -p "$HOME" "$out"
+
+      # Do not pass --exit-code-violations yet: the imported board has no routing.
+      # This check establishes that KiCad can parse both artifacts and emit its
+      # authoritative ERC/DRC reports without hiding any reported violations.
+      kicad-cli sch erc --format json --output "$out/schematic-erc.json" "${schematic}"
+      kicad-cli pcb drc --format json --output "$out/board-drc.json" "${board}"
+
+      test -s "$out/schematic-erc.json"
+      test -s "$out/board-drc.json"
+    '';
+
     pre-commit = {
       check.enable = true;
 
