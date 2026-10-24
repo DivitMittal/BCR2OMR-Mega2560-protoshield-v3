@@ -1,5 +1,8 @@
 # ProtoShield V3 draft audit
 
+> Historical audit of the former 192-pad sketch. The replacement reconstruction,
+> current counts and remaining physical checks are in `protoshield-v3-model.md`.
+
 The earlier handoff overstated progress. The substrate model is incomplete.
 The current 192-pad footprint is a diagnostic sketch, not a verified KS0005
 hole map, and must not guide physical placement or wiring.
