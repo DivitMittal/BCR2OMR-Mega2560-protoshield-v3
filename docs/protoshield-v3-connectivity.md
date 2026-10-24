@@ -21,7 +21,10 @@ The built-in power indicator and D13 indicator are documented functions.
 Resistor values, LED polarity/terminal coordinates, and hidden copper paths
 remain unresolved. There are no invented LED or reset solder-pad nets.
 
-The manufacturer's KS-PINOUT explicitly gives the chip connection sequence:
+The manufacturer's KS-PINOUT gives the chip connection sequence. The following
+association with our row/column IDs is a candidate interpretation, not a
+trace-verified join; these groups are in `inferred_groups` and queries remain
+`unknown` until continuity establishes the exact breakout holes:
 
 | SMD pin(s) | Through-hole fanout |
 | --- | --- |
@@ -39,7 +42,7 @@ Queries:
 ```powershell
 python tools/query_protoshield.py H_R12_C07
 python tools/query_protoshield.py H_R03_C01 SMD_27
-# -> documented_connected, with manufacturer source evidence
+# -> unknown, with the candidate fanout interpretation listed as evidence
 python tools/query_protoshield.py H_R05_C10 H_R05_C11
 # -> unknown, not isolated
 python tools/query_protoshield.py F_D07 M_D07

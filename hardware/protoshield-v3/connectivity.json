@@ -661,258 +661,6 @@
       ],
       "state": "documented_connected",
       "evidence": "KS-PINOUT signal labels; continuity not measured"
-    },
-    {
-      "id": "FANOUT_01",
-      "members": [
-        "SMD_01",
-        "H_R11_C01"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_02",
-      "members": [
-        "SMD_02",
-        "H_R12_C01"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_03",
-      "members": [
-        "SMD_03",
-        "H_R11_C02"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_04",
-      "members": [
-        "SMD_04",
-        "H_R12_C02"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_05",
-      "members": [
-        "SMD_05",
-        "H_R11_C03"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_06",
-      "members": [
-        "SMD_06",
-        "H_R12_C03"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_07",
-      "members": [
-        "SMD_07",
-        "H_R11_C04"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_08",
-      "members": [
-        "SMD_08",
-        "H_R12_C04"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_09",
-      "members": [
-        "SMD_09",
-        "H_R11_C05"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_10",
-      "members": [
-        "SMD_10",
-        "H_R12_C05"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_11",
-      "members": [
-        "SMD_11",
-        "H_R11_C06"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_12",
-      "members": [
-        "SMD_12",
-        "H_R12_C06"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_13",
-      "members": [
-        "SMD_13",
-        "H_R11_C07"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_14",
-      "members": [
-        "SMD_14",
-        "H_R12_C07"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_15",
-      "members": [
-        "SMD_15",
-        "H_R03_C07"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_16",
-      "members": [
-        "SMD_16",
-        "H_R04_C07"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_17",
-      "members": [
-        "SMD_17",
-        "H_R03_C06"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_18",
-      "members": [
-        "SMD_18",
-        "H_R04_C06"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_19",
-      "members": [
-        "SMD_19",
-        "H_R03_C05"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_20",
-      "members": [
-        "SMD_20",
-        "H_R04_C05"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_21",
-      "members": [
-        "SMD_21",
-        "H_R03_C04"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_22",
-      "members": [
-        "SMD_22",
-        "H_R04_C04"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_23",
-      "members": [
-        "SMD_23",
-        "H_R03_C03"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_24",
-      "members": [
-        "SMD_24",
-        "H_R04_C03"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_25",
-      "members": [
-        "SMD_25",
-        "H_R03_C02"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_26",
-      "members": [
-        "SMD_26",
-        "H_R04_C02"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_27",
-      "members": [
-        "SMD_27",
-        "H_R03_C01"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
-    },
-    {
-      "id": "FANOUT_28",
-      "members": [
-        "SMD_28",
-        "H_R04_C01"
-      ],
-      "state": "documented_connected",
-      "evidence": "KS-PINOUT chip connection sequence"
     }
   ],
   "inferred_groups": [
@@ -1329,6 +1077,258 @@
       ],
       "state": "inferred_connected",
       "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "FANOUT_01",
+      "members": [
+        "SMD_01",
+        "H_R11_C01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_02",
+      "members": [
+        "SMD_02",
+        "H_R12_C01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_03",
+      "members": [
+        "SMD_03",
+        "H_R11_C02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_04",
+      "members": [
+        "SMD_04",
+        "H_R12_C02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_05",
+      "members": [
+        "SMD_05",
+        "H_R11_C03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_06",
+      "members": [
+        "SMD_06",
+        "H_R12_C03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_07",
+      "members": [
+        "SMD_07",
+        "H_R11_C04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_08",
+      "members": [
+        "SMD_08",
+        "H_R12_C04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_09",
+      "members": [
+        "SMD_09",
+        "H_R11_C05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_10",
+      "members": [
+        "SMD_10",
+        "H_R12_C05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_11",
+      "members": [
+        "SMD_11",
+        "H_R11_C06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_12",
+      "members": [
+        "SMD_12",
+        "H_R12_C06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_13",
+      "members": [
+        "SMD_13",
+        "H_R11_C07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_14",
+      "members": [
+        "SMD_14",
+        "H_R12_C07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_15",
+      "members": [
+        "SMD_15",
+        "H_R03_C07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_16",
+      "members": [
+        "SMD_16",
+        "H_R04_C07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_17",
+      "members": [
+        "SMD_17",
+        "H_R03_C06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_18",
+      "members": [
+        "SMD_18",
+        "H_R04_C06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_19",
+      "members": [
+        "SMD_19",
+        "H_R03_C05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_20",
+      "members": [
+        "SMD_20",
+        "H_R04_C05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_21",
+      "members": [
+        "SMD_21",
+        "H_R03_C04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_22",
+      "members": [
+        "SMD_22",
+        "H_R04_C04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_23",
+      "members": [
+        "SMD_23",
+        "H_R03_C03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_24",
+      "members": [
+        "SMD_24",
+        "H_R04_C03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_25",
+      "members": [
+        "SMD_25",
+        "H_R03_C02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_26",
+      "members": [
+        "SMD_26",
+        "H_R04_C02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_27",
+      "members": [
+        "SMD_27",
+        "H_R03_C01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
+    },
+    {
+      "id": "FANOUT_28",
+      "members": [
+        "SMD_28",
+        "H_R04_C01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"
     }
   ],
   "group_state_definition": "documented intended connection; not physically continuity verified",
