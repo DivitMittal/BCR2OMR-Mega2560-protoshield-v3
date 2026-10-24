@@ -1,0 +1,589 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -18 125 80" width="1500" height="960">
+<rect x="-10" y="-18" width="125" height="80" fill="white"/>
+<g font-family="sans-serif" fill="#263238">
+<text x="-4" y="-14" font-size="2.4">KS0005 Mega ProtoShield V3 — component side</text>
+<text x="-4" y="-11" font-size="1.25">Reference reconstruction • 106 × 56 mm nominal • verify before assembly</text>
+<polygon points="-4.1,-8.6 98.4,-8.6 98.4,41.4 101.9,43.9 101.9,47.4 -4.1,47.4" fill="#f2f7f2" stroke="#283c30" stroke-width="0.2"/>
+<rect x="14" y="-8.3" width="68" height="7.500000000000001" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>connector bodies; conservative envelope</title></rect>
+<text x="48.0" y="-4.550000000000001" text-anchor="middle" font-size="0.85">UPPER_HEADERS</text>
+<rect x="24" y="38.5" width="63" height="8.700000000000003" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>connector bodies; conservative envelope</title></rect>
+<text x="55.5" y="42.85" text-anchor="middle" font-size="0.85">LOWER_HEADERS</text>
+<rect x="85" y="-8.2" width="11" height="51.2" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>Mega contacts and breakout access</title></rect>
+<text x="90.5" y="17.4" text-anchor="middle" font-size="0.85">RIGHT_HEADERS</text>
+<rect x="-4" y="-8.2" width="8.5" height="6.999999999999999" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>ICSP body; conservative envelope</title></rect>
+<text x="0.25" y="-4.699999999999999" text-anchor="middle" font-size="0.85">ICSP_BODY</text>
+<rect x="12" y="36" width="12" height="11.200000000000003" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>reset button and solder access</title></rect>
+<text x="18.0" y="41.6" text-anchor="middle" font-size="0.85">RESET_BODY</text>
+<rect x="-3" y="36" width="13" height="11.200000000000003" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>power/D13 LEDs and supporting SMD components</title></rect>
+<text x="3.5" y="41.6" text-anchor="middle" font-size="0.85">LED_SUPPORT</text>
+<rect x="-1" y="10.5" width="20" height="14.5" fill="#ffddd3" fill-opacity="0.6" stroke="#a95837" stroke-width="0.15" stroke-dasharray="0.7 0.4"><title>SMD area; reserve until explicitly used</title></rect>
+<text x="9.0" y="17.75" text-anchor="middle" font-size="0.85">SMD28_RESERVED</text>
+<circle cx="0.0" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C01: (0.0, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C02: (2.54, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C03: (5.08, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C04: (7.62, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C05: (10.16, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="0.0" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R01_C06: (12.7, 0.0) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C01: (0.0, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C02: (2.54, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C03: (5.08, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C04: (7.62, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C05: (10.16, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="2.54" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R02_C06: (12.7, 2.54) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C01: (0.0, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C02: (2.54, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C03: (5.08, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C04: (7.62, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C05: (10.16, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C06: (12.7, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="15.24" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C07: (15.24, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="17.78" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C08: (17.78, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C09: (20.32, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C10: (22.86, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C11: (25.4, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C12: (27.94, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C13: (30.48, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C14: (33.02, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C15: (35.56, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C16: (38.1, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C17: (40.64, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C18: (43.18, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C19: (45.72, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C20: (48.26, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="5.08" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R03_C21: (50.8, 5.08) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C01: (0.0, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C02: (2.54, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C03: (5.08, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C04: (7.62, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C05: (10.16, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C06: (12.7, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="15.24" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C07: (15.24, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="17.78" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C08: (17.78, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C09: (20.32, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C10: (22.86, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C11: (25.4, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C12: (27.94, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C13: (30.48, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C14: (33.02, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C15: (35.56, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C16: (38.1, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C17: (40.64, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C18: (43.18, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C19: (45.72, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C20: (48.26, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="7.62" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R04_C21: (50.8, 7.62) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C01: (0.0, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C02: (2.54, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C03: (5.08, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C04: (7.62, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C05: (10.16, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C06: (12.7, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="15.24" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C07: (15.24, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="17.78" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C08: (17.78, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C09: (20.32, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C10: (22.86, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C11: (25.4, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C12: (27.94, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C13: (30.48, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C14: (33.02, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C15: (35.56, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C16: (38.1, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C17: (40.64, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C18: (43.18, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C19: (45.72, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C20: (48.26, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C21: (50.8, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C22: (53.34, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C23: (55.88, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C24: (58.42, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C25: (60.96, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C26: (63.5, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C27: (66.04, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C28: (68.58, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C29: (71.12, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C30: (73.66, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C31: (76.2, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="10.16" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R05_C32: (78.74, 10.16) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C09: (20.32, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C10: (22.86, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C11: (25.4, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C12: (27.94, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C13: (30.48, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C14: (33.02, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C15: (35.56, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C16: (38.1, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C17: (40.64, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C18: (43.18, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C19: (45.72, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C20: (48.26, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C21: (50.8, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C22: (53.34, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C23: (55.88, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C24: (58.42, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C25: (60.96, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C26: (63.5, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C27: (66.04, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C28: (68.58, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C29: (71.12, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C30: (73.66, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C31: (76.2, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="12.7" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R06_C32: (78.74, 12.7) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C09: (20.32, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C10: (22.86, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C11: (25.4, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C12: (27.94, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C13: (30.48, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C14: (33.02, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C15: (35.56, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C16: (38.1, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C17: (40.64, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C18: (43.18, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C19: (45.72, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C20: (48.26, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C21: (50.8, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C22: (53.34, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C23: (55.88, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C24: (58.42, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C25: (60.96, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C26: (63.5, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C27: (66.04, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C28: (68.58, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C29: (71.12, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C30: (73.66, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C31: (76.2, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="15.24" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R07_C32: (78.74, 15.24) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C09: (20.32, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C10: (22.86, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C11: (25.4, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C12: (27.94, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C13: (30.48, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C14: (33.02, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C15: (35.56, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C16: (38.1, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C17: (40.64, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C18: (43.18, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C19: (45.72, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C20: (48.26, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C21: (50.8, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C22: (53.34, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C23: (55.88, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C24: (58.42, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C25: (60.96, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C26: (63.5, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C27: (66.04, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C28: (68.58, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C29: (71.12, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C30: (73.66, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C31: (76.2, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="17.78" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R08_C32: (78.74, 17.78) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C09: (20.32, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C10: (22.86, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C11: (25.4, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C12: (27.94, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C13: (30.48, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C14: (33.02, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C15: (35.56, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C16: (38.1, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C17: (40.64, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C18: (43.18, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C19: (45.72, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C20: (48.26, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C21: (50.8, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C22: (53.34, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C23: (55.88, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C24: (58.42, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C25: (60.96, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C26: (63.5, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C27: (66.04, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C28: (68.58, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C29: (71.12, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C30: (73.66, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C31: (76.2, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="20.32" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R09_C32: (78.74, 20.32) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C09: (20.32, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C10: (22.86, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C11: (25.4, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C12: (27.94, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C13: (30.48, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C14: (33.02, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C15: (35.56, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C16: (38.1, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C17: (40.64, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C18: (43.18, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C19: (45.72, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C20: (48.26, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C21: (50.8, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C22: (53.34, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C23: (55.88, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C24: (58.42, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C25: (60.96, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C26: (63.5, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C27: (66.04, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C28: (68.58, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C29: (71.12, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C30: (73.66, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C31: (76.2, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="22.86" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R10_C32: (78.74, 22.86) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C01: (0.0, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C02: (2.54, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C03: (5.08, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C04: (7.62, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C05: (10.16, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C06: (12.7, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="15.24" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C07: (15.24, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="17.78" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C08: (17.78, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C09: (20.32, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C10: (22.86, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C11: (25.4, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C12: (27.94, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C13: (30.48, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C14: (33.02, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C15: (35.56, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C16: (38.1, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C17: (40.64, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C18: (43.18, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C19: (45.72, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C20: (48.26, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C21: (50.8, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C22: (53.34, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C23: (55.88, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C24: (58.42, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C25: (60.96, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C26: (63.5, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C27: (66.04, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C28: (68.58, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C29: (71.12, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C30: (73.66, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C31: (76.2, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="25.4" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R11_C32: (78.74, 25.4) mm; connectivity unknown</title></circle>
+<circle cx="0.0" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C01: (0.0, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="2.54" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C02: (2.54, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="5.08" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C03: (5.08, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="7.62" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C04: (7.62, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="10.16" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C05: (10.16, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="12.7" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C06: (12.7, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="15.24" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C07: (15.24, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="17.78" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C08: (17.78, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="20.32" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C09: (20.32, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C10: (22.86, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C11: (25.4, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C12: (27.94, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C13: (30.48, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C14: (33.02, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C15: (35.56, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C16: (38.1, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C17: (40.64, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C18: (43.18, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C19: (45.72, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C20: (48.26, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C21: (50.8, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C22: (53.34, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C23: (55.88, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C24: (58.42, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C25: (60.96, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C26: (63.5, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C27: (66.04, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C28: (68.58, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C29: (71.12, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C30: (73.66, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C31: (76.2, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="27.94" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R12_C32: (78.74, 27.94) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C10: (22.86, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C11: (25.4, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C12: (27.94, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C13: (30.48, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C14: (33.02, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C15: (35.56, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C16: (38.1, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C17: (40.64, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C18: (43.18, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C19: (45.72, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C20: (48.26, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C21: (50.8, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C22: (53.34, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C23: (55.88, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C24: (58.42, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C25: (60.96, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C26: (63.5, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C27: (66.04, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C28: (68.58, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C29: (71.12, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C30: (73.66, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C31: (76.2, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="30.48" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R13_C32: (78.74, 30.48) mm; connectivity unknown</title></circle>
+<circle cx="22.86" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C10: (22.86, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="25.4" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C11: (25.4, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="27.94" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C12: (27.94, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="30.48" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C13: (30.48, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="33.02" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C14: (33.02, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="35.56" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C15: (35.56, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="38.1" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C16: (38.1, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="40.64" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C17: (40.64, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="43.18" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C18: (43.18, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="45.72" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C19: (45.72, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="48.26" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C20: (48.26, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="50.8" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C21: (50.8, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="53.34" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C22: (53.34, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="55.88" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C23: (55.88, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="58.42" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C24: (58.42, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="60.96" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C25: (60.96, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="63.5" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C26: (63.5, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="66.04" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C27: (66.04, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="68.58" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C28: (68.58, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="71.12" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C29: (71.12, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="73.66" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C30: (73.66, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="76.2" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C31: (76.2, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="78.74" cy="33.02" r="0.72" fill="none" stroke="#376453" stroke-width="0.25"><title>H_R14_C32: (78.74, 33.02) mm; connectivity unknown</title></circle>
+<circle cx="16.396" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_AREF: (16.396, -6.7) mm; AREF</title></circle>
+<circle cx="16.396" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_AREF: (16.396, -4.16) mm; AREF</title></circle>
+<circle cx="18.936" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_GND_TOP: (18.936, -6.7) mm; GND</title></circle>
+<circle cx="18.936" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_GND_TOP: (18.936, -4.16) mm; GND</title></circle>
+<circle cx="21.476" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D13: (21.476, -6.7) mm; D13</title></circle>
+<circle cx="21.476" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D13: (21.476, -4.16) mm; D13</title></circle>
+<circle cx="24.016" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D12: (24.016, -6.7) mm; D12</title></circle>
+<circle cx="24.016" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D12: (24.016, -4.16) mm; D12</title></circle>
+<circle cx="26.556" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D11: (26.556, -6.7) mm; D11</title></circle>
+<circle cx="26.556" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D11: (26.556, -4.16) mm; D11</title></circle>
+<circle cx="29.096" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D10: (29.096, -6.7) mm; D10</title></circle>
+<circle cx="29.096" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D10: (29.096, -4.16) mm; D10</title></circle>
+<circle cx="31.636" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D09: (31.636, -6.7) mm; D09</title></circle>
+<circle cx="31.636" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D09: (31.636, -4.16) mm; D09</title></circle>
+<circle cx="34.176" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D08: (34.176, -6.7) mm; D08</title></circle>
+<circle cx="34.176" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D08: (34.176, -4.16) mm; D08</title></circle>
+<circle cx="38.24" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D07: (38.24, -6.7) mm; D07</title></circle>
+<circle cx="38.24" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D07: (38.24, -4.16) mm; D07</title></circle>
+<circle cx="40.78" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D06: (40.78, -6.7) mm; D06</title></circle>
+<circle cx="40.78" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D06: (40.78, -4.16) mm; D06</title></circle>
+<circle cx="43.32" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D05: (43.32, -6.7) mm; D05</title></circle>
+<circle cx="43.32" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D05: (43.32, -4.16) mm; D05</title></circle>
+<circle cx="45.86" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D04: (45.86, -6.7) mm; D04</title></circle>
+<circle cx="45.86" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D04: (45.86, -4.16) mm; D04</title></circle>
+<circle cx="48.4" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D03: (48.4, -6.7) mm; D03</title></circle>
+<circle cx="48.4" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D03: (48.4, -4.16) mm; D03</title></circle>
+<circle cx="50.94" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D02: (50.94, -6.7) mm; D02</title></circle>
+<circle cx="50.94" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D02: (50.94, -4.16) mm; D02</title></circle>
+<circle cx="53.48" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D01: (53.48, -6.7) mm; D01</title></circle>
+<circle cx="53.48" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D01: (53.48, -4.16) mm; D01</title></circle>
+<circle cx="56.02" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D00: (56.02, -6.7) mm; D00</title></circle>
+<circle cx="56.02" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D00: (56.02, -4.16) mm; D00</title></circle>
+<circle cx="61.1" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D14: (61.1, -6.7) mm; D14</title></circle>
+<circle cx="61.1" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D14: (61.1, -4.16) mm; D14</title></circle>
+<circle cx="63.64" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D15: (63.64, -6.7) mm; D15</title></circle>
+<circle cx="63.64" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D15: (63.64, -4.16) mm; D15</title></circle>
+<circle cx="66.18" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D16: (66.18, -6.7) mm; D16</title></circle>
+<circle cx="66.18" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D16: (66.18, -4.16) mm; D16</title></circle>
+<circle cx="68.72" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D17: (68.72, -6.7) mm; D17</title></circle>
+<circle cx="68.72" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D17: (68.72, -4.16) mm; D17</title></circle>
+<circle cx="71.26" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D18: (71.26, -6.7) mm; D18</title></circle>
+<circle cx="71.26" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D18: (71.26, -4.16) mm; D18</title></circle>
+<circle cx="73.8" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D19: (73.8, -6.7) mm; D19</title></circle>
+<circle cx="73.8" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D19: (73.8, -4.16) mm; D19</title></circle>
+<circle cx="76.34" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D20: (76.34, -6.7) mm; D20</title></circle>
+<circle cx="76.34" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D20: (76.34, -4.16) mm; D20</title></circle>
+<circle cx="78.88" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_D21: (78.88, -6.7) mm; D21</title></circle>
+<circle cx="78.88" cy="-4.16" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_D21: (78.88, -4.16) mm; D21</title></circle>
+<circle cx="25.54" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RESET: (25.54, 41.56) mm; RESET</title></circle>
+<circle cx="25.54" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_RESET: (25.54, 44.1) mm; RESET</title></circle>
+<circle cx="28.08" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_3V3: (28.08, 41.56) mm; 3V3</title></circle>
+<circle cx="28.08" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_3V3: (28.08, 44.1) mm; 3V3</title></circle>
+<circle cx="30.62" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_5V: (30.62, 41.56) mm; 5V</title></circle>
+<circle cx="30.62" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_5V: (30.62, 44.1) mm; 5V</title></circle>
+<circle cx="33.16" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_GND_1: (33.16, 41.56) mm; GND</title></circle>
+<circle cx="33.16" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_GND_1: (33.16, 44.1) mm; GND</title></circle>
+<circle cx="35.7" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_GND_2: (35.7, 41.56) mm; GND</title></circle>
+<circle cx="35.7" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_GND_2: (35.7, 44.1) mm; GND</title></circle>
+<circle cx="38.24" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_VIN: (38.24, 41.56) mm; VIN</title></circle>
+<circle cx="38.24" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_VIN: (38.24, 44.1) mm; VIN</title></circle>
+<circle cx="43.32" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A00: (43.32, 41.56) mm; A00</title></circle>
+<circle cx="43.32" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A00: (43.32, 44.1) mm; A00</title></circle>
+<circle cx="45.86" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A01: (45.86, 41.56) mm; A01</title></circle>
+<circle cx="45.86" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A01: (45.86, 44.1) mm; A01</title></circle>
+<circle cx="48.4" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A02: (48.4, 41.56) mm; A02</title></circle>
+<circle cx="48.4" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A02: (48.4, 44.1) mm; A02</title></circle>
+<circle cx="50.94" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A03: (50.94, 41.56) mm; A03</title></circle>
+<circle cx="50.94" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A03: (50.94, 44.1) mm; A03</title></circle>
+<circle cx="53.48" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A04: (53.48, 41.56) mm; A04</title></circle>
+<circle cx="53.48" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A04: (53.48, 44.1) mm; A04</title></circle>
+<circle cx="56.02" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A05: (56.02, 41.56) mm; A05</title></circle>
+<circle cx="56.02" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A05: (56.02, 44.1) mm; A05</title></circle>
+<circle cx="58.56" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A06: (58.56, 41.56) mm; A06</title></circle>
+<circle cx="58.56" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A06: (58.56, 44.1) mm; A06</title></circle>
+<circle cx="61.1" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A07: (61.1, 41.56) mm; A07</title></circle>
+<circle cx="61.1" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A07: (61.1, 44.1) mm; A07</title></circle>
+<circle cx="66.18" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A08: (66.18, 41.56) mm; A08</title></circle>
+<circle cx="66.18" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A08: (66.18, 44.1) mm; A08</title></circle>
+<circle cx="68.72" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A09: (68.72, 41.56) mm; A09</title></circle>
+<circle cx="68.72" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A09: (68.72, 44.1) mm; A09</title></circle>
+<circle cx="71.26" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A10: (71.26, 41.56) mm; A10</title></circle>
+<circle cx="71.26" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A10: (71.26, 44.1) mm; A10</title></circle>
+<circle cx="73.8" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A11: (73.8, 41.56) mm; A11</title></circle>
+<circle cx="73.8" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A11: (73.8, 44.1) mm; A11</title></circle>
+<circle cx="76.34" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A12: (76.34, 41.56) mm; A12</title></circle>
+<circle cx="76.34" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A12: (76.34, 44.1) mm; A12</title></circle>
+<circle cx="78.88" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A13: (78.88, 41.56) mm; A13</title></circle>
+<circle cx="78.88" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A13: (78.88, 44.1) mm; A13</title></circle>
+<circle cx="81.42" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A14: (81.42, 41.56) mm; A14</title></circle>
+<circle cx="81.42" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A14: (81.42, 44.1) mm; A14</title></circle>
+<circle cx="83.96" cy="41.56" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_A15: (83.96, 41.56) mm; A15</title></circle>
+<circle cx="83.96" cy="44.1" r="0.72" fill="none" stroke="#3583c5" stroke-width="0.25"><title>F_A15: (83.96, 44.1) mm; A15</title></circle>
+<circle cx="86.5" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R01_C1: (86.5, -6.7) mm; 5V</title></circle>
+<circle cx="89.04" cy="-6.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R01_C2: (89.04, -6.7) mm; 5V</title></circle>
+<circle cx="86.5" cy="-4.16" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R02_C1: (86.5, -4.16) mm; D22</title></circle>
+<circle cx="89.04" cy="-4.16" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R02_C2: (89.04, -4.16) mm; D23</title></circle>
+<circle cx="86.5" cy="-1.62" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R03_C1: (86.5, -1.62) mm; D24</title></circle>
+<circle cx="89.04" cy="-1.62" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R03_C2: (89.04, -1.62) mm; D25</title></circle>
+<circle cx="86.5" cy="0.92" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R04_C1: (86.5, 0.92) mm; D26</title></circle>
+<circle cx="89.04" cy="0.92" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R04_C2: (89.04, 0.92) mm; D27</title></circle>
+<circle cx="86.5" cy="3.46" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R05_C1: (86.5, 3.46) mm; D28</title></circle>
+<circle cx="89.04" cy="3.46" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R05_C2: (89.04, 3.46) mm; D29</title></circle>
+<circle cx="86.5" cy="6.0" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R06_C1: (86.5, 6.0) mm; D30</title></circle>
+<circle cx="89.04" cy="6.0" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R06_C2: (89.04, 6.0) mm; D31</title></circle>
+<circle cx="86.5" cy="8.54" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R07_C1: (86.5, 8.54) mm; D32</title></circle>
+<circle cx="89.04" cy="8.54" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R07_C2: (89.04, 8.54) mm; D33</title></circle>
+<circle cx="86.5" cy="11.08" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R08_C1: (86.5, 11.08) mm; D34</title></circle>
+<circle cx="89.04" cy="11.08" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R08_C2: (89.04, 11.08) mm; D35</title></circle>
+<circle cx="86.5" cy="13.62" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R09_C1: (86.5, 13.62) mm; D36</title></circle>
+<circle cx="89.04" cy="13.62" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R09_C2: (89.04, 13.62) mm; D37</title></circle>
+<circle cx="86.5" cy="16.16" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R10_C1: (86.5, 16.16) mm; D38</title></circle>
+<circle cx="89.04" cy="16.16" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R10_C2: (89.04, 16.16) mm; D39</title></circle>
+<circle cx="86.5" cy="18.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R11_C1: (86.5, 18.7) mm; D40</title></circle>
+<circle cx="89.04" cy="18.7" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R11_C2: (89.04, 18.7) mm; D41</title></circle>
+<circle cx="86.5" cy="21.24" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R12_C1: (86.5, 21.24) mm; D42</title></circle>
+<circle cx="89.04" cy="21.24" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R12_C2: (89.04, 21.24) mm; D43</title></circle>
+<circle cx="86.5" cy="23.78" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R13_C1: (86.5, 23.78) mm; D44</title></circle>
+<circle cx="89.04" cy="23.78" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R13_C2: (89.04, 23.78) mm; D45</title></circle>
+<circle cx="86.5" cy="26.32" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R14_C1: (86.5, 26.32) mm; D46</title></circle>
+<circle cx="89.04" cy="26.32" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R14_C2: (89.04, 26.32) mm; D47</title></circle>
+<circle cx="86.5" cy="28.86" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R15_C1: (86.5, 28.86) mm; D48</title></circle>
+<circle cx="89.04" cy="28.86" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R15_C2: (89.04, 28.86) mm; D49</title></circle>
+<circle cx="86.5" cy="31.4" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R16_C1: (86.5, 31.4) mm; D50</title></circle>
+<circle cx="89.04" cy="31.4" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R16_C2: (89.04, 31.4) mm; D51</title></circle>
+<circle cx="86.5" cy="33.94" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R17_C1: (86.5, 33.94) mm; D52</title></circle>
+<circle cx="89.04" cy="33.94" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R17_C2: (89.04, 33.94) mm; D53</title></circle>
+<circle cx="86.5" cy="36.48" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R18_C1: (86.5, 36.48) mm; GND</title></circle>
+<circle cx="89.04" cy="36.48" r="0.72" fill="none" stroke="#185ca1" stroke-width="0.25"><title>M_RIGHT_R18_C2: (89.04, 36.48) mm; GND</title></circle>
+<circle cx="91.58" cy="-6.7" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R01_C1: (91.58, -6.7) mm; 5V</title></circle>
+<circle cx="94.12" cy="-6.7" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R01_C2: (94.12, -6.7) mm; 5V</title></circle>
+<circle cx="91.58" cy="-4.16" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R02_C1: (91.58, -4.16) mm; D22</title></circle>
+<circle cx="94.12" cy="-4.16" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R02_C2: (94.12, -4.16) mm; D23</title></circle>
+<circle cx="91.58" cy="-1.62" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R03_C1: (91.58, -1.62) mm; D24</title></circle>
+<circle cx="94.12" cy="-1.62" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R03_C2: (94.12, -1.62) mm; D25</title></circle>
+<circle cx="91.58" cy="0.92" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R04_C1: (91.58, 0.92) mm; D26</title></circle>
+<circle cx="94.12" cy="0.92" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R04_C2: (94.12, 0.92) mm; D27</title></circle>
+<circle cx="91.58" cy="3.46" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R05_C1: (91.58, 3.46) mm; D28</title></circle>
+<circle cx="94.12" cy="3.46" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R05_C2: (94.12, 3.46) mm; D29</title></circle>
+<circle cx="91.58" cy="6.0" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R06_C1: (91.58, 6.0) mm; D30</title></circle>
+<circle cx="94.12" cy="6.0" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R06_C2: (94.12, 6.0) mm; D31</title></circle>
+<circle cx="91.58" cy="8.54" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R07_C1: (91.58, 8.54) mm; D32</title></circle>
+<circle cx="94.12" cy="8.54" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R07_C2: (94.12, 8.54) mm; D33</title></circle>
+<circle cx="91.58" cy="11.08" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R08_C1: (91.58, 11.08) mm; D34</title></circle>
+<circle cx="94.12" cy="11.08" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R08_C2: (94.12, 11.08) mm; D35</title></circle>
+<circle cx="91.58" cy="13.62" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R09_C1: (91.58, 13.62) mm; D36</title></circle>
+<circle cx="94.12" cy="13.62" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R09_C2: (94.12, 13.62) mm; D37</title></circle>
+<circle cx="91.58" cy="16.16" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R10_C1: (91.58, 16.16) mm; D38</title></circle>
+<circle cx="94.12" cy="16.16" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R10_C2: (94.12, 16.16) mm; D39</title></circle>
+<circle cx="91.58" cy="18.7" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R11_C1: (91.58, 18.7) mm; D40</title></circle>
+<circle cx="94.12" cy="18.7" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R11_C2: (94.12, 18.7) mm; D41</title></circle>
+<circle cx="91.58" cy="21.24" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R12_C1: (91.58, 21.24) mm; D42</title></circle>
+<circle cx="94.12" cy="21.24" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R12_C2: (94.12, 21.24) mm; D43</title></circle>
+<circle cx="91.58" cy="23.78" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R13_C1: (91.58, 23.78) mm; D44</title></circle>
+<circle cx="94.12" cy="23.78" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R13_C2: (94.12, 23.78) mm; D45</title></circle>
+<circle cx="91.58" cy="26.32" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R14_C1: (91.58, 26.32) mm; D46</title></circle>
+<circle cx="94.12" cy="26.32" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R14_C2: (94.12, 26.32) mm; D47</title></circle>
+<circle cx="91.58" cy="28.86" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R15_C1: (91.58, 28.86) mm; D48</title></circle>
+<circle cx="94.12" cy="28.86" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R15_C2: (94.12, 28.86) mm; D49</title></circle>
+<circle cx="91.58" cy="31.4" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R16_C1: (91.58, 31.4) mm; D50</title></circle>
+<circle cx="94.12" cy="31.4" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R16_C2: (94.12, 31.4) mm; D51</title></circle>
+<circle cx="91.58" cy="33.94" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R17_C1: (91.58, 33.94) mm; D52</title></circle>
+<circle cx="94.12" cy="33.94" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R17_C2: (94.12, 33.94) mm; D53</title></circle>
+<circle cx="91.58" cy="36.48" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R18_C1: (91.58, 36.48) mm; GND</title></circle>
+<circle cx="94.12" cy="36.48" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R18_C2: (94.12, 36.48) mm; GND</title></circle>
+<circle cx="91.58" cy="39.02" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R19_C1: (91.58, 39.02) mm; GND</title></circle>
+<circle cx="94.12" cy="39.02" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R19_C2: (94.12, 39.02) mm; GND</title></circle>
+<circle cx="91.58" cy="41.56" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R20_C1: (91.58, 41.56) mm; 5V</title></circle>
+<circle cx="94.12" cy="41.56" r="0.72" fill="none" stroke="#9c5d09" stroke-width="0.25"><title>B_RIGHT_R20_C2: (94.12, 41.56) mm; 5V</title></circle>
+<circle cx="-2.54" cy="-6.6" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R1_C1: (-2.54, -6.6) mm; 5V</title></circle>
+<circle cx="0.0" cy="-6.6" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R1_C2: (0.0, -6.6) mm; D51</title></circle>
+<circle cx="2.54" cy="-6.6" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R1_C3: (2.54, -6.6) mm; GND</title></circle>
+<circle cx="-2.54" cy="-4.06" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R2_C1: (-2.54, -4.06) mm; D50</title></circle>
+<circle cx="0.0" cy="-4.06" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R2_C2: (0.0, -4.06) mm; D52</title></circle>
+<circle cx="2.54" cy="-4.06" r="0.72" fill="none" stroke="#8340a6" stroke-width="0.25"><title>ICSP_R2_C3: (2.54, -4.06) mm; RESET</title></circle>
+<rect x="0.575" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_01: (0.9, 23.0) mm; connectivity unknown</title></rect>
+<rect x="0.575" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_28: (0.9, 12.84) mm; connectivity unknown</title></rect>
+<rect x="1.845" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_02: (2.17, 23.0) mm; connectivity unknown</title></rect>
+<rect x="1.845" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_27: (2.17, 12.84) mm; connectivity unknown</title></rect>
+<rect x="3.1149999999999998" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_03: (3.44, 23.0) mm; connectivity unknown</title></rect>
+<rect x="3.1149999999999998" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_26: (3.44, 12.84) mm; connectivity unknown</title></rect>
+<rect x="4.385" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_04: (4.71, 23.0) mm; connectivity unknown</title></rect>
+<rect x="4.385" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_25: (4.71, 12.84) mm; connectivity unknown</title></rect>
+<rect x="5.655" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_05: (5.98, 23.0) mm; connectivity unknown</title></rect>
+<rect x="5.655" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_24: (5.98, 12.84) mm; connectivity unknown</title></rect>
+<rect x="6.925" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_06: (7.25, 23.0) mm; connectivity unknown</title></rect>
+<rect x="6.925" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_23: (7.25, 12.84) mm; connectivity unknown</title></rect>
+<rect x="8.195" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_07: (8.52, 23.0) mm; connectivity unknown</title></rect>
+<rect x="8.195" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_22: (8.52, 12.84) mm; connectivity unknown</title></rect>
+<rect x="9.465" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_08: (9.79, 23.0) mm; connectivity unknown</title></rect>
+<rect x="9.465" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_21: (9.79, 12.84) mm; connectivity unknown</title></rect>
+<rect x="10.735000000000001" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_09: (11.06, 23.0) mm; connectivity unknown</title></rect>
+<rect x="10.735000000000001" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_20: (11.06, 12.84) mm; connectivity unknown</title></rect>
+<rect x="12.005" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_10: (12.33, 23.0) mm; connectivity unknown</title></rect>
+<rect x="12.005" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_19: (12.33, 12.84) mm; connectivity unknown</title></rect>
+<rect x="13.275" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_11: (13.6, 23.0) mm; connectivity unknown</title></rect>
+<rect x="13.275" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_18: (13.6, 12.84) mm; connectivity unknown</title></rect>
+<rect x="14.545" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_12: (14.87, 23.0) mm; connectivity unknown</title></rect>
+<rect x="14.545" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_17: (14.87, 12.84) mm; connectivity unknown</title></rect>
+<rect x="15.815000000000001" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_13: (16.14, 23.0) mm; connectivity unknown</title></rect>
+<rect x="15.815000000000001" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_16: (16.14, 12.84) mm; connectivity unknown</title></rect>
+<rect x="17.085" y="21.9" width="0.65" height="2.2" fill="#425b68"><title>SMD_14: (17.41, 23.0) mm; connectivity unknown</title></rect>
+<rect x="17.085" y="11.74" width="0.65" height="2.2" fill="#425b68"><title>SMD_15: (17.41, 12.84) mm; connectivity unknown</title></rect>
+<text x="82" y="0.3" font-size="0.85">R01</text>
+<text x="82" y="2.84" font-size="0.85">R02</text>
+<text x="82" y="5.38" font-size="0.85">R03</text>
+<text x="82" y="7.92" font-size="0.85">R04</text>
+<text x="82" y="10.46" font-size="0.85">R05</text>
+<text x="82" y="13.0" font-size="0.85">R06</text>
+<text x="82" y="15.540000000000001" font-size="0.85">R07</text>
+<text x="82" y="18.080000000000002" font-size="0.85">R08</text>
+<text x="82" y="20.62" font-size="0.85">R09</text>
+<text x="82" y="23.16" font-size="0.85">R10</text>
+<text x="82" y="25.7" font-size="0.85">R11</text>
+<text x="82" y="28.240000000000002" font-size="0.85">R12</text>
+<text x="82" y="30.78" font-size="0.85">R13</text>
+<text x="82" y="33.32" font-size="0.85">R14</text>
+<text x="0.0" y="35.4" text-anchor="middle" font-size="0.8">01</text>
+<text x="2.54" y="35.4" text-anchor="middle" font-size="0.8">02</text>
+<text x="5.08" y="35.4" text-anchor="middle" font-size="0.8">03</text>
+<text x="7.62" y="35.4" text-anchor="middle" font-size="0.8">04</text>
+<text x="10.16" y="35.4" text-anchor="middle" font-size="0.8">05</text>
+<text x="12.7" y="35.4" text-anchor="middle" font-size="0.8">06</text>
+<text x="15.24" y="35.4" text-anchor="middle" font-size="0.8">07</text>
+<text x="17.78" y="35.4" text-anchor="middle" font-size="0.8">08</text>
+<text x="20.32" y="35.4" text-anchor="middle" font-size="0.8">09</text>
+<text x="22.86" y="35.4" text-anchor="middle" font-size="0.8">10</text>
+<text x="25.4" y="35.4" text-anchor="middle" font-size="0.8">11</text>
+<text x="27.94" y="35.4" text-anchor="middle" font-size="0.8">12</text>
+<text x="30.48" y="35.4" text-anchor="middle" font-size="0.8">13</text>
+<text x="33.02" y="35.4" text-anchor="middle" font-size="0.8">14</text>
+<text x="35.56" y="35.4" text-anchor="middle" font-size="0.8">15</text>
+<text x="38.1" y="35.4" text-anchor="middle" font-size="0.8">16</text>
+<text x="40.64" y="35.4" text-anchor="middle" font-size="0.8">17</text>
+<text x="43.18" y="35.4" text-anchor="middle" font-size="0.8">18</text>
+<text x="45.72" y="35.4" text-anchor="middle" font-size="0.8">19</text>
+<text x="48.26" y="35.4" text-anchor="middle" font-size="0.8">20</text>
+<text x="50.8" y="35.4" text-anchor="middle" font-size="0.8">21</text>
+<text x="53.34" y="35.4" text-anchor="middle" font-size="0.8">22</text>
+<text x="55.88" y="35.4" text-anchor="middle" font-size="0.8">23</text>
+<text x="58.42" y="35.4" text-anchor="middle" font-size="0.8">24</text>
+<text x="60.96" y="35.4" text-anchor="middle" font-size="0.8">25</text>
+<text x="63.5" y="35.4" text-anchor="middle" font-size="0.8">26</text>
+<text x="66.04" y="35.4" text-anchor="middle" font-size="0.8">27</text>
+<text x="68.58" y="35.4" text-anchor="middle" font-size="0.8">28</text>
+<text x="71.12" y="35.4" text-anchor="middle" font-size="0.8">29</text>
+<text x="73.66" y="35.4" text-anchor="middle" font-size="0.8">30</text>
+<text x="76.2" y="35.4" text-anchor="middle" font-size="0.8">31</text>
+<text x="78.74" y="35.4" text-anchor="middle" font-size="0.8">32</text>
+<text x="-4" y="51.0" font-size="1.2">Origin H_R01_C01 = (0,0); +X right, +Y down. Pitch 2.54 mm. Hover over pads for IDs.</text>
+<text x="-4" y="53.4" font-size="1.2">Green: general holes • Blue: Mega contacts • Brown: outer breakouts • Purple: ICSP.</text>
+<text x="-4" y="55.8" font-size="1.2">Dashed red: reserved/fixed access zones. Dimensions of bodies, drills and SMD lands are estimates.</text>
+<text x="-4" y="58.2" font-size="1.2">Factory copper groups: consult connectivity.json. No-net pads do not imply physical isolation.</text>
+</g></svg>
