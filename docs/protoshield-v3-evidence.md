@@ -1,8 +1,8 @@
 # Mega ProtoShield V3 evidence report
 
-> Audit status: research and geometry remain incomplete. The current generated
-> footprint is an unverified sketch and is not suitable for assembly planning.
-> See `protoshield-v3-audit.md` for specific corrections and outstanding work.
+> Current model: see `protoshield-v3-model.md`. The former 192-pad sketch has
+> been replaced by a photo-derived reference reconstruction with explicit
+> confidence limits. `protoshield-v3-audit.md` records the historical audit.
 
 ## Selected board variant
 
@@ -80,3 +80,26 @@ establish that they are isolated on the physical substrate.
       group before using it as an electrical net.
 - [ ] Photograph/scan the bare solder side square-on to establish copper joins.
 - [ ] Confirm the reset, D13 LED, power LED, ICSP, and SMD-area clearances.
+
+## Independent comparison and discrepancies
+
+| Feature | Selected KS0005 primary evidence | Independent comparison | Resolution / confidence |
+| --- | --- | --- | --- |
+| Nominal dimensions | Keyestudio: 106 x 56 mm | Flux Workshop: 105 x 56 mm | Retain manufacturer nominal 106 mm; 1 mm length discrepancy unresolved pending measurement |
+| Header pitch | Repeated hole pattern in both Keyestudio images | Flux Workshop: 2.54 mm pin pitch | Use 2.54 mm; high confidence for pitch, lower for absolute registration |
+| General grid inventory | 316 counted positions in 14 x 32 interrupted mask | Two distinct manufacturer photographs agree, but share publisher | Medium confidence; independent physical check still needed |
+| SMD area | Manufacturer 28-pin sequence and 14 lands per side in photos | Flux Workshop lists a 14-pin SMD chip | Use photographed 28-land KS0005 variant; do not substitute another revision |
+| Mounting holes | No large mounting holes visible | Flux Workshop explicitly lists no mounting holes | No mounting drills copied; confirm on user's board |
+| Arduino comparison dimensions | Selected KS0005 is nominally 106 x 56 mm | Arduino's store specifies 101.5 x 53.3 mm | Different substrate, not interchangeable CAD |
+| Parallel header rows | KS0005 photographs show contacts/adjacent apertures with height-dependent projection | Official Arduino Eagle has parallel rows at 2.54 mm | Supports the construction hypothesis only; 46 concealed socket positions remain inferred for KS0005 |
+| Copper groups | KS pinout labels supply signals and SMD fanout | Arduino Eagle describes a different prototype topology | Never transfer Arduino copper groups into the KS0005 model |
+
+Additional references:
+
+- [Flux Workshop KS0005 listing](https://fluxworkshop.com/collections/microcontrollers-arduino-compatible-shields/products/ccaa100026-mega-prototype-shield-keyestudio-black)
+- [Arduino official Mega Proto Shield Rev3 product specifications](https://store.arduino.cc/products/arduino-mega-proto-shield-rev3-pcb)
+- [Arduino official Eagle reference ZIP](https://www.arduino.cc/en/uploads/Main/arduino-mega-proto-Shield-reference-design.zip)
+
+The official ZIP was downloaded and its XML Eagle board inspected. Its ICSP,
+SMD pattern, reset location and prototype copper are demonstrably different
+from KS0005. Only common Mega contact geometry is a useful comparator.
