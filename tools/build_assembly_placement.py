@@ -10,6 +10,7 @@ import hashlib
 import json
 import math
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -39,7 +40,19 @@ def stamp_footprint(fp, name):
     for pad in fp.Pads(): stable(pad,name+"/pad/"+pad.GetNumber())
     for i,g in enumerate(fp.GraphicalItems()): stable(g,f"{name}/graphic/{i}")
     for i,z in enumerate(fp.Zones()): stable(z,f"{name}/zone/{i}")
-    for i,p in enumerate(fp.Points()): stable(p,f"{name}/point/{i}")
+
+
+def save_board_stable(path,board):
+    pcbnew.SaveBoard(str(path),board)
+    # KiCad 10's legacy SWIG exposes PCB_POINT as an opaque pointer. Normalize
+    # only those generated anchor IDs in the serialized output, including any
+    # matching references, so duplicating a footprint causes no UUID churn.
+    text=path.read_text(encoding="utf-8")
+    point_ids=re.findall(r'\(point\b.*?\(uuid "([0-9a-f-]+)"\)',text,re.S)
+    for i,old in enumerate(point_ids):
+        new=str(uuid.uuid5(uuid.NAMESPACE_URL,f"bcr2omr/assembly/serialized-point/{i}"))
+        text=text.replace(old,new)
+    path.write_text(text,encoding="utf-8")
 
 
 def rotate(point, angle):
@@ -192,7 +205,7 @@ def main():
         endpoints.append(dict(id="HOST:"+hole,reference="HOST",pin=hole,net=name,hole=hole,position_mm=[h["x_mm"],h["y_mm"]],domain="arduino"))
     board.GetTitleBlock().SetTitle("BCR2OMR ProtoShield assembly placement - conditional draft")
     board.GetTitleBlock().SetComment(0,"Not for fabrication; shared-hole overlays and factory copper require assembly-specific validation")
-    pcbnew.SaveBoard(str(OUT/"BCR2OMR-placement.kicad_pcb"),board)
+    save_board_stable(OUT/"BCR2OMR-placement.kicad_pcb",board)
     result=dict(status=spec["status"],source_sha256={suffix:sha(SOURCE/(NAME+suffix)) for suffix in (".kicad_sch",".kicad_pcb")},
                 source_components=components,source_nets=nets,assembly_nets=active,components=installed,endpoints=endpoints,
                 validation=dict(component_count=len(placed),installed_leads=sum(len(v["pads"]) for v in placed.values()),active_nets=len(active),

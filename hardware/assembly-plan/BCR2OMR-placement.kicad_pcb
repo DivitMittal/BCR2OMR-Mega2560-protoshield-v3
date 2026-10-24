@@ -463,7 +463,7 @@
 			(at 167.31 111.43)
 			(size 1.27)
 			(layer "F.Fab")
-			(uuid "a4a1bd22-0c89-4359-844a-022a114b0d21")
+			(uuid "ad83a0ad-e0bc-5ede-800a-fa95fe131d82")
 		)
 		(pad "1" thru_hole roundrect
 			(at 0 0)
@@ -901,13 +901,13 @@
 			(at 176.2 116.51)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "ec6f7003-7e7a-4c58-96a9-a8320c376c96")
+			(uuid "9790eb17-feea-5255-9e70-de345cea9c7d")
 		)
 		(point
 			(at 179.07 116.51)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "41603eee-7845-4fb4-b282-69725fb1beb1")
+			(uuid "712ce2bd-c95e-583b-8edd-9ce804600420")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0 90)
@@ -2230,7 +2230,7 @@
 			(at 141.91 108.89)
 			(size 1.27)
 			(layer "F.Fab")
-			(uuid "54f384c8-4df6-4487-a75d-ce111572c75e")
+			(uuid "21f37362-3e6f-559d-b837-fb919ab96854")
 		)
 		(pad "1" thru_hole roundrect
 			(at 0 0 180)
@@ -2502,13 +2502,13 @@
 			(at 154.61 117.45)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "7d106dbb-d1a5-49af-af3f-b3dea7d9d0e4")
+			(uuid "d1c7743d-5881-534b-a707-183bc39c0fda")
 		)
 		(point
 			(at 154.61 120.32)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "d5f741ff-bb23-4907-81a2-19cde01f7a54")
+			(uuid "60b5c7ec-afd9-5e15-9491-eedc2299a6ba")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0 180)
@@ -2751,7 +2751,7 @@
 			(at 141.91 126.67)
 			(size 1.27)
 			(layer "F.Fab")
-			(uuid "ae7c2e20-4cc8-496f-a98c-9be560d6f7e5")
+			(uuid "342c97e8-d2c5-53f7-a2df-48beb7704d26")
 		)
 		(pad "1" thru_hole roundrect
 			(at 0 0)
@@ -3189,13 +3189,13 @@
 			(at 154.61 125.4)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "46b5cd58-9f7c-4731-b320-c220e0da3053")
+			(uuid "39e74f2f-6cee-5b7c-9a4c-cff90e42c1bb")
 		)
 		(point
 			(at 154.61 128.27)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "a3d248fd-b288-455f-9fb0-12d443bf4c06")
+			(uuid "b59c0f0f-6569-51c3-a312-3b815d931c53")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0)
@@ -3448,13 +3448,13 @@
 			(at 162.23 120.32)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "e2c45880-3cdf-4542-afda-f0dfc6ec768f")
+			(uuid "d9991a74-2694-55bf-931e-ca19448b9624")
 		)
 		(point
 			(at 162.23 123.19)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "0090dd85-31e8-4d31-954f-0456137591a7")
+			(uuid "8f15aeb0-e00c-560a-aefd-2f0ea5889f83")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0)
@@ -8731,13 +8731,13 @@
 			(at 130.15 108.89)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "ff9f9f91-4a37-493b-84a9-681915416145")
+			(uuid "8f25bcac-f3da-5613-a1eb-2f503ec1344c")
 		)
 		(point
 			(at 133.02 108.89)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "6741035d-05dc-4788-99dc-6ef266113ee6")
+			(uuid "945884ac-b398-517e-b75b-ae2a81b0a01f")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0 270)
