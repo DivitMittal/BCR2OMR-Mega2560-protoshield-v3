@@ -1,0 +1,18 @@
+{
+  "side":"solder",
+  "grid_step_mm":0.635,
+  "joint_avoidance_radius_mm":1.0,
+  "header_escape_half_width_mm":1.9,
+  "turn_penalty_mm":0.15,
+  "existing_wire_cell_penalty_mm":0.35,
+  "jumper_service_allowance_mm":8,
+  "path_overrides":{},
+  "notes":[
+    "All unspecified substrate copper remains unknown; no inferred factory join completes a planned net.",
+    "Jumper paths are assembly centreline guides, not PCB traces or fabrication geometry.",
+    "Insulation is continuous except at termination pads; crossing paths are separate wires, never implicit junctions.",
+    "Route insulated overpasses at crossings and check stack height; the 2D drawing does not prove 3D clearance.",
+    "The joint-avoidance radius is a planning parameter, not a guaranteed wire-diameter/current rating.",
+    "Adjacent orthogonal holes on the same schematic net may use a short soldered component-lead bridge, after continuity verification."
+  ]
+}

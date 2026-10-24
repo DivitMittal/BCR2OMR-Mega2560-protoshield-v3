@@ -1,0 +1,1583 @@
+{
+  "status": "conditional assembly wiring draft",
+  "placement_sha256": "c27f9f75c3cb30bd7b3d06463e8657caa3d5ad83a1c0820c2d4b5fb1399a6744",
+  "coordinate_frame": "component-side coordinates; bottom SVG mirrors them for solder-side use",
+  "layers": {
+    "User.1": "insulated solder-side jumpers",
+    "User.2": "short soldered lead bridges",
+    "User.3": "wire IDs"
+  },
+  "summary": {
+    "active_nets": 20,
+    "connections": 26,
+    "kinds": {
+      "insulated_jumper": 24,
+      "soldered_lead_bridge": 2
+    },
+    "path_length_mm": 381.319,
+    "drawing_segments": 67,
+    "insulated_overpasses": 23,
+    "parallel_different_net_overlaps": 0,
+    "native_copper_tracks": 0,
+    "manufactured_copper_verified": false,
+    "ready_for_soldering": false
+  },
+  "connections": [
+    {
+      "id": "W01",
+      "net": "+24VDC OmronPS",
+      "domain": "cognex24",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "J8:9",
+        "reference": "J8",
+        "pin": "9",
+        "net": "+24VDC OmronPS",
+        "hole": "H_R14_C29",
+        "position_mm": [
+          71.12,
+          33.02
+        ],
+        "domain": "cognex24"
+      },
+      "to": {
+        "id": "R1:1",
+        "reference": "R1",
+        "pin": "1",
+        "net": "+24VDC OmronPS",
+        "hole": "H_R10_C30",
+        "position_mm": [
+          73.66,
+          22.86
+        ],
+        "domain": "cognex24"
+      },
+      "path_mm": [
+        [
+          71.12,
+          33.02
+        ],
+        [
+          71.12,
+          22.86
+        ],
+        [
+          73.66,
+          22.86
+        ]
+      ],
+      "path_length_mm": 12.7,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W02",
+      "net": "/*2",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D1:2",
+        "reference": "D1",
+        "pin": "2",
+        "net": "/*2",
+        "hole": "H_R05_C14",
+        "position_mm": [
+          33.02,
+          10.16
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "HOST:M_D02",
+        "reference": "HOST",
+        "pin": "M_D02",
+        "net": "/*2",
+        "hole": "M_D02",
+        "position_mm": [
+          50.94,
+          -6.7
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          33.02,
+          10.16
+        ],
+        [
+          33.02,
+          8.89
+        ],
+        [
+          49.53,
+          8.89
+        ],
+        [
+          49.53,
+          -6.985
+        ],
+        [
+          50.8,
+          -6.985
+        ],
+        [
+          50.94,
+          -6.7
+        ]
+      ],
+      "path_length_mm": 35.243,
+      "suggested_cut_length_mm": 45,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W03",
+      "net": "/*4",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "HOST:M_D04",
+        "reference": "HOST",
+        "pin": "M_D04",
+        "net": "/*4",
+        "hole": "M_D04",
+        "position_mm": [
+          45.86,
+          -6.7
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "R4:1",
+        "reference": "R4",
+        "pin": "1",
+        "net": "/*4",
+        "hole": "H_R08_C15",
+        "position_mm": [
+          35.56,
+          17.78
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          45.86,
+          -6.7
+        ],
+        [
+          45.72,
+          -6.985
+        ],
+        [
+          44.45,
+          -6.985
+        ],
+        [
+          44.45,
+          17.78
+        ],
+        [
+          35.56,
+          17.78
+        ]
+      ],
+      "path_length_mm": 35.243,
+      "suggested_cut_length_mm": 45,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W04",
+      "net": "DM290 IN0",
+      "domain": "cognex24",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D4:1",
+        "reference": "D4",
+        "pin": "1",
+        "net": "DM290 IN0",
+        "hole": "H_R08_C31",
+        "position_mm": [
+          76.2,
+          17.78
+        ],
+        "domain": "cognex24"
+      },
+      "to": {
+        "id": "J8:10",
+        "reference": "J8",
+        "pin": "10",
+        "net": "DM290 IN0",
+        "hole": "H_R14_C30",
+        "position_mm": [
+          73.66,
+          33.02
+        ],
+        "domain": "cognex24"
+      },
+      "path_mm": [
+        [
+          76.2,
+          17.78
+        ],
+        [
+          76.2,
+          33.02
+        ],
+        [
+          73.66,
+          33.02
+        ]
+      ],
+      "path_length_mm": 17.78,
+      "suggested_cut_length_mm": 30,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W05",
+      "net": "GND",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "HOST:M_GND_1",
+        "reference": "HOST",
+        "pin": "M_GND_1",
+        "net": "GND",
+        "hole": "M_GND_1",
+        "position_mm": [
+          33.16,
+          41.56
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "U3:2",
+        "reference": "U3",
+        "pin": "2",
+        "net": "GND",
+        "hole": "H_R12_C16",
+        "position_mm": [
+          38.1,
+          27.94
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          33.16,
+          41.56
+        ],
+        [
+          33.02,
+          41.275
+        ],
+        [
+          33.02,
+          27.94
+        ],
+        [
+          38.1,
+          27.94
+        ]
+      ],
+      "path_length_mm": 18.733,
+      "suggested_cut_length_mm": 30,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W06",
+      "net": "GND",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "U3:2",
+        "reference": "U3",
+        "pin": "2",
+        "net": "GND",
+        "hole": "H_R12_C16",
+        "position_mm": [
+          38.1,
+          27.94
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "U1:3",
+        "reference": "U1",
+        "pin": "3",
+        "net": "GND",
+        "hole": "H_R04_C16",
+        "position_mm": [
+          38.1,
+          7.62
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          38.1,
+          27.94
+        ],
+        [
+          39.37,
+          27.94
+        ],
+        [
+          39.37,
+          7.62
+        ],
+        [
+          38.1,
+          7.62
+        ]
+      ],
+      "path_length_mm": 22.86,
+      "suggested_cut_length_mm": 35,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W07",
+      "net": "Kern 12VDC",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D5:2",
+        "reference": "D5",
+        "pin": "2",
+        "net": "Kern 12VDC",
+        "hole": "H_R11_C23",
+        "position_mm": [
+          55.88,
+          25.4
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "R2:1",
+        "reference": "R2",
+        "pin": "1",
+        "net": "Kern 12VDC",
+        "hole": "H_R07_C25",
+        "position_mm": [
+          60.96,
+          15.24
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          55.88,
+          25.4
+        ],
+        [
+          59.69,
+          25.4
+        ],
+        [
+          59.69,
+          15.24
+        ],
+        [
+          60.96,
+          15.24
+        ]
+      ],
+      "path_length_mm": 15.24,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W08",
+      "net": "Kern 12VDC",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R2:1",
+        "reference": "R2",
+        "pin": "1",
+        "net": "Kern 12VDC",
+        "hole": "H_R07_C25",
+        "position_mm": [
+          60.96,
+          15.24
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "R3:1",
+        "reference": "R3",
+        "pin": "1",
+        "net": "Kern 12VDC",
+        "hole": "H_R05_C21",
+        "position_mm": [
+          50.8,
+          10.16
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          60.96,
+          15.24
+        ],
+        [
+          60.96,
+          13.97
+        ],
+        [
+          50.8,
+          13.97
+        ],
+        [
+          50.8,
+          10.16
+        ]
+      ],
+      "path_length_mm": 15.24,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W09",
+      "net": "Kern 12VDC",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D5:2",
+        "reference": "D5",
+        "pin": "2",
+        "net": "Kern 12VDC",
+        "hole": "H_R11_C23",
+        "position_mm": [
+          55.88,
+          25.4
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "J8:8",
+        "reference": "J8",
+        "pin": "8",
+        "net": "Kern 12VDC",
+        "hole": "H_R14_C28",
+        "position_mm": [
+          68.58,
+          33.02
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          55.88,
+          25.4
+        ],
+        [
+          55.88,
+          31.75
+        ],
+        [
+          68.58,
+          31.75
+        ],
+        [
+          68.58,
+          33.02
+        ]
+      ],
+      "path_length_mm": 20.32,
+      "suggested_cut_length_mm": 30,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W10",
+      "net": "Kern GND",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "J8:7",
+        "reference": "J8",
+        "pin": "7",
+        "net": "Kern GND",
+        "hole": "H_R14_C27",
+        "position_mm": [
+          66.04,
+          33.02
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "R6:2",
+        "reference": "R6",
+        "pin": "2",
+        "net": "Kern GND",
+        "hole": "H_R09_C21",
+        "position_mm": [
+          50.8,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          66.04,
+          33.02
+        ],
+        [
+          66.04,
+          21.59
+        ],
+        [
+          50.8,
+          21.59
+        ],
+        [
+          50.8,
+          20.32
+        ]
+      ],
+      "path_length_mm": 27.94,
+      "suggested_cut_length_mm": 40,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W11",
+      "net": "Kern GND",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R6:2",
+        "reference": "R6",
+        "pin": "2",
+        "net": "Kern GND",
+        "hole": "H_R09_C21",
+        "position_mm": [
+          50.8,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "Q2:1",
+        "reference": "Q2",
+        "pin": "1",
+        "net": "Kern GND",
+        "hole": "H_R06_C22",
+        "position_mm": [
+          53.34,
+          12.7
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          50.8,
+          20.32
+        ],
+        [
+          52.07,
+          20.32
+        ],
+        [
+          52.07,
+          12.7
+        ],
+        [
+          53.34,
+          12.7
+        ]
+      ],
+      "path_length_mm": 10.16,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W12",
+      "net": "Kern LE Signal",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D2:1",
+        "reference": "D2",
+        "pin": "1",
+        "net": "Kern LE Signal",
+        "hole": "H_R09_C23",
+        "position_mm": [
+          55.88,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "D3:1",
+        "reference": "D3",
+        "pin": "1",
+        "net": "Kern LE Signal",
+        "hole": "H_R09_C25",
+        "position_mm": [
+          60.96,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          55.88,
+          20.32
+        ],
+        [
+          60.96,
+          20.32
+        ]
+      ],
+      "path_length_mm": 5.08,
+      "suggested_cut_length_mm": 15,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W13",
+      "net": "Kern LE Signal",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D3:1",
+        "reference": "D3",
+        "pin": "1",
+        "net": "Kern LE Signal",
+        "hole": "H_R09_C25",
+        "position_mm": [
+          60.96,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "J8:6",
+        "reference": "J8",
+        "pin": "6",
+        "net": "Kern LE Signal",
+        "hole": "H_R14_C26",
+        "position_mm": [
+          63.5,
+          33.02
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          60.96,
+          20.32
+        ],
+        [
+          62.23,
+          20.32
+        ],
+        [
+          62.23,
+          33.02
+        ],
+        [
+          63.5,
+          33.02
+        ]
+      ],
+      "path_length_mm": 15.24,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W14",
+      "net": "Kern OMR Signal",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "J8:5",
+        "reference": "J8",
+        "pin": "5",
+        "net": "Kern OMR Signal",
+        "hole": "H_R14_C25",
+        "position_mm": [
+          60.96,
+          33.02
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "Q2:3",
+        "reference": "Q2",
+        "pin": "3",
+        "net": "Kern OMR Signal",
+        "hole": "H_R06_C24",
+        "position_mm": [
+          58.42,
+          12.7
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          60.96,
+          33.02
+        ],
+        [
+          60.96,
+          22.225
+        ],
+        [
+          58.42,
+          22.225
+        ],
+        [
+          58.42,
+          12.7
+        ]
+      ],
+      "path_length_mm": 22.86,
+      "suggested_cut_length_mm": 35,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W15",
+      "net": "Net-(D1-K)",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D1:1",
+        "reference": "D1",
+        "pin": "1",
+        "net": "Net-(D1-K)",
+        "hole": "H_R04_C14",
+        "position_mm": [
+          33.02,
+          7.62
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "U1:4",
+        "reference": "U1",
+        "pin": "4",
+        "net": "Net-(D1-K)",
+        "hole": "H_R05_C16",
+        "position_mm": [
+          38.1,
+          10.16
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          33.02,
+          7.62
+        ],
+        [
+          36.83,
+          7.62
+        ],
+        [
+          36.83,
+          10.16
+        ],
+        [
+          38.1,
+          10.16
+        ]
+      ],
+      "path_length_mm": 7.62,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W16",
+      "net": "Net-(D2-A)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D2:2",
+        "reference": "D2",
+        "pin": "2",
+        "net": "Net-(D2-A)",
+        "hole": "H_R09_C22",
+        "position_mm": [
+          53.34,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U1:2",
+        "reference": "U1",
+        "pin": "2",
+        "net": "Net-(D2-A)",
+        "hole": "H_R04_C19",
+        "position_mm": [
+          45.72,
+          7.62
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          53.34,
+          20.32
+        ],
+        [
+          53.34,
+          14.605
+        ],
+        [
+          46.99,
+          14.605
+        ],
+        [
+          46.99,
+          7.62
+        ],
+        [
+          45.72,
+          7.62
+        ]
+      ],
+      "path_length_mm": 20.32,
+      "suggested_cut_length_mm": 30,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W17",
+      "net": "Net-(D3-A)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D3:2",
+        "reference": "D3",
+        "pin": "2",
+        "net": "Net-(D3-A)",
+        "hole": "H_R09_C26",
+        "position_mm": [
+          63.5,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U2:2",
+        "reference": "U2",
+        "pin": "2",
+        "net": "Net-(D3-A)",
+        "hole": "H_R06_C26",
+        "position_mm": [
+          63.5,
+          12.7
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          63.5,
+          20.32
+        ],
+        [
+          63.5,
+          12.7
+        ]
+      ],
+      "path_length_mm": 7.62,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W18",
+      "net": "Net-(D4-A)",
+      "domain": "cognex24",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D4:2",
+        "reference": "D4",
+        "pin": "2",
+        "net": "Net-(D4-A)",
+        "hole": "H_R07_C31",
+        "position_mm": [
+          76.2,
+          15.24
+        ],
+        "domain": "cognex24"
+      },
+      "to": {
+        "id": "U2:3",
+        "reference": "U2",
+        "pin": "3",
+        "net": "Net-(D4-A)",
+        "hole": "H_R06_C29",
+        "position_mm": [
+          71.12,
+          12.7
+        ],
+        "domain": "cognex24"
+      },
+      "path_mm": [
+        [
+          76.2,
+          15.24
+        ],
+        [
+          71.12,
+          15.24
+        ],
+        [
+          71.12,
+          12.7
+        ]
+      ],
+      "path_length_mm": 7.62,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W19",
+      "net": "Net-(D5-K)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "D5:1",
+        "reference": "D5",
+        "pin": "1",
+        "net": "Net-(D5-K)",
+        "hole": "H_R11_C22",
+        "position_mm": [
+          53.34,
+          25.4
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "R5:1",
+        "reference": "R5",
+        "pin": "1",
+        "net": "Net-(D5-K)",
+        "hole": "H_R10_C20",
+        "position_mm": [
+          48.26,
+          22.86
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          53.34,
+          25.4
+        ],
+        [
+          53.34,
+          22.86
+        ],
+        [
+          48.26,
+          22.86
+        ]
+      ],
+      "path_length_mm": 7.62,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W20",
+      "net": "Net-(Q2-G)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "Q2:2",
+        "reference": "Q2",
+        "pin": "2",
+        "net": "Net-(Q2-G)",
+        "hole": "H_R06_C23",
+        "position_mm": [
+          55.88,
+          12.7
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "R6:1",
+        "reference": "R6",
+        "pin": "1",
+        "net": "Net-(Q2-G)",
+        "hole": "H_R09_C20",
+        "position_mm": [
+          48.26,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          55.88,
+          12.7
+        ],
+        [
+          55.88,
+          19.05
+        ],
+        [
+          48.26,
+          19.05
+        ],
+        [
+          48.26,
+          20.32
+        ]
+      ],
+      "path_length_mm": 15.24,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W21",
+      "net": "Net-(Q2-G)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R6:1",
+        "reference": "R6",
+        "pin": "1",
+        "net": "Net-(Q2-G)",
+        "hole": "H_R09_C20",
+        "position_mm": [
+          48.26,
+          20.32
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U3:3",
+        "reference": "U3",
+        "pin": "3",
+        "net": "Net-(Q2-G)",
+        "hole": "H_R12_C19",
+        "position_mm": [
+          45.72,
+          27.94
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          48.26,
+          20.32
+        ],
+        [
+          46.99,
+          20.32
+        ],
+        [
+          46.99,
+          27.94
+        ],
+        [
+          45.72,
+          27.94
+        ]
+      ],
+      "path_length_mm": 10.16,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W22",
+      "net": "Net-(R1-Pad2)",
+      "domain": "cognex24",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R1:2",
+        "reference": "R1",
+        "pin": "2",
+        "net": "Net-(R1-Pad2)",
+        "hole": "H_R09_C30",
+        "position_mm": [
+          73.66,
+          20.32
+        ],
+        "domain": "cognex24"
+      },
+      "to": {
+        "id": "U2:4",
+        "reference": "U2",
+        "pin": "4",
+        "net": "Net-(R1-Pad2)",
+        "hole": "H_R05_C29",
+        "position_mm": [
+          71.12,
+          10.16
+        ],
+        "domain": "cognex24"
+      },
+      "path_mm": [
+        [
+          73.66,
+          20.32
+        ],
+        [
+          73.66,
+          10.16
+        ],
+        [
+          71.12,
+          10.16
+        ]
+      ],
+      "path_length_mm": 12.7,
+      "suggested_cut_length_mm": 25,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W23",
+      "net": "Net-(R2-Pad2)",
+      "domain": "kern",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R2:2",
+        "reference": "R2",
+        "pin": "2",
+        "net": "Net-(R2-Pad2)",
+        "hole": "H_R06_C25",
+        "position_mm": [
+          60.96,
+          12.7
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U2:1",
+        "reference": "U2",
+        "pin": "1",
+        "net": "Net-(R2-Pad2)",
+        "hole": "H_R05_C26",
+        "position_mm": [
+          63.5,
+          10.16
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          60.96,
+          12.7
+        ],
+        [
+          60.96,
+          10.16
+        ],
+        [
+          63.5,
+          10.16
+        ]
+      ],
+      "path_length_mm": 5.08,
+      "suggested_cut_length_mm": 15,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W24",
+      "net": "Net-(R3-Pad2)",
+      "domain": "kern",
+      "kind": "soldered_lead_bridge",
+      "side": "solder",
+      "from": {
+        "id": "R3:2",
+        "reference": "R3",
+        "pin": "2",
+        "net": "Net-(R3-Pad2)",
+        "hole": "H_R05_C20",
+        "position_mm": [
+          48.26,
+          10.16
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U1:1",
+        "reference": "U1",
+        "pin": "1",
+        "net": "Net-(R3-Pad2)",
+        "hole": "H_R05_C19",
+        "position_mm": [
+          45.72,
+          10.16
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          48.26,
+          10.16
+        ],
+        [
+          45.72,
+          10.16
+        ]
+      ],
+      "path_length_mm": 2.54,
+      "suggested_cut_length_mm": null,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W25",
+      "net": "Net-(R4-Pad2)",
+      "domain": "arduino",
+      "kind": "insulated_jumper",
+      "side": "solder",
+      "from": {
+        "id": "R4:2",
+        "reference": "R4",
+        "pin": "2",
+        "net": "Net-(R4-Pad2)",
+        "hole": "H_R09_C15",
+        "position_mm": [
+          35.56,
+          20.32
+        ],
+        "domain": "arduino"
+      },
+      "to": {
+        "id": "U3:1",
+        "reference": "U3",
+        "pin": "1",
+        "net": "Net-(R4-Pad2)",
+        "hole": "H_R11_C16",
+        "position_mm": [
+          38.1,
+          25.4
+        ],
+        "domain": "arduino"
+      },
+      "path_mm": [
+        [
+          35.56,
+          20.32
+        ],
+        [
+          35.56,
+          25.4
+        ],
+        [
+          38.1,
+          25.4
+        ]
+      ],
+      "path_length_mm": 7.62,
+      "suggested_cut_length_mm": 20,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    },
+    {
+      "id": "W26",
+      "net": "Net-(R5-Pad2)",
+      "domain": "kern",
+      "kind": "soldered_lead_bridge",
+      "side": "solder",
+      "from": {
+        "id": "R5:2",
+        "reference": "R5",
+        "pin": "2",
+        "net": "Net-(R5-Pad2)",
+        "hole": "H_R11_C20",
+        "position_mm": [
+          48.26,
+          25.4
+        ],
+        "domain": "kern"
+      },
+      "to": {
+        "id": "U3:4",
+        "reference": "U3",
+        "pin": "4",
+        "net": "Net-(R5-Pad2)",
+        "hole": "H_R11_C19",
+        "position_mm": [
+          45.72,
+          25.4
+        ],
+        "domain": "kern"
+      },
+      "path_mm": [
+        [
+          48.26,
+          25.4
+        ],
+        [
+          45.72,
+          25.4
+        ]
+      ],
+      "path_length_mm": 2.54,
+      "suggested_cut_length_mm": null,
+      "termination_instruction": "Continuity-check target holes first; solder only the named endpoints. Keep jumper insulation intact at all other contacts/crossings."
+    }
+  ],
+  "crossings": [
+    {
+      "id": "C01",
+      "over": "W03",
+      "under": "W02",
+      "position_component_side_mm": [
+        44.45,
+        8.89
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C02",
+      "over": "W06",
+      "under": "W02",
+      "position_component_side_mm": [
+        39.37,
+        8.89
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C03",
+      "over": "W15",
+      "under": "W02",
+      "position_component_side_mm": [
+        36.83,
+        8.89
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C04",
+      "over": "W16",
+      "under": "W02",
+      "position_component_side_mm": [
+        46.99,
+        8.89
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C05",
+      "over": "W06",
+      "under": "W03",
+      "position_component_side_mm": [
+        39.37,
+        17.78
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C06",
+      "over": "W10",
+      "under": "W07",
+      "position_component_side_mm": [
+        59.69,
+        21.59
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C07",
+      "over": "W12",
+      "under": "W07",
+      "position_component_side_mm": [
+        59.69,
+        20.32
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C08",
+      "over": "W14",
+      "under": "W07",
+      "position_component_side_mm": [
+        59.69,
+        22.225
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C09",
+      "over": "W11",
+      "under": "W08",
+      "position_component_side_mm": [
+        52.07,
+        13.97
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C10",
+      "over": "W14",
+      "under": "W08",
+      "position_component_side_mm": [
+        58.42,
+        13.97
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C11",
+      "over": "W20",
+      "under": "W08",
+      "position_component_side_mm": [
+        55.88,
+        13.97
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C12",
+      "over": "W10",
+      "under": "W09",
+      "position_component_side_mm": [
+        66.04,
+        31.75
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C13",
+      "over": "W13",
+      "under": "W09",
+      "position_component_side_mm": [
+        62.23,
+        31.75
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C14",
+      "over": "W14",
+      "under": "W09",
+      "position_component_side_mm": [
+        60.96,
+        31.75
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C15",
+      "over": "W13",
+      "under": "W10",
+      "position_component_side_mm": [
+        62.23,
+        21.59
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C16",
+      "over": "W14",
+      "under": "W10",
+      "position_component_side_mm": [
+        58.42,
+        21.59
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C17",
+      "over": "W16",
+      "under": "W11",
+      "position_component_side_mm": [
+        52.07,
+        14.605
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C18",
+      "over": "W20",
+      "under": "W11",
+      "position_component_side_mm": [
+        52.07,
+        19.05
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C19",
+      "over": "W14",
+      "under": "W12",
+      "position_component_side_mm": [
+        58.42,
+        20.32
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C20",
+      "over": "W20",
+      "under": "W16",
+      "position_component_side_mm": [
+        53.34,
+        19.05
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C21",
+      "over": "W16",
+      "under": "W24",
+      "position_component_side_mm": [
+        46.99,
+        10.16
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C22",
+      "over": "W22",
+      "under": "W18",
+      "position_component_side_mm": [
+        73.66,
+        15.24
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    },
+    {
+      "id": "C23",
+      "over": "W21",
+      "under": "W26",
+      "position_component_side_mm": [
+        46.99,
+        25.4
+      ],
+      "instruction": "Insulated overpass, no junction. Check physical height and retain insulation."
+    }
+  ],
+  "physical_conditions": [
+    "Confirm actual shield variant and 316-hole mask.",
+    "Continuity-map every occupied proto hole; unknown factory copper must not short distinct nets or isolation domains.",
+    "No candidate SMD fanout/socket-row joins are used as established connections.",
+    "Check 0.5 mm estimated header/grid registration, finished holes and stack-height clearance.",
+    "J8 retains its original ten-pin order, including four unused pins; its connector bay spans the external signal domains.",
+    "This placement is not an isolation/creepage certification. Do not energize an unverified physical assembly."
+  ],
+  "notes": [
+    "All unspecified substrate copper remains unknown; no inferred factory join completes a planned net.",
+    "Jumper paths are assembly centreline guides, not PCB traces or fabrication geometry.",
+    "Insulation is continuous except at termination pads; crossing paths are separate wires, never implicit junctions.",
+    "Route insulated overpasses at crossings and check stack height; the 2D drawing does not prove 3D clearance.",
+    "The joint-avoidance radius is a planning parameter, not a guaranteed wire-diameter/current rating.",
+    "Adjacent orthogonal holes on the same schematic net may use a short soldered component-lead bridge, after continuity verification."
+  ]
+}

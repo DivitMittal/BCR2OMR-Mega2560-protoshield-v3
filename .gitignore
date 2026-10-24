@@ -29,3 +29,7 @@ hardware/**/*-backups/
 
 ## Local KiCad/Konnect diagnostic exports (contain machine-specific paths)
 .validation/
+
+## Python generator caches
+**/__pycache__/
+**/*.py[cod]
