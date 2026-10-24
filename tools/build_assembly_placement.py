@@ -87,7 +87,9 @@ def main():
         for r,p in nodes: pin_net[(r,p)]=n.get("name")
     original=pcbnew.LoadBoard(str(SOURCE/(NAME+".kicad_pcb")))
     original_fps={f.GetReference():f for f in original.GetFootprints()}
-    references=["U1","U2","U3","J8"]+spec["free_order"]
+    assert not set(spec["fixed"]).intersection(spec["free_order"]),"A fixed component cannot also be in free_order"
+    references=list(spec["fixed"])+spec["free_order"]
+    assert set(references)==set(components)-{f"J{i}" for i in range(1,8)},"The placement specification must include every add-on component exactly once"
     # Compare schematic and PCB connectivity partitions, allowing net-name
     # spelling changes but no changes in the actual reference/pin grouping.
     pcb_groups={}
