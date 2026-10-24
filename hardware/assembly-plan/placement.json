@@ -1,0 +1,2651 @@
+{
+  "status": "conditional assembly draft; substrate continuity and mechanical validation outstanding",
+  "source_sha256": {
+    ".kicad_sch": "b7271edb3f9150eea3219c0d7f17a7d6190762173893cc7115e4c597f02d0677",
+    ".kicad_pcb": "556e563c03f5e3e58a4d6dc5fe828c84cf780d398d2b19a070f069b9355ea42b"
+  },
+  "source_components": {
+    "D1": {
+      "value": "LED",
+      "footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    "D2": {
+      "value": "LED",
+      "footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    "D3": {
+      "value": "LED",
+      "footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    "D4": {
+      "value": "LED",
+      "footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    "D5": {
+      "value": "LED",
+      "footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    "J1": {
+      "value": "Power",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+    },
+    "J2": {
+      "value": "PWM",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
+    },
+    "J3": {
+      "value": "Analog",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+    },
+    "J4": {
+      "value": "PWM",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+    },
+    "J5": {
+      "value": "Analog",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+    },
+    "J6": {
+      "value": "Communication",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+    },
+    "J7": {
+      "value": "Digital",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x18_P2.54mm_Vertical"
+    },
+    "J8": {
+      "value": "Conn_01x10",
+      "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
+    },
+    "Q2": {
+      "value": "2N7000",
+      "footprint": "Package_TO_SOT_THT:TO-92_Inline"
+    },
+    "R1": {
+      "value": "4.7K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "R2": {
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "R3": {
+      "value": "2.2K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "R4": {
+      "value": "1K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "R5": {
+      "value": "10K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "R6": {
+      "value": "5.6K",
+      "footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    "U1": {
+      "value": "PC817",
+      "footprint": "Package_DIP:DIP-4_W7.62mm"
+    },
+    "U2": {
+      "value": "PC817",
+      "footprint": "Package_DIP:DIP-4_W7.62mm"
+    },
+    "U3": {
+      "value": "PC817",
+      "footprint": "Package_DIP:DIP-4_W7.62mm"
+    }
+  },
+  "source_nets": [
+    {
+      "name": "+3V3",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "+5V",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "5"
+        },
+        {
+          "reference": "J7",
+          "pin": "35"
+        },
+        {
+          "reference": "J7",
+          "pin": "36"
+        }
+      ]
+    },
+    {
+      "name": "+24VDC OmronPS",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "9"
+        },
+        {
+          "reference": "R1",
+          "pin": "1"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "/*2",
+      "nodes": [
+        {
+          "reference": "D1",
+          "pin": "2"
+        },
+        {
+          "reference": "J4",
+          "pin": "6"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "/*3",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/*4",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "4"
+        },
+        {
+          "reference": "R4",
+          "pin": "1"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "/*5",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/*6",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "/*7",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "/*8",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "name": "/*9",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "name": "/*10",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/*11",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/*12",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "/*13",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/*44",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "11"
+        }
+      ]
+    },
+    {
+      "name": "/*45",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "12"
+        }
+      ]
+    },
+    {
+      "name": "/*46",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "9"
+        }
+      ]
+    },
+    {
+      "name": "/*52",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/22",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "33"
+        }
+      ]
+    },
+    {
+      "name": "/23",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "34"
+        }
+      ]
+    },
+    {
+      "name": "/24",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "31"
+        }
+      ]
+    },
+    {
+      "name": "/25",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "32"
+        }
+      ]
+    },
+    {
+      "name": "/26",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "29"
+        }
+      ]
+    },
+    {
+      "name": "/27",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "30"
+        }
+      ]
+    },
+    {
+      "name": "/28",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "27"
+        }
+      ]
+    },
+    {
+      "name": "/29",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "28"
+        }
+      ]
+    },
+    {
+      "name": "/30",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "25"
+        }
+      ]
+    },
+    {
+      "name": "/31",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "26"
+        }
+      ]
+    },
+    {
+      "name": "/32",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "23"
+        }
+      ]
+    },
+    {
+      "name": "/33",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "24"
+        }
+      ]
+    },
+    {
+      "name": "/34",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "21"
+        }
+      ]
+    },
+    {
+      "name": "/35",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "22"
+        }
+      ]
+    },
+    {
+      "name": "/36",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "19"
+        }
+      ]
+    },
+    {
+      "name": "/37",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "20"
+        }
+      ]
+    },
+    {
+      "name": "/38",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "17"
+        }
+      ]
+    },
+    {
+      "name": "/39",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "18"
+        }
+      ]
+    },
+    {
+      "name": "/40",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "15"
+        }
+      ]
+    },
+    {
+      "name": "/41",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "16"
+        }
+      ]
+    },
+    {
+      "name": "/42",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "13"
+        }
+      ]
+    },
+    {
+      "name": "/43",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "14"
+        }
+      ]
+    },
+    {
+      "name": "/47",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "10"
+        }
+      ]
+    },
+    {
+      "name": "/48",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/49",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/50",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/51",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "/53",
+      "nodes": [
+        {
+          "reference": "J7",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "/A0",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "/A1",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "/A2",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/A3",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "/A4",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/A5",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "/A6",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/A7",
+      "nodes": [
+        {
+          "reference": "J3",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/A8",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "/A9",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "/A10",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/A11",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "/A12",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/A13",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "/A14",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/A15",
+      "nodes": [
+        {
+          "reference": "J5",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/AREF",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/IOREF",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "/RX0/0",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/RX1/19",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "6"
+        }
+      ]
+    },
+    {
+      "name": "/RX2/17",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "4"
+        }
+      ]
+    },
+    {
+      "name": "/RX3/15",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "/SCL/21",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "1"
+        },
+        {
+          "reference": "J6",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "/SDA/20",
+      "nodes": [
+        {
+          "reference": "J2",
+          "pin": "2"
+        },
+        {
+          "reference": "J6",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/TX0/1",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "7"
+        }
+      ]
+    },
+    {
+      "name": "/TX1/18",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "5"
+        }
+      ]
+    },
+    {
+      "name": "/TX2/16",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "/TX3/14",
+      "nodes": [
+        {
+          "reference": "J6",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "/~{RESET}",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "DM290 IN0",
+      "nodes": [
+        {
+          "reference": "D4",
+          "pin": "1"
+        },
+        {
+          "reference": "J8",
+          "pin": "10"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "GND",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "6"
+        },
+        {
+          "reference": "J1",
+          "pin": "7"
+        },
+        {
+          "reference": "J2",
+          "pin": "4"
+        },
+        {
+          "reference": "J7",
+          "pin": "1"
+        },
+        {
+          "reference": "J7",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "3"
+        },
+        {
+          "reference": "U3",
+          "pin": "2"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Kern 12VDC",
+      "nodes": [
+        {
+          "reference": "D5",
+          "pin": "2"
+        },
+        {
+          "reference": "J8",
+          "pin": "8"
+        },
+        {
+          "reference": "R2",
+          "pin": "1"
+        },
+        {
+          "reference": "R3",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern GND",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "7"
+        },
+        {
+          "reference": "Q2",
+          "pin": "1"
+        },
+        {
+          "reference": "R6",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern LE Signal",
+      "nodes": [
+        {
+          "reference": "D2",
+          "pin": "1"
+        },
+        {
+          "reference": "D3",
+          "pin": "1"
+        },
+        {
+          "reference": "J8",
+          "pin": "6"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern OMR Signal",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "5"
+        },
+        {
+          "reference": "Q2",
+          "pin": "3"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D1-K)",
+      "nodes": [
+        {
+          "reference": "D1",
+          "pin": "1"
+        },
+        {
+          "reference": "U1",
+          "pin": "4"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Net-(D2-A)",
+      "nodes": [
+        {
+          "reference": "D2",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D3-A)",
+      "nodes": [
+        {
+          "reference": "D3",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D4-A)",
+      "nodes": [
+        {
+          "reference": "D4",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "3"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "Net-(D5-K)",
+      "nodes": [
+        {
+          "reference": "D5",
+          "pin": "1"
+        },
+        {
+          "reference": "R5",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(Q2-G)",
+      "nodes": [
+        {
+          "reference": "Q2",
+          "pin": "2"
+        },
+        {
+          "reference": "R6",
+          "pin": "1"
+        },
+        {
+          "reference": "U3",
+          "pin": "3"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R1-Pad2)",
+      "nodes": [
+        {
+          "reference": "R1",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "4"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "Net-(R2-Pad2)",
+      "nodes": [
+        {
+          "reference": "R2",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R3-Pad2)",
+      "nodes": [
+        {
+          "reference": "R3",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R4-Pad2)",
+      "nodes": [
+        {
+          "reference": "R4",
+          "pin": "2"
+        },
+        {
+          "reference": "U3",
+          "pin": "1"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Net-(R5-Pad2)",
+      "nodes": [
+        {
+          "reference": "R5",
+          "pin": "2"
+        },
+        {
+          "reference": "U3",
+          "pin": "4"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "VCC",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "unconnected-(J1-Pin_1-Pad1)",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "unconnected-(J8-Pin_1-Pad1)",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "unconnected-(J8-Pin_2-Pad2)",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "unconnected-(J8-Pin_3-Pad3)",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "unconnected-(J8-Pin_4-Pad4)",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "4"
+        }
+      ]
+    }
+  ],
+  "assembly_nets": [
+    {
+      "name": "+24VDC OmronPS",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "9"
+        },
+        {
+          "reference": "R1",
+          "pin": "1"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "/*2",
+      "nodes": [
+        {
+          "reference": "D1",
+          "pin": "2"
+        },
+        {
+          "reference": "J4",
+          "pin": "6"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "/*4",
+      "nodes": [
+        {
+          "reference": "J4",
+          "pin": "4"
+        },
+        {
+          "reference": "R4",
+          "pin": "1"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "DM290 IN0",
+      "nodes": [
+        {
+          "reference": "D4",
+          "pin": "1"
+        },
+        {
+          "reference": "J8",
+          "pin": "10"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "GND",
+      "nodes": [
+        {
+          "reference": "J1",
+          "pin": "6"
+        },
+        {
+          "reference": "J1",
+          "pin": "7"
+        },
+        {
+          "reference": "J2",
+          "pin": "4"
+        },
+        {
+          "reference": "J7",
+          "pin": "1"
+        },
+        {
+          "reference": "J7",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "3"
+        },
+        {
+          "reference": "U3",
+          "pin": "2"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Kern 12VDC",
+      "nodes": [
+        {
+          "reference": "D5",
+          "pin": "2"
+        },
+        {
+          "reference": "J8",
+          "pin": "8"
+        },
+        {
+          "reference": "R2",
+          "pin": "1"
+        },
+        {
+          "reference": "R3",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern GND",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "7"
+        },
+        {
+          "reference": "Q2",
+          "pin": "1"
+        },
+        {
+          "reference": "R6",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern LE Signal",
+      "nodes": [
+        {
+          "reference": "D2",
+          "pin": "1"
+        },
+        {
+          "reference": "D3",
+          "pin": "1"
+        },
+        {
+          "reference": "J8",
+          "pin": "6"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Kern OMR Signal",
+      "nodes": [
+        {
+          "reference": "J8",
+          "pin": "5"
+        },
+        {
+          "reference": "Q2",
+          "pin": "3"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D1-K)",
+      "nodes": [
+        {
+          "reference": "D1",
+          "pin": "1"
+        },
+        {
+          "reference": "U1",
+          "pin": "4"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Net-(D2-A)",
+      "nodes": [
+        {
+          "reference": "D2",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D3-A)",
+      "nodes": [
+        {
+          "reference": "D3",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "2"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(D4-A)",
+      "nodes": [
+        {
+          "reference": "D4",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "3"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "Net-(D5-K)",
+      "nodes": [
+        {
+          "reference": "D5",
+          "pin": "1"
+        },
+        {
+          "reference": "R5",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(Q2-G)",
+      "nodes": [
+        {
+          "reference": "Q2",
+          "pin": "2"
+        },
+        {
+          "reference": "R6",
+          "pin": "1"
+        },
+        {
+          "reference": "U3",
+          "pin": "3"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R1-Pad2)",
+      "nodes": [
+        {
+          "reference": "R1",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "4"
+        }
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "name": "Net-(R2-Pad2)",
+      "nodes": [
+        {
+          "reference": "R2",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R3-Pad2)",
+      "nodes": [
+        {
+          "reference": "R3",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "1"
+        }
+      ],
+      "domain": "kern"
+    },
+    {
+      "name": "Net-(R4-Pad2)",
+      "nodes": [
+        {
+          "reference": "R4",
+          "pin": "2"
+        },
+        {
+          "reference": "U3",
+          "pin": "1"
+        }
+      ],
+      "domain": "arduino"
+    },
+    {
+      "name": "Net-(R5-Pad2)",
+      "nodes": [
+        {
+          "reference": "R5",
+          "pin": "2"
+        },
+        {
+          "reference": "U3",
+          "pin": "4"
+        }
+      ],
+      "domain": "kern"
+    }
+  ],
+  "components": [
+    {
+      "reference": "D1",
+      "pin1_hole": "H_R04_C14",
+      "rotation_deg": 270,
+      "pads": {
+        "1": [
+          33.02,
+          7.62
+        ],
+        "2": [
+          33.02,
+          10.16
+        ]
+      },
+      "bbox_mm": [
+        28.415000000000003,
+        6.385,
+        34.255,
+        11.395
+      ],
+      "holes": {
+        "1": "H_R04_C14",
+        "2": "H_R05_C14"
+      },
+      "anchor_mm": [
+        33.02,
+        7.62
+      ],
+      "domain": "arduino",
+      "value": "LED",
+      "schematic_footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm",
+      "assembly_footprint": "LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    {
+      "reference": "D2",
+      "pin1_hole": "H_R09_C23",
+      "rotation_deg": 180,
+      "pads": {
+        "1": [
+          55.88,
+          20.32
+        ],
+        "2": [
+          53.34,
+          20.32
+        ]
+      },
+      "bbox_mm": [
+        52.105000000000004,
+        15.715,
+        57.115,
+        21.555
+      ],
+      "holes": {
+        "1": "H_R09_C23",
+        "2": "H_R09_C22"
+      },
+      "anchor_mm": [
+        55.88,
+        20.32
+      ],
+      "domain": "kern",
+      "value": "LED",
+      "schematic_footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm",
+      "assembly_footprint": "LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    {
+      "reference": "D3",
+      "pin1_hole": "H_R09_C25",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          60.96,
+          20.32
+        ],
+        "2": [
+          63.5,
+          20.32
+        ]
+      },
+      "bbox_mm": [
+        59.725,
+        19.085,
+        64.735,
+        24.925
+      ],
+      "holes": {
+        "1": "H_R09_C25",
+        "2": "H_R09_C26"
+      },
+      "anchor_mm": [
+        60.96,
+        20.32
+      ],
+      "domain": "kern",
+      "value": "LED",
+      "schematic_footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm",
+      "assembly_footprint": "LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    {
+      "reference": "D4",
+      "pin1_hole": "H_R08_C31",
+      "rotation_deg": 90,
+      "pads": {
+        "1": [
+          76.2,
+          17.78
+        ],
+        "2": [
+          76.2,
+          15.24
+        ]
+      },
+      "bbox_mm": [
+        74.965,
+        14.005,
+        80.805,
+        19.015
+      ],
+      "holes": {
+        "1": "H_R08_C31",
+        "2": "H_R07_C31"
+      },
+      "anchor_mm": [
+        76.2,
+        17.78
+      ],
+      "domain": "cognex24",
+      "value": "LED",
+      "schematic_footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm",
+      "assembly_footprint": "LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    {
+      "reference": "D5",
+      "pin1_hole": "H_R11_C22",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          53.34,
+          25.4
+        ],
+        "2": [
+          55.88,
+          25.4
+        ]
+      },
+      "bbox_mm": [
+        52.105000000000004,
+        24.165,
+        57.115,
+        30.005
+      ],
+      "holes": {
+        "1": "H_R11_C22",
+        "2": "H_R11_C23"
+      },
+      "anchor_mm": [
+        53.34,
+        25.4
+      ],
+      "domain": "kern",
+      "value": "LED",
+      "schematic_footprint": "LED_THT:LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm",
+      "assembly_footprint": "LED_D1.8mm_W1.8mm_H2.4mm_Horizontal_O1.27mm_Z4.9mm"
+    },
+    {
+      "reference": "J8",
+      "pin1_hole": "H_R14_C21",
+      "rotation_deg": 90,
+      "pads": {
+        "1": [
+          50.8,
+          33.02
+        ],
+        "2": [
+          53.34,
+          33.02
+        ],
+        "3": [
+          55.88,
+          33.02
+        ],
+        "4": [
+          58.42,
+          33.02
+        ],
+        "5": [
+          60.96,
+          33.02
+        ],
+        "6": [
+          63.5,
+          33.02
+        ],
+        "7": [
+          66.04,
+          33.02
+        ],
+        "8": [
+          68.58,
+          33.02
+        ],
+        "9": [
+          71.12,
+          33.02
+        ],
+        "10": [
+          73.66,
+          33.02
+        ]
+      },
+      "bbox_mm": [
+        49.004999999999995,
+        31.225,
+        75.455,
+        34.815000000000005
+      ],
+      "holes": {
+        "1": "H_R14_C21",
+        "2": "H_R14_C22",
+        "3": "H_R14_C23",
+        "4": "H_R14_C24",
+        "5": "H_R14_C25",
+        "6": "H_R14_C26",
+        "7": "H_R14_C27",
+        "8": "H_R14_C28",
+        "9": "H_R14_C29",
+        "10": "H_R14_C30"
+      },
+      "anchor_mm": [
+        50.8,
+        33.02
+      ],
+      "domain": "external_connector",
+      "value": "Conn_01x10",
+      "schematic_footprint": "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical",
+      "assembly_footprint": "PinSocket_1x10_P2.54mm_Vertical"
+    },
+    {
+      "reference": "Q2",
+      "pin1_hole": "H_R06_C22",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          53.34,
+          12.7
+        ],
+        "2": [
+          55.88,
+          12.7
+        ],
+        "3": [
+          58.42,
+          12.7
+        ]
+      },
+      "bbox_mm": [
+        52.30500000000001,
+        9.945,
+        59.455000000000005,
+        14.735
+      ],
+      "holes": {
+        "1": "H_R06_C22",
+        "2": "H_R06_C23",
+        "3": "H_R06_C24"
+      },
+      "anchor_mm": [
+        53.34,
+        12.7
+      ],
+      "domain": "kern",
+      "value": "2N7000",
+      "schematic_footprint": "Package_TO_SOT_THT:TO-92_Inline",
+      "assembly_footprint": "TO-92_Inline_Wide"
+    },
+    {
+      "reference": "R1",
+      "pin1_hole": "H_R10_C30",
+      "rotation_deg": 90,
+      "pads": {
+        "1": [
+          73.66,
+          22.86
+        ],
+        "2": [
+          73.66,
+          20.32
+        ]
+      },
+      "bbox_mm": [
+        72.585,
+        19.345,
+        74.735,
+        23.935
+      ],
+      "holes": {
+        "1": "H_R10_C30",
+        "2": "H_R09_C30"
+      },
+      "anchor_mm": [
+        73.66,
+        22.86
+      ],
+      "domain": "cognex24",
+      "value": "4.7K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "R2",
+      "pin1_hole": "H_R07_C25",
+      "rotation_deg": 90,
+      "pads": {
+        "1": [
+          60.96,
+          15.24
+        ],
+        "2": [
+          60.96,
+          12.7
+        ]
+      },
+      "bbox_mm": [
+        59.885,
+        11.725,
+        62.035000000000004,
+        16.315
+      ],
+      "holes": {
+        "1": "H_R07_C25",
+        "2": "H_R06_C25"
+      },
+      "anchor_mm": [
+        60.96,
+        15.24
+      ],
+      "domain": "kern",
+      "value": "2.2K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "R3",
+      "pin1_hole": "H_R05_C21",
+      "rotation_deg": 180,
+      "pads": {
+        "1": [
+          50.8,
+          10.16
+        ],
+        "2": [
+          48.26,
+          10.16
+        ]
+      },
+      "bbox_mm": [
+        47.285,
+        9.085,
+        51.875,
+        11.235
+      ],
+      "holes": {
+        "1": "H_R05_C21",
+        "2": "H_R05_C20"
+      },
+      "anchor_mm": [
+        50.8,
+        10.16
+      ],
+      "domain": "kern",
+      "value": "2.2K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "R4",
+      "pin1_hole": "H_R08_C15",
+      "rotation_deg": 270,
+      "pads": {
+        "1": [
+          35.56,
+          17.78
+        ],
+        "2": [
+          35.56,
+          20.32
+        ]
+      },
+      "bbox_mm": [
+        34.485,
+        16.705000000000002,
+        36.635000000000005,
+        21.295
+      ],
+      "holes": {
+        "1": "H_R08_C15",
+        "2": "H_R09_C15"
+      },
+      "anchor_mm": [
+        35.56,
+        17.78
+      ],
+      "domain": "arduino",
+      "value": "1K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "R5",
+      "pin1_hole": "H_R10_C20",
+      "rotation_deg": 270,
+      "pads": {
+        "1": [
+          48.26,
+          22.86
+        ],
+        "2": [
+          48.26,
+          25.4
+        ]
+      },
+      "bbox_mm": [
+        47.184999999999995,
+        21.785,
+        49.335,
+        26.375
+      ],
+      "holes": {
+        "1": "H_R10_C20",
+        "2": "H_R11_C20"
+      },
+      "anchor_mm": [
+        48.26,
+        22.86
+      ],
+      "domain": "kern",
+      "value": "10K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "R6",
+      "pin1_hole": "H_R09_C20",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          48.26,
+          20.32
+        ],
+        "2": [
+          50.8,
+          20.32
+        ]
+      },
+      "bbox_mm": [
+        47.184999999999995,
+        19.245,
+        51.775,
+        21.395
+      ],
+      "holes": {
+        "1": "H_R09_C20",
+        "2": "H_R09_C21"
+      },
+      "anchor_mm": [
+        48.26,
+        20.32
+      ],
+      "domain": "kern",
+      "value": "5.6K",
+      "schematic_footprint": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical",
+      "assembly_footprint": "R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical"
+    },
+    {
+      "reference": "U1",
+      "pin1_hole": "H_R05_C19",
+      "rotation_deg": 180,
+      "pads": {
+        "1": [
+          45.72,
+          10.16
+        ],
+        "2": [
+          45.72,
+          7.62
+        ],
+        "3": [
+          38.1,
+          7.62
+        ],
+        "4": [
+          38.1,
+          10.16
+        ]
+      },
+      "bbox_mm": [
+        37.025,
+        6.065,
+        46.805,
+        11.705
+      ],
+      "holes": {
+        "1": "H_R05_C19",
+        "2": "H_R04_C19",
+        "3": "H_R04_C16",
+        "4": "H_R05_C16"
+      },
+      "anchor_mm": [
+        45.72,
+        10.16
+      ],
+      "domain": "isolation_boundary",
+      "value": "PC817",
+      "schematic_footprint": "Package_DIP:DIP-4_W7.62mm",
+      "assembly_footprint": "DIP-4_W7.62mm"
+    },
+    {
+      "reference": "U2",
+      "pin1_hole": "H_R05_C26",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          63.5,
+          10.16
+        ],
+        "2": [
+          63.5,
+          12.7
+        ],
+        "3": [
+          71.12,
+          12.7
+        ],
+        "4": [
+          71.12,
+          10.16
+        ]
+      },
+      "bbox_mm": [
+        62.415,
+        8.615,
+        72.195,
+        14.254999999999999
+      ],
+      "holes": {
+        "1": "H_R05_C26",
+        "2": "H_R06_C26",
+        "3": "H_R06_C29",
+        "4": "H_R05_C29"
+      },
+      "anchor_mm": [
+        63.5,
+        10.16
+      ],
+      "domain": "isolation_boundary",
+      "value": "PC817",
+      "schematic_footprint": "Package_DIP:DIP-4_W7.62mm",
+      "assembly_footprint": "DIP-4_W7.62mm"
+    },
+    {
+      "reference": "U3",
+      "pin1_hole": "H_R11_C16",
+      "rotation_deg": 0,
+      "pads": {
+        "1": [
+          38.1,
+          25.4
+        ],
+        "2": [
+          38.1,
+          27.94
+        ],
+        "3": [
+          45.72,
+          27.94
+        ],
+        "4": [
+          45.72,
+          25.4
+        ]
+      },
+      "bbox_mm": [
+        37.015,
+        23.854999999999997,
+        46.795,
+        29.494999999999997
+      ],
+      "holes": {
+        "1": "H_R11_C16",
+        "2": "H_R12_C16",
+        "3": "H_R12_C19",
+        "4": "H_R11_C19"
+      },
+      "anchor_mm": [
+        38.1,
+        25.4
+      ],
+      "domain": "isolation_boundary",
+      "value": "PC817",
+      "schematic_footprint": "Package_DIP:DIP-4_W7.62mm",
+      "assembly_footprint": "DIP-4_W7.62mm"
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "D1:1",
+      "reference": "D1",
+      "pin": "1",
+      "net": "Net-(D1-K)",
+      "hole": "H_R04_C14",
+      "position_mm": [
+        33.02,
+        7.62
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "D1:2",
+      "reference": "D1",
+      "pin": "2",
+      "net": "/*2",
+      "hole": "H_R05_C14",
+      "position_mm": [
+        33.02,
+        10.16
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "D2:1",
+      "reference": "D2",
+      "pin": "1",
+      "net": "Kern LE Signal",
+      "hole": "H_R09_C23",
+      "position_mm": [
+        55.88,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "D2:2",
+      "reference": "D2",
+      "pin": "2",
+      "net": "Net-(D2-A)",
+      "hole": "H_R09_C22",
+      "position_mm": [
+        53.34,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "D3:1",
+      "reference": "D3",
+      "pin": "1",
+      "net": "Kern LE Signal",
+      "hole": "H_R09_C25",
+      "position_mm": [
+        60.96,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "D3:2",
+      "reference": "D3",
+      "pin": "2",
+      "net": "Net-(D3-A)",
+      "hole": "H_R09_C26",
+      "position_mm": [
+        63.5,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "D4:1",
+      "reference": "D4",
+      "pin": "1",
+      "net": "DM290 IN0",
+      "hole": "H_R08_C31",
+      "position_mm": [
+        76.2,
+        17.78
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "D4:2",
+      "reference": "D4",
+      "pin": "2",
+      "net": "Net-(D4-A)",
+      "hole": "H_R07_C31",
+      "position_mm": [
+        76.2,
+        15.24
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "D5:1",
+      "reference": "D5",
+      "pin": "1",
+      "net": "Net-(D5-K)",
+      "hole": "H_R11_C22",
+      "position_mm": [
+        53.34,
+        25.4
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "D5:2",
+      "reference": "D5",
+      "pin": "2",
+      "net": "Kern 12VDC",
+      "hole": "H_R11_C23",
+      "position_mm": [
+        55.88,
+        25.4
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "J8:5",
+      "reference": "J8",
+      "pin": "5",
+      "net": "Kern OMR Signal",
+      "hole": "H_R14_C25",
+      "position_mm": [
+        60.96,
+        33.02
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "J8:6",
+      "reference": "J8",
+      "pin": "6",
+      "net": "Kern LE Signal",
+      "hole": "H_R14_C26",
+      "position_mm": [
+        63.5,
+        33.02
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "J8:7",
+      "reference": "J8",
+      "pin": "7",
+      "net": "Kern GND",
+      "hole": "H_R14_C27",
+      "position_mm": [
+        66.04,
+        33.02
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "J8:8",
+      "reference": "J8",
+      "pin": "8",
+      "net": "Kern 12VDC",
+      "hole": "H_R14_C28",
+      "position_mm": [
+        68.58,
+        33.02
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "J8:9",
+      "reference": "J8",
+      "pin": "9",
+      "net": "+24VDC OmronPS",
+      "hole": "H_R14_C29",
+      "position_mm": [
+        71.12,
+        33.02
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "J8:10",
+      "reference": "J8",
+      "pin": "10",
+      "net": "DM290 IN0",
+      "hole": "H_R14_C30",
+      "position_mm": [
+        73.66,
+        33.02
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "Q2:1",
+      "reference": "Q2",
+      "pin": "1",
+      "net": "Kern GND",
+      "hole": "H_R06_C22",
+      "position_mm": [
+        53.34,
+        12.7
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "Q2:2",
+      "reference": "Q2",
+      "pin": "2",
+      "net": "Net-(Q2-G)",
+      "hole": "H_R06_C23",
+      "position_mm": [
+        55.88,
+        12.7
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "Q2:3",
+      "reference": "Q2",
+      "pin": "3",
+      "net": "Kern OMR Signal",
+      "hole": "H_R06_C24",
+      "position_mm": [
+        58.42,
+        12.7
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R1:1",
+      "reference": "R1",
+      "pin": "1",
+      "net": "+24VDC OmronPS",
+      "hole": "H_R10_C30",
+      "position_mm": [
+        73.66,
+        22.86
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "R1:2",
+      "reference": "R1",
+      "pin": "2",
+      "net": "Net-(R1-Pad2)",
+      "hole": "H_R09_C30",
+      "position_mm": [
+        73.66,
+        20.32
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "R2:1",
+      "reference": "R2",
+      "pin": "1",
+      "net": "Kern 12VDC",
+      "hole": "H_R07_C25",
+      "position_mm": [
+        60.96,
+        15.24
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R2:2",
+      "reference": "R2",
+      "pin": "2",
+      "net": "Net-(R2-Pad2)",
+      "hole": "H_R06_C25",
+      "position_mm": [
+        60.96,
+        12.7
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R3:1",
+      "reference": "R3",
+      "pin": "1",
+      "net": "Kern 12VDC",
+      "hole": "H_R05_C21",
+      "position_mm": [
+        50.8,
+        10.16
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R3:2",
+      "reference": "R3",
+      "pin": "2",
+      "net": "Net-(R3-Pad2)",
+      "hole": "H_R05_C20",
+      "position_mm": [
+        48.26,
+        10.16
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R4:1",
+      "reference": "R4",
+      "pin": "1",
+      "net": "/*4",
+      "hole": "H_R08_C15",
+      "position_mm": [
+        35.56,
+        17.78
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "R4:2",
+      "reference": "R4",
+      "pin": "2",
+      "net": "Net-(R4-Pad2)",
+      "hole": "H_R09_C15",
+      "position_mm": [
+        35.56,
+        20.32
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "R5:1",
+      "reference": "R5",
+      "pin": "1",
+      "net": "Net-(D5-K)",
+      "hole": "H_R10_C20",
+      "position_mm": [
+        48.26,
+        22.86
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R5:2",
+      "reference": "R5",
+      "pin": "2",
+      "net": "Net-(R5-Pad2)",
+      "hole": "H_R11_C20",
+      "position_mm": [
+        48.26,
+        25.4
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R6:1",
+      "reference": "R6",
+      "pin": "1",
+      "net": "Net-(Q2-G)",
+      "hole": "H_R09_C20",
+      "position_mm": [
+        48.26,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "R6:2",
+      "reference": "R6",
+      "pin": "2",
+      "net": "Kern GND",
+      "hole": "H_R09_C21",
+      "position_mm": [
+        50.8,
+        20.32
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U1:1",
+      "reference": "U1",
+      "pin": "1",
+      "net": "Net-(R3-Pad2)",
+      "hole": "H_R05_C19",
+      "position_mm": [
+        45.72,
+        10.16
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U1:2",
+      "reference": "U1",
+      "pin": "2",
+      "net": "Net-(D2-A)",
+      "hole": "H_R04_C19",
+      "position_mm": [
+        45.72,
+        7.62
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U1:3",
+      "reference": "U1",
+      "pin": "3",
+      "net": "GND",
+      "hole": "H_R04_C16",
+      "position_mm": [
+        38.1,
+        7.62
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "U1:4",
+      "reference": "U1",
+      "pin": "4",
+      "net": "Net-(D1-K)",
+      "hole": "H_R05_C16",
+      "position_mm": [
+        38.1,
+        10.16
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "U2:1",
+      "reference": "U2",
+      "pin": "1",
+      "net": "Net-(R2-Pad2)",
+      "hole": "H_R05_C26",
+      "position_mm": [
+        63.5,
+        10.16
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U2:2",
+      "reference": "U2",
+      "pin": "2",
+      "net": "Net-(D3-A)",
+      "hole": "H_R06_C26",
+      "position_mm": [
+        63.5,
+        12.7
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U2:3",
+      "reference": "U2",
+      "pin": "3",
+      "net": "Net-(D4-A)",
+      "hole": "H_R06_C29",
+      "position_mm": [
+        71.12,
+        12.7
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "U2:4",
+      "reference": "U2",
+      "pin": "4",
+      "net": "Net-(R1-Pad2)",
+      "hole": "H_R05_C29",
+      "position_mm": [
+        71.12,
+        10.16
+      ],
+      "domain": "cognex24"
+    },
+    {
+      "id": "U3:1",
+      "reference": "U3",
+      "pin": "1",
+      "net": "Net-(R4-Pad2)",
+      "hole": "H_R11_C16",
+      "position_mm": [
+        38.1,
+        25.4
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "U3:2",
+      "reference": "U3",
+      "pin": "2",
+      "net": "GND",
+      "hole": "H_R12_C16",
+      "position_mm": [
+        38.1,
+        27.94
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "U3:3",
+      "reference": "U3",
+      "pin": "3",
+      "net": "Net-(Q2-G)",
+      "hole": "H_R12_C19",
+      "position_mm": [
+        45.72,
+        27.94
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "U3:4",
+      "reference": "U3",
+      "pin": "4",
+      "net": "Net-(R5-Pad2)",
+      "hole": "H_R11_C19",
+      "position_mm": [
+        45.72,
+        25.4
+      ],
+      "domain": "kern"
+    },
+    {
+      "id": "HOST:M_D02",
+      "reference": "HOST",
+      "pin": "M_D02",
+      "net": "/*2",
+      "hole": "M_D02",
+      "position_mm": [
+        50.94,
+        -6.7
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "HOST:M_D04",
+      "reference": "HOST",
+      "pin": "M_D04",
+      "net": "/*4",
+      "hole": "M_D04",
+      "position_mm": [
+        45.86,
+        -6.7
+      ],
+      "domain": "arduino"
+    },
+    {
+      "id": "HOST:M_GND_1",
+      "reference": "HOST",
+      "pin": "M_GND_1",
+      "net": "GND",
+      "hole": "M_GND_1",
+      "position_mm": [
+        33.16,
+        41.56
+      ],
+      "domain": "arduino"
+    }
+  ],
+  "validation": {
+    "component_count": 16,
+    "installed_leads": 47,
+    "active_nets": 20,
+    "unique_component_holes": true,
+    "courtyard_collisions": 0,
+    "fixed_keepout_collisions": 0,
+    "source_connectivity_matches": true,
+    "native_tracks": 0,
+    "wire_length_lower_bound_mm": 298.90560617930805,
+    "manufactured_copper_verified": false
+  },
+  "physical_conditions": [
+    "Confirm actual shield variant and 316-hole mask.",
+    "Continuity-map every occupied proto hole; unknown factory copper must not short distinct nets or isolation domains.",
+    "No candidate SMD fanout/socket-row joins are used as established connections.",
+    "Check 0.5 mm estimated header/grid registration, finished holes and stack-height clearance.",
+    "J8 retains its original ten-pin order, including four unused pins; its connector bay spans the external signal domains.",
+    "This placement is not an isolation/creepage certification. Do not energize an unverified physical assembly."
+  ]
+}
