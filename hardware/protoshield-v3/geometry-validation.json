@@ -1,0 +1,17 @@
+{
+  "kicad": "10.0.7",
+  "substrate_pads": 518,
+  "through_holes": 490,
+  "proto_holes": 316,
+  "smd_lands": 28,
+  "locked_footprints": 1,
+  "keepout_regions": 7,
+  "header_contacts_compared": 82,
+  "maximum_header_alignment_error_mm": 1.0658141036401503e-14,
+  "nominal_dimensions_mm": [
+    106,
+    56
+  ],
+  "tracks_and_vias": 0,
+  "limitation": "Internal consistency and template agreement; not proof of physical fidelity or copper continuity"
+}

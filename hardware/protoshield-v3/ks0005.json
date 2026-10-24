@@ -1,0 +1,69 @@
+{
+  "variant": "Keyestudio KS0005 black/yellow MEGA ProtoShield V3 in manufacturer photographs",
+  "readiness": "reference reconstruction; physical validation required before assembly",
+  "origin": "component side, H_R01_C01; +X right, +Y toward analog headers; millimetres",
+  "pitch_mm": 2.54,
+  "socket_rows": {
+    "offset_from_mega_contact_mm": [0,2.54],
+    "count": 46,
+    "status": "Occupied female socket mounting holes inferred from photographed parallel-row construction. Apertures above the board are displaced by perspective. Offset and 46 concealed drills require physical confirmation."
+  },
+  "grid": {
+    "rows": 14,
+    "columns": 32,
+    "populated_column_ranges": [[1,6],[1,6],[1,21],[1,21],[1,32],[9,32],[9,32],[9,32],[9,32],[9,32],[1,32],[1,32],[10,32],[10,32]],
+    "evidence": "KS-FRONT and KS-PHOTO: manually counted mask, corroborated by pixel component centres",
+    "connectivity": "unknown except explicitly documented SMD fanout groups"
+  },
+  "registration": {
+    "mega_reference": "J7 pad 35, +5V, existing project (193.98, 49.20)",
+    "mega_reference_in_model_mm": [86.5, -6.7],
+    "estimated_uncertainty_mm": 0.5,
+    "method": "Affine fit of 315 bare proto-pad centres in KS-PHOTO, then inverse mapping of estimated J7 +5V centre at photo pixel (273,313). Fit gives (86.5364,-6.7315), rounded to 0.1 mm. Header centre itself remains uncertain. See photo-measurements.json.",
+    "main_hole_in_existing_pcb_mm": [107.48, 55.9]
+  },
+  "outline": {
+    "nominal_size_mm": [106,56],
+    "polygon_mm": [[-4.1,-8.6],[98.4,-8.6],[98.4,41.4],[101.9,43.9],[101.9,47.4],[-4.1,47.4]],
+    "status": "nominal envelope; corner step and grid-to-edge offsets estimated from KS-FRONT",
+    "mounting_holes": [],
+    "mounting_holes_status": "No large mounting holes visible in selected photographs; six existing custom-shield mounting holes are not copied"
+  },
+  "assumed_pad_geometry": {
+    "proto_diameter_mm": 1.6,
+    "proto_drill_mm": 0.9,
+    "header_diameter_mm": 1.7,
+    "header_drill_mm": 1.0,
+    "smd_size_mm": [0.65,2.2],
+    "status": "planning assumptions; finished holes and SMD land dimensions require measurement"
+  },
+  "icsp": {
+    "top_left_mm": [-2.54,-6.6],
+    "signals": [["5V","D51","GND"],["D50","D52","RESET"]],
+    "status": "signal order documented by KS-PINOUT; position estimated from KS-FRONT"
+  },
+  "smd28": {
+    "left_mm": 0.9,
+    "upper_y_mm": 12.84,
+    "lower_y_mm": 23.0,
+    "pitch_mm": 1.27,
+    "status": "14 lands per side counted; 1.27 mm pitch and 10.16 mm row spacing estimated, not measured",
+    "fanout_status": "functional mapping documented in KS-PINOUT; continuity not measured"
+  },
+  "obstructions": [
+    {"id":"UPPER_HEADERS","rectangle_mm":[14,-8.3,82,-0.8],"kind":"connector bodies; conservative envelope"},
+    {"id":"LOWER_HEADERS","rectangle_mm":[24,38.5,87,47.2],"kind":"connector bodies; conservative envelope"},
+    {"id":"RIGHT_HEADERS","rectangle_mm":[85,-8.2,96,43],"kind":"Mega contacts and breakout access"},
+    {"id":"ICSP_BODY","rectangle_mm":[-4,-8.2,4.5,-1.2],"kind":"ICSP body; conservative envelope"},
+    {"id":"RESET_BODY","rectangle_mm":[12,36,24,47.2],"kind":"reset button and solder access"},
+    {"id":"LED_SUPPORT","rectangle_mm":[-3,36,10,47.2],"kind":"power/D13 LEDs and supporting SMD components"},
+    {"id":"SMD28_RESERVED","rectangle_mm":[-1,10.5,19,25],"kind":"SMD area; reserve until explicitly used"}
+  ],
+  "sources": [
+    {"id":"KS-DOC","url":"https://docs.keyestudio.com/projects/KS0005/en/latest/docs/KS0005%20keyestudio%20MEGA%20ProtoShield%20V3%20with%20Tiny%20Breadboard.html","use":"nominal size and features"},
+    {"id":"KS-FRONT","url":"https://docs.keyestudio.com/projects/KS0005/en/latest/_images/image-20251114151812668.png","sha256":"30d9dbb21888cebdf26adcecd1e5c88f8b975939697b6a0ab6a160ae2df933ab","pixels":[534,318],"use":"grid mask, outline and fixed features"},
+    {"id":"KS-PHOTO","url":"https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH808/2108/photo/39e3fef523.jpg","sha256":"7e60c78401e17f127e7e4896160612eeb93439ea9de938630ef85dc62ed5c01c","pixels":[1000,1000],"use":"corroborating hole count; different photograph, same publisher"},
+    {"id":"KS-PINOUT","url":"https://docs.keyestudio.com/projects/KS0005/en/latest/_images/image-20251114151910529.png","use":"ICSP, power labels, SMD fanout numbering"},
+    {"id":"KS-BACK","url":"https://docs.keyestudio.com/projects/KS0005/en/latest/_images/image-20251114151839089.png","use":"solder side; insufficient detail to establish hidden copper"}
+  ]
+}

@@ -1,0 +1,1341 @@
+{
+  "default_relation": "unknown",
+  "confirmed_isolated_pads": [],
+  "groups": [
+    {
+      "id": "SIGNAL_3V3",
+      "members": [
+        "M_3V3"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_5V",
+      "members": [
+        "M_5V",
+        "M_RIGHT_R01_C1",
+        "M_RIGHT_R01_C2",
+        "B_RIGHT_R01_C1",
+        "B_RIGHT_R01_C2",
+        "B_RIGHT_R20_C1",
+        "B_RIGHT_R20_C2",
+        "ICSP_R1_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A00",
+      "members": [
+        "M_A00"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A01",
+      "members": [
+        "M_A01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A02",
+      "members": [
+        "M_A02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A03",
+      "members": [
+        "M_A03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A04",
+      "members": [
+        "M_A04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A05",
+      "members": [
+        "M_A05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A06",
+      "members": [
+        "M_A06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A07",
+      "members": [
+        "M_A07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A08",
+      "members": [
+        "M_A08"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A09",
+      "members": [
+        "M_A09"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A10",
+      "members": [
+        "M_A10"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A11",
+      "members": [
+        "M_A11"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A12",
+      "members": [
+        "M_A12"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A13",
+      "members": [
+        "M_A13"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A14",
+      "members": [
+        "M_A14"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_A15",
+      "members": [
+        "M_A15"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_AREF",
+      "members": [
+        "M_AREF"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D00",
+      "members": [
+        "M_D00"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D01",
+      "members": [
+        "M_D01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D02",
+      "members": [
+        "M_D02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D03",
+      "members": [
+        "M_D03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D04",
+      "members": [
+        "M_D04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D05",
+      "members": [
+        "M_D05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D06",
+      "members": [
+        "M_D06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D07",
+      "members": [
+        "M_D07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D08",
+      "members": [
+        "M_D08"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D09",
+      "members": [
+        "M_D09"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D10",
+      "members": [
+        "M_D10"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D11",
+      "members": [
+        "M_D11"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D12",
+      "members": [
+        "M_D12"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D13",
+      "members": [
+        "M_D13"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D14",
+      "members": [
+        "M_D14"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D15",
+      "members": [
+        "M_D15"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D16",
+      "members": [
+        "M_D16"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D17",
+      "members": [
+        "M_D17"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D18",
+      "members": [
+        "M_D18"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D19",
+      "members": [
+        "M_D19"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D20",
+      "members": [
+        "M_D20"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D21",
+      "members": [
+        "M_D21"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D22",
+      "members": [
+        "M_RIGHT_R02_C1",
+        "B_RIGHT_R02_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D23",
+      "members": [
+        "M_RIGHT_R02_C2",
+        "B_RIGHT_R02_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D24",
+      "members": [
+        "M_RIGHT_R03_C1",
+        "B_RIGHT_R03_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D25",
+      "members": [
+        "M_RIGHT_R03_C2",
+        "B_RIGHT_R03_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D26",
+      "members": [
+        "M_RIGHT_R04_C1",
+        "B_RIGHT_R04_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D27",
+      "members": [
+        "M_RIGHT_R04_C2",
+        "B_RIGHT_R04_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D28",
+      "members": [
+        "M_RIGHT_R05_C1",
+        "B_RIGHT_R05_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D29",
+      "members": [
+        "M_RIGHT_R05_C2",
+        "B_RIGHT_R05_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D30",
+      "members": [
+        "M_RIGHT_R06_C1",
+        "B_RIGHT_R06_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D31",
+      "members": [
+        "M_RIGHT_R06_C2",
+        "B_RIGHT_R06_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D32",
+      "members": [
+        "M_RIGHT_R07_C1",
+        "B_RIGHT_R07_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D33",
+      "members": [
+        "M_RIGHT_R07_C2",
+        "B_RIGHT_R07_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D34",
+      "members": [
+        "M_RIGHT_R08_C1",
+        "B_RIGHT_R08_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D35",
+      "members": [
+        "M_RIGHT_R08_C2",
+        "B_RIGHT_R08_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D36",
+      "members": [
+        "M_RIGHT_R09_C1",
+        "B_RIGHT_R09_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D37",
+      "members": [
+        "M_RIGHT_R09_C2",
+        "B_RIGHT_R09_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D38",
+      "members": [
+        "M_RIGHT_R10_C1",
+        "B_RIGHT_R10_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D39",
+      "members": [
+        "M_RIGHT_R10_C2",
+        "B_RIGHT_R10_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D40",
+      "members": [
+        "M_RIGHT_R11_C1",
+        "B_RIGHT_R11_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D41",
+      "members": [
+        "M_RIGHT_R11_C2",
+        "B_RIGHT_R11_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D42",
+      "members": [
+        "M_RIGHT_R12_C1",
+        "B_RIGHT_R12_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D43",
+      "members": [
+        "M_RIGHT_R12_C2",
+        "B_RIGHT_R12_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D44",
+      "members": [
+        "M_RIGHT_R13_C1",
+        "B_RIGHT_R13_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D45",
+      "members": [
+        "M_RIGHT_R13_C2",
+        "B_RIGHT_R13_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D46",
+      "members": [
+        "M_RIGHT_R14_C1",
+        "B_RIGHT_R14_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D47",
+      "members": [
+        "M_RIGHT_R14_C2",
+        "B_RIGHT_R14_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D48",
+      "members": [
+        "M_RIGHT_R15_C1",
+        "B_RIGHT_R15_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D49",
+      "members": [
+        "M_RIGHT_R15_C2",
+        "B_RIGHT_R15_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D50",
+      "members": [
+        "M_RIGHT_R16_C1",
+        "B_RIGHT_R16_C1",
+        "ICSP_R2_C1"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D51",
+      "members": [
+        "M_RIGHT_R16_C2",
+        "B_RIGHT_R16_C2",
+        "ICSP_R1_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D52",
+      "members": [
+        "M_RIGHT_R17_C1",
+        "B_RIGHT_R17_C1",
+        "ICSP_R2_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_D53",
+      "members": [
+        "M_RIGHT_R17_C2",
+        "B_RIGHT_R17_C2"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_GND",
+      "members": [
+        "M_GND_TOP",
+        "M_GND_1",
+        "M_GND_2",
+        "M_RIGHT_R18_C1",
+        "M_RIGHT_R18_C2",
+        "B_RIGHT_R18_C1",
+        "B_RIGHT_R18_C2",
+        "B_RIGHT_R19_C1",
+        "B_RIGHT_R19_C2",
+        "ICSP_R1_C3"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_RESET",
+      "members": [
+        "M_RESET",
+        "ICSP_R2_C3"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "SIGNAL_VIN",
+      "members": [
+        "M_VIN"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT signal labels; continuity not measured"
+    },
+    {
+      "id": "FANOUT_01",
+      "members": [
+        "SMD_01",
+        "H_R11_C01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_02",
+      "members": [
+        "SMD_02",
+        "H_R12_C01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_03",
+      "members": [
+        "SMD_03",
+        "H_R11_C02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_04",
+      "members": [
+        "SMD_04",
+        "H_R12_C02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_05",
+      "members": [
+        "SMD_05",
+        "H_R11_C03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_06",
+      "members": [
+        "SMD_06",
+        "H_R12_C03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_07",
+      "members": [
+        "SMD_07",
+        "H_R11_C04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_08",
+      "members": [
+        "SMD_08",
+        "H_R12_C04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_09",
+      "members": [
+        "SMD_09",
+        "H_R11_C05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_10",
+      "members": [
+        "SMD_10",
+        "H_R12_C05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_11",
+      "members": [
+        "SMD_11",
+        "H_R11_C06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_12",
+      "members": [
+        "SMD_12",
+        "H_R12_C06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_13",
+      "members": [
+        "SMD_13",
+        "H_R11_C07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_14",
+      "members": [
+        "SMD_14",
+        "H_R12_C07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_15",
+      "members": [
+        "SMD_15",
+        "H_R03_C07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_16",
+      "members": [
+        "SMD_16",
+        "H_R04_C07"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_17",
+      "members": [
+        "SMD_17",
+        "H_R03_C06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_18",
+      "members": [
+        "SMD_18",
+        "H_R04_C06"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_19",
+      "members": [
+        "SMD_19",
+        "H_R03_C05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_20",
+      "members": [
+        "SMD_20",
+        "H_R04_C05"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_21",
+      "members": [
+        "SMD_21",
+        "H_R03_C04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_22",
+      "members": [
+        "SMD_22",
+        "H_R04_C04"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_23",
+      "members": [
+        "SMD_23",
+        "H_R03_C03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_24",
+      "members": [
+        "SMD_24",
+        "H_R04_C03"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_25",
+      "members": [
+        "SMD_25",
+        "H_R03_C02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_26",
+      "members": [
+        "SMD_26",
+        "H_R04_C02"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_27",
+      "members": [
+        "SMD_27",
+        "H_R03_C01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    },
+    {
+      "id": "FANOUT_28",
+      "members": [
+        "SMD_28",
+        "H_R04_C01"
+      ],
+      "state": "documented_connected",
+      "evidence": "KS-PINOUT chip connection sequence"
+    }
+  ],
+  "inferred_groups": [
+    {
+      "id": "SOCKET_AREF",
+      "members": [
+        "F_AREF",
+        "M_AREF"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_GND_TOP",
+      "members": [
+        "F_GND_TOP",
+        "M_GND_TOP"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D13",
+      "members": [
+        "F_D13",
+        "M_D13"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D12",
+      "members": [
+        "F_D12",
+        "M_D12"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D11",
+      "members": [
+        "F_D11",
+        "M_D11"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D10",
+      "members": [
+        "F_D10",
+        "M_D10"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D09",
+      "members": [
+        "F_D09",
+        "M_D09"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D08",
+      "members": [
+        "F_D08",
+        "M_D08"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D07",
+      "members": [
+        "F_D07",
+        "M_D07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D06",
+      "members": [
+        "F_D06",
+        "M_D06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D05",
+      "members": [
+        "F_D05",
+        "M_D05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D04",
+      "members": [
+        "F_D04",
+        "M_D04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D03",
+      "members": [
+        "F_D03",
+        "M_D03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D02",
+      "members": [
+        "F_D02",
+        "M_D02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D01",
+      "members": [
+        "F_D01",
+        "M_D01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D00",
+      "members": [
+        "F_D00",
+        "M_D00"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D14",
+      "members": [
+        "F_D14",
+        "M_D14"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D15",
+      "members": [
+        "F_D15",
+        "M_D15"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D16",
+      "members": [
+        "F_D16",
+        "M_D16"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D17",
+      "members": [
+        "F_D17",
+        "M_D17"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D18",
+      "members": [
+        "F_D18",
+        "M_D18"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D19",
+      "members": [
+        "F_D19",
+        "M_D19"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D20",
+      "members": [
+        "F_D20",
+        "M_D20"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_D21",
+      "members": [
+        "F_D21",
+        "M_D21"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_RESET",
+      "members": [
+        "F_RESET",
+        "M_RESET"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_3V3",
+      "members": [
+        "F_3V3",
+        "M_3V3"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_5V",
+      "members": [
+        "F_5V",
+        "M_5V"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_GND_1",
+      "members": [
+        "F_GND_1",
+        "M_GND_1"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_GND_2",
+      "members": [
+        "F_GND_2",
+        "M_GND_2"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_VIN",
+      "members": [
+        "F_VIN",
+        "M_VIN"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A00",
+      "members": [
+        "F_A00",
+        "M_A00"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A01",
+      "members": [
+        "F_A01",
+        "M_A01"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A02",
+      "members": [
+        "F_A02",
+        "M_A02"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A03",
+      "members": [
+        "F_A03",
+        "M_A03"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A04",
+      "members": [
+        "F_A04",
+        "M_A04"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A05",
+      "members": [
+        "F_A05",
+        "M_A05"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A06",
+      "members": [
+        "F_A06",
+        "M_A06"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A07",
+      "members": [
+        "F_A07",
+        "M_A07"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A08",
+      "members": [
+        "F_A08",
+        "M_A08"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A09",
+      "members": [
+        "F_A09",
+        "M_A09"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A10",
+      "members": [
+        "F_A10",
+        "M_A10"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A11",
+      "members": [
+        "F_A11",
+        "M_A11"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A12",
+      "members": [
+        "F_A12",
+        "M_A12"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A13",
+      "members": [
+        "F_A13",
+        "M_A13"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A14",
+      "members": [
+        "F_A14",
+        "M_A14"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    },
+    {
+      "id": "SOCKET_A15",
+      "members": [
+        "F_A15",
+        "M_A15"
+      ],
+      "state": "inferred_connected",
+      "evidence": "parallel socket row construction; not established by a trace-readable image"
+    }
+  ],
+  "group_state_definition": "documented intended connection; not physically continuity verified",
+  "unresolved": [
+    "remaining proto-pad copper groups",
+    "hidden supply copper paths",
+    "LED resistor values and terminal topology",
+    "reset switch solder terminals"
+  ]
+}
