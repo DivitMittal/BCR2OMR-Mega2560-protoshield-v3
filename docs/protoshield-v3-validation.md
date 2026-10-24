@@ -1,48 +1,38 @@
-# ProtoShield V3 model validation
+# KS0005 reference-model validation
 
-> Historical results below describe parsing and a baseline DRC only. They do
-> not validate physical fidelity. See `protoshield-v3-audit.md` for the audit.
-> The photo-derived replacement and its current generation/validation commands
-> are documented in `protoshield-v3-model.md`. The old regeneration guard has
-> been superseded by the explicit per-feature uncertainty specification.
+Current model: `protoshield-v3-model.md`. Machine-readable geometry results are
+in `hardware/protoshield-v3/geometry-validation.json`, and source-image centre
+measurements are in `photo-measurements.json` in the same directory.
 
-## Automated checks
+Validated with KiCad 10.0.7:
 
-Run from the repository root on 2026-10-25:
+- One locked substrate footprint loads with 518 pads: 490 through-hole
+  positions (including 46 inferred concealed socket positions) and 28 SMD lands.
+- Seven fixed-hardware/access keepout regions load.
+- All 316 general holes follow the 2.54 mm row/column grid, with unique IDs
+  and no duplicate pad centres. Missing grid intersections remain absent.
+- All 82 shared Mega contact coordinates agree with the original circuit
+  template after a single translation, within numeric roundoff.
+- Original source-photo pixels match 315/316 counted general holes; the
+  affine fit has 0.445-pixel RMS residual. H_R03_C14 was reviewed in KS-FRONT.
+- Consecutive footprint/PCB regeneration produces byte-identical files.
+- Standalone substrate DRC: 0 violations / 0 unconnected items.
+- Konnect MCP returns 518 pads for SUBSTRATE, with `source=file`.
+- Top/bottom KiCad renders were visually inspected against reference imagery;
+  the annotated SVG also shows reserved body/access regions.
+- The BCR2OMR schematic and circuit PCB remain byte-identical to the baseline.
 
-```powershell
-python tools/generate_protoshield_v3.py
-kicad-cli fp export svg --footprint Mega_ProtoShield_V3 `
-  --layers F.Cu,F.SilkS,F.Fab `
-  -o .validation `
-  "hardware/BCR2OMR Mega2560 Circuit/ProtoShield_V3.pretty"
-kicad-cli pcb drc "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pcb"
-```
+This validates parseability, model consistency and template agreement. Pads
+intentionally have no circuit nets, so DRC cannot validate unknown manufactured
+copper or prove an assembly plan. Header/grid registration, concealed socket
+holes, drill sizes, SMD lands, fixed-body dimensions and stack clearances need
+physical confirmation. Candidate SMD fanout/socket joins remain unknown in
+queries until verified.
 
-Results:
+The circuit board's historical DRC result (46 violations and 34 unconnected
+items) is separate from the substrate result. The earlier 192-pad sketch and
+tool-discovery-only MCP run were insufficient; see the historical audit for
+that correction. Live IPC and interactive KiCad editor review have not been
+established; GUI launch reached first-run setup in this environment.
 
-- The generated footprint exported successfully to SVG, confirming that KiCad
-  parsed `Mega_ProtoShield_V3.kicad_mod`.
-- The generator produced 192 named `H_Rxx_Cyy` pads (24 columns x 8 rows), all
-  exactly 2.54 mm apart in both axes.
-- The existing BCR2OMR board DRC reports 46 pre-existing violations and 34
-  unconnected items.  The substrate footprint is intentionally library-only at
-  this stage, so it does not modify that board or add to its DRC result.
-- Konnect v0.13.0 was started over MCP, initialized successfully, and exposed
-  its project/config starter toolset.  No KiCad IPC socket was active, so no
-  live-UI mutation was attempted.
-
-## Deliberate integration boundary
-
-The project library table registers `ProtoShield_V3`; the footprint is not yet
-placed into `BCR2OMR Mega2560 Circuit.kicad_pcb`.  This preserves the existing
-preliminary BCR2OMR placement exactly, avoids asserting an unverified offset
-between the existing 101.6 x 53.34 mm Mega outline and the KS0005's nominal
-106 x 56 mm outline, and prevents unverified hole positions from contaminating
-the current electrical design.
-
-Place and lock the footprint only after the physical-validation checklist in
-`protoshield-v3-evidence.md` establishes the board-edge and grid origin offset.
-At that point the footprint is reusable and deterministic: revise the constants
-in `tools/generate_protoshield_v3.py`, regenerate it, and place the resulting
-footprint once at the measured origin.
+Commands to reproduce the model and checks are in `protoshield-v3-model.md`.
