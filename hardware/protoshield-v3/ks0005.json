@@ -13,7 +13,7 @@
     "columns": 32,
     "populated_column_ranges": [[1,6],[1,6],[1,21],[1,21],[1,32],[9,32],[9,32],[9,32],[9,32],[9,32],[1,32],[1,32],[10,32],[10,32]],
     "evidence": "KS-FRONT and KS-PHOTO: manually counted mask, corroborated by pixel component centres",
-    "connectivity": "unknown except explicitly documented SMD fanout groups"
+    "connectivity": "unknown; candidate SMD fanout groups are separately recorded as inferred"
   },
   "registration": {
     "mega_reference": "J7 pad 35, +5V, existing project (193.98, 49.20)",
@@ -48,7 +48,7 @@
     "lower_y_mm": 23.0,
     "pitch_mm": 1.27,
     "status": "14 lands per side counted; 1.27 mm pitch and 10.16 mm row spacing estimated, not measured",
-    "fanout_status": "functional mapping documented in KS-PINOUT; continuity not measured"
+    "fanout_status": "pin sequence documented by KS-PINOUT; exact row/column assignment is inferred and requires continuity measurement"
   },
   "obstructions": [
     {"id":"UPPER_HEADERS","rectangle_mm":[14,-8.3,82,-0.8],"kind":"connector bodies; conservative envelope"},

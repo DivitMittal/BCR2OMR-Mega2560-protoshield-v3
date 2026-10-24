@@ -70,17 +70,19 @@ def connectivity(holes):
     groups = [dict(id="SIGNAL_"+signal, members=members, state="documented_connected",
                    evidence="KS-PINOUT signal labels; continuity not measured")
               for signal, members in sorted(signals.items())]
+    fanout_candidates = []
     for pin in range(1,29):
         if pin <= 14:
             row, column = (11 if pin%2 else 12), (pin+1)//2
         else:
             row, column = (3 if pin%2 else 4), (30-pin)//2
-        groups.append(dict(id=f"FANOUT_{pin:02d}",
+        fanout_candidates.append(dict(id=f"FANOUT_{pin:02d}",
                            members=[f"SMD_{pin:02d}",f"H_R{row:02d}_C{column:02d}"],
-                           state="documented_connected", evidence="KS-PINOUT chip connection sequence"))
+                           state="inferred_connected", evidence="KS-PINOUT documents the pin sequence; association with these exact row/column IDs is inferred, not continuity verified"))
     inferred = [dict(id="SOCKET_"+h["id"][2:],members=[h["id"],"M_"+h["id"][2:]],
                      state="inferred_connected",evidence="parallel socket row construction; not established by a trace-readable image")
                 for h in holes if h["role"] == "socket_header"]
+    inferred += fanout_candidates
     return dict(default_relation="unknown", confirmed_isolated_pads=[], groups=groups,inferred_groups=inferred,
                 group_state_definition="documented intended connection; not physically continuity verified",
                 unresolved=["remaining proto-pad copper groups", "hidden supply copper paths",

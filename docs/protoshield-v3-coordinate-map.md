@@ -1,32 +1,47 @@
-# Mega ProtoShield V3 coordinate map
+# KS0005 physical coordinate map
 
-> Current coordinates: see `protoshield-v3-model.md` and the generated
-> `hardware/protoshield-v3/holes.csv`. The section below describes the retired
-> 192-pad sketch and is retained only as history; do not use its coordinates.
+View from the component side. **H_R01_C01 is (0,0) mm**, +X points toward the
+right-hand digital connectors and +Y points toward the analog connectors.
+Pitch is 2.54 mm. H_Rxx_Cyy is at `((yy-1)*2.54, (xx-1)*2.54)` mm.
 
-The generated `ProtoShield_V3:Mega_ProtoShield_V3` footprint uses the
-component/front side and is intentionally an immutable substrate reference.
+The general grid spans 14 rows and 32 columns but has intentional gaps:
 
-- Board origin: top-left of the nominal 106.0 x 56.0 mm KS0005 outline.
-- Main pad origin: `H_R01_C01` at `(28.00, 15.00)` mm.
-- Rows increase toward the lower board edge; columns increase toward the right.
-- Pitch: 2.54 mm (0.1 in) in both axes.
-- Candidate visible main field: `H_R01_C01` through `H_R08_C24`; confirm the
-  count and origin against a physical board before using it for assembly.
-- `ICSP_1` is the square pin; numbering proceeds left-to-right, then top-to-bottom.
+| Rows | Existing columns | Count |
+| --- | --- | --- |
+| R01–R02 | C01–C06 | 12 |
+| R03–R04 | C01–C21 | 42 |
+| R05 | C01–C32 | 32 |
+| R06–R10 | C09–C32 | 120 |
+| R11–R12 | C01–C32 | 64 |
+| R13–R14 | C10–C32 | 46 |
+| Total | | 316 |
 
-All `H_Rxx_Cyy` pads are deliberately separate KiCad pads. The current
-evidence establishes that the selected board has both connected and unconnected
-proto holes but does not establish which visible groups are joined.  Treat every
-one of these pads as having UNKNOWN connectivity. Separate KiCad pad numbers
-do not prove physical isolation. No pair may be declared connected or isolated
-from this sketch alone.
+For example, H_R12_C07 is (15.24,27.94) mm. H_R06_C01 does not exist.
 
-Layer convention for future assembly work:
+| Prefix | Physical meaning |
+| --- | --- |
+| H_Rxx_Cyy | General through-hole at the row/column intersection |
+| M_<signal> | Mega contact on upper/lower edges, e.g. M_D07, M_A00 |
+| M_RIGHT_Rxx_Cy | 18-row, 2-column Mega contact group; R01 is 5V |
+| F_<signal> | Inferred occupied female socket mounting position adjacent to M_<signal> |
+| B_RIGHT_Rxx_Cy | 20-row outer breakout pair; rows 19/20 are extra GND/5V |
+| ICSP_Rx_Cy | Two rows x three columns, component-side left to right |
+| SMD_nn | Land 01–28; see connectivity report for orientation |
 
-- F.Cu/F.SilkS: component/front side and reference geometry.
-- B.Cu/B.SilkS: solder side; do not use normal PCB tracks to represent jumpers.
-- The commercial board's copper is a fixed substrate; use this map and the
-  connectivity report as the authority.
-- Future insulated jumpers and solder bridges must be documented as assembly
-  wiring, separately from the substrate footprint.
+`hardware/protoshield-v3/holes.csv` and `holes.json` list every modeled pad,
+coordinates, role, labelled signal and evidence. Missing grid IDs are rejected
+by `python tools/query_protoshield.py <ID>`.
+
+The separate review board places H_R01_C01 at (100,100) mm. The estimated
+origin for overlay on the existing circuit PCB is (107.48,55.90) mm, giving
+exact agreement of the 82 shared Mega contact positions after translation.
+Grid-to-header registration still has estimated 0.5 mm uncertainty.
+
+The outline extends from (-4.1,-8.6) to (101.9,47.4) mm, with a stepped right
+corner. Those offsets are estimated; only 106 x 56 mm is manufacturer nominal.
+
+No-net pads are not necessarily physically isolated. Consult
+`protoshield-v3-connectivity.md` and `connectivity.json` for documented,
+inferred and unknown relations. Fixed keepout regions and source assumptions
+are in `ks0005.json`; layer conventions and physical checks are in
+`protoshield-v3-model.md`.

@@ -66,8 +66,8 @@ pin centre and remains less precise than the grid fit.
 ## Existing connectivity
 
 `connectivity.json` is the authority for substrate topology. It records
-manufacturer-documented signal groups and the 28 SMD fanout connections, with
-46 socket-row joins separately tagged **inferred**. All unspecified pad-to-pad
+manufacturer-documented signal groups. The 28 SMD fanout row/column assignments
+and 46 socket-row joins are separately tagged **inferred**. All unspecified pad-to-pad
 relations remain **unknown**. No general proto holes have been positively
 established as isolated. No central continuous supply rail is assumed.
 
