@@ -1,4 +1,5 @@
 (fp_lib_table
   (version 7)
   (lib (name "Arduino_MountingHole")(type "KiCad")(uri "${KIPRJMOD}/Arduino_MountingHole.pretty")(options "")(descr ""))
+  (lib (name "ProtoShield_V3")(type "KiCad")(uri "${KIPRJMOD}/ProtoShield_V3.pretty")(options "")(descr "Evidence-bounded Keyestudio KS0005 Mega ProtoShield V3 substrate model"))
 )
