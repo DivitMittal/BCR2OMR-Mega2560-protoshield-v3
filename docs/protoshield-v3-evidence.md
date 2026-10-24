@@ -1,5 +1,9 @@
 # Mega ProtoShield V3 evidence report
 
+> Audit status: research and geometry remain incomplete. The current generated
+> footprint is an unverified sketch and is not suitable for assembly planning.
+> See `protoshield-v3-audit.md` for specific corrections and outstanding work.
+
 ## Selected board variant
 
 This project targets the **Keyestudio KS0005 MEGA ProtoShield V3**, and the
@@ -30,7 +34,8 @@ Primary references:
 3. [Keyestudio legacy wiki](https://wiki.keyestudio.com/Ks0005_keyestudio_MEGA_ProtoShield_V3_with_Tiny_Breadboard)
 4. [Arduino Mega Proto Shield Rev3 reference schematic](https://www.arduino.cc/en/uploads/Main/arduino-mega-proto-Shield-reference-design.pdf)
 
-The first three are independent publisher pages for the selected KS0005.  The
+The first three are pages from the same manufacturer; they are not independent
+corroboration. The
 last source is deliberately comparison-only: it must not be copied into the
 KS0005 connectivity model.
 
@@ -42,7 +47,8 @@ KS0005 connectivity model.
 - A reset pushbutton at the lower-left, plus power and D13 indicators.
 - 5 V, 3.3 V, VIN, and GND breakout pads/rails, as labelled in the Keyestudio
   pinout image.
-- A 28-pin IC interface and a separate SMD-prototyping land area.
+- A 28-pin SMD IC interface with associated through-hole breakout pads. A
+  separate DIP-28 area has not been established.
 - A central area intended for the bundled 10 x 17 (170 point) breadboard.
 
 ## What the sources do *not* prove
@@ -59,9 +65,9 @@ board is measured or scanned:
 - exact SMD land geometry and reset/LED footprints;
 - component-body clearance dimensions.
 
-The substrate model therefore separates verified hole *locations* from
-unverified electrical joins.  Unverified joins are never silently turned into
-KiCad nets.
+The existing sketch has not established physical hole locations. Unknown
+electrical joins must remain unknown; leaving pads without nets does not
+establish that they are isolated on the physical substrate.
 
 ## Physical validation checklist
 
