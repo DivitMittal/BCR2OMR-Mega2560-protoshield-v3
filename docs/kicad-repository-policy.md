@@ -18,7 +18,8 @@ files were not altered by the cleanup.
 
 KiCad may recreate session and lock files when opened; they remain ignored.
 Do not delete an active lock or disable locking while an editor owns a board.
-The cleanup removed only stale local files after no KiCad editor was running.
+The cleanup moved stale local files out of the workspace into a recoverable
+temporary quarantine after confirming that no KiCad editor was running.
 
 The main Git repository and prior commits were not rewritten. Removed imported
 history remains recoverable from the earlier source-ZIP version in Git; the
