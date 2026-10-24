@@ -1,8 +1,8 @@
 # Mega ProtoShield V3 coordinate map
 
-> Status: superseded diagnostic sketch, not an assembly coordinate map.
-> The origin, extent and ICSP numbering below were not established from
-> measurements. See `protoshield-v3-audit.md` before using any coordinates.
+> Current coordinates: see `protoshield-v3-model.md` and the generated
+> `hardware/protoshield-v3/holes.csv`. The section below describes the retired
+> 192-pad sketch and is retained only as history; do not use its coordinates.
 
 The generated `ProtoShield_V3:Mega_ProtoShield_V3` footprint uses the
 component/front side and is intentionally an immutable substrate reference.
