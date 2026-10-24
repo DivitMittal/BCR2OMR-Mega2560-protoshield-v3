@@ -1,5 +1,9 @@
 # ProtoShield V3 model validation
 
+> Historical results below describe parsing and a baseline DRC only. They do
+> not validate physical fidelity. See `protoshield-v3-audit.md` for the audit.
+> Regeneration now requires the explicit `--allow-unverified` flag.
+
 ## Automated checks
 
 Run from the repository root on 2026-10-25:
