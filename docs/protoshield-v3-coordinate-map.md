@@ -1,5 +1,9 @@
 # Mega ProtoShield V3 coordinate map
 
+> Status: superseded diagnostic sketch, not an assembly coordinate map.
+> The origin, extent and ICSP numbering below were not established from
+> measurements. See `protoshield-v3-audit.md` before using any coordinates.
+
 The generated `ProtoShield_V3:Mega_ProtoShield_V3` footprint uses the
 component/front side and is intentionally an immutable substrate reference.
 
@@ -11,11 +15,12 @@ component/front side and is intentionally an immutable substrate reference.
   count and origin against a physical board before using it for assembly.
 - `ICSP_1` is the square pin; numbering proceeds left-to-right, then top-to-bottom.
 
-All `H_Rxx_Cyy` pads are deliberately separate KiCad pads.  The current
+All `H_Rxx_Cyy` pads are deliberately separate KiCad pads. The current
 evidence establishes that the selected board has both connected and unconnected
 proto holes but does not establish which visible groups are joined.  Treat every
-one of these pads as electrically isolated unless a physical continuity test
-promotes it into a documented copper group.
+one of these pads as having UNKNOWN connectivity. Separate KiCad pad numbers
+do not prove physical isolation. No pair may be declared connected or isolated
+from this sketch alone.
 
 Layer convention for future assembly work:
 

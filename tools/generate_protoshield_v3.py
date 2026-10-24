@@ -1,19 +1,20 @@
-"""Generate the evidence-bounded KS0005 ProtoShield V3 KiCad footprint.
+"""Regenerate the legacy, UNVERIFIED ProtoShield geometry sketch.
 
-The file deliberately contains only geometry that is either documented or
-visible in the selected KS0005 front reference.  It does not encode unknown
-factory copper as pretend nets.  See docs/protoshield-v3-evidence.md.
+This is a diagnostic artifact, not a physical hole map. Its 24x8 extent,
+origin, drill, pad sizes and ICSP positions have no measurement provenance.
+Do not use it for component placement or assembly. See the audit report.
 """
 
+import argparse
 from pathlib import Path
 
 
 OUT = Path(__file__).parents[1] / "hardware" / "BCR2OMR Mega2560 Circuit" / "ProtoShield_V3.pretty" / "Mega_ProtoShield_V3.kicad_mod"
 
 # Component-side coordinate system, mm.  (0, 0) is the top-left corner of the
-# 106 x 56 mm KS0005 board.  The visible central field is rendered as 24 x 8,
-# 0.1 in isolated pads.  Its count and location are derived from the
-# orthographic Keyestudio front image and remain validation-required.
+# Only the nominal 106 x 56 mm envelope is manufacturer documented.
+# All remaining constants below belong to the earlier unverified sketch.
+# They have NOT been established by counting or measuring the reference image.
 BOARD_W, BOARD_H = 106.0, 56.0
 GRID_X0, GRID_Y0 = 28.0, 15.0
 GRID_COLS, GRID_ROWS, PITCH = 24, 8, 2.54
@@ -31,15 +32,21 @@ def pad(name, x, y, shape="circle"):
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--allow-unverified", action="store_true",
+                        help="explicitly regenerate the diagnostic sketch")
+    args = parser.parse_args()
+    if not args.allow_unverified:
+        parser.error("geometry is unverified; use --allow-unverified only to reproduce the diagnostic sketch")
     lines = [
         '(footprint "Mega_ProtoShield_V3"',
         '  (version 20240108)',
         '  (generator "BCR2OMR tools/generate_protoshield_v3.py")',
         '  (layer "F.Cu")',
         '  (attr through_hole)',
-        '  (fp_text reference "PROTOSHIELD" (at 53 2.5) (layer "F.SilkS")',
+        '  (fp_text reference "UNVERIFIED SKETCH" (at 53 2.5) (layer "F.SilkS")',
         '    (effects (font (size 1.5 1.5) (thickness 0.25))))',
-        '  (fp_text value "Mega_ProtoShield_V3_KS0005" (at 53 53.5) (layer "F.Fab")',
+        '  (fp_text value "NOT_FOR_ASSEMBLY" (at 53 53.5) (layer "F.Fab")',
         '    (effects (font (size 1 1) (thickness 0.15))))',
     ]
     # Board envelope: reference only, never a fabricated board outline.
@@ -51,12 +58,12 @@ def main() -> None:
         fp_line(GRID_X0 + (GRID_COLS - 1) * PITCH + 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, GRID_X0 - 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, "F.Fab", 0.15),
         fp_line(GRID_X0 - 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, GRID_X0 - 1.27, GRID_Y0 - 1.27, "F.Fab", 0.15),
     ]
-    lines.append('  (fp_text user "ISOLATED PROTO HOLES: R01-C01 origin" (at 57.21 36.5) (layer "F.SilkS") (effects (font (size 0.9 0.9) (thickness 0.15))))')
+    lines.append('  (fp_text user "HOLE LOCATIONS AND CONNECTIVITY UNVERIFIED" (at 57.21 36.5) (layer "F.SilkS") (effects (font (size 0.9 0.9) (thickness 0.15))))')
     for row in range(GRID_ROWS):
         for col in range(GRID_COLS):
             lines.append(pad(f"H_R{row + 1:02d}_C{col + 1:02d}", GRID_X0 + col * PITCH, GRID_Y0 + row * PITCH))
-    # ICSP is visually documented; represent its physical holes but leave net
-    # mapping to the existing Mega header/schematic representation.
+    # The existence of ICSP is documented; these coordinates and numbering
+    # are unverified and must not be interpreted as a physical pinout.
     for row in range(2):
         for col in range(3):
             lines.append(pad(f"ICSP_{row * 3 + col + 1}", 7.0 + col * PITCH, 7.0 + row * PITCH, "rect" if row == 0 and col == 0 else "circle"))
