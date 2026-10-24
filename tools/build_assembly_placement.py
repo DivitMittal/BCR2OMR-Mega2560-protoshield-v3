@@ -106,6 +106,14 @@ def main():
     library=OUT/"Assembly.pretty";library.mkdir(exist_ok=True)
     stamp_footprint(wide,"formed-Q2-library")
     pcbnew.GetPluginForPath(str(args.footprints/"Package_TO_SOT_THT.pretty")).FootprintSave(str(library),wide)
+    # The library writer regenerates field IDs even when the footprint was
+    # stamped. Canonicalize that generated library file as well as the PCB.
+    library_file=library/"TO-92_Inline_Wide.kicad_mod"
+    text=library_file.read_text(encoding="utf-8")
+    ids=list(dict.fromkeys(re.findall(r'\(uuid "([0-9a-f-]+)"\)',text)))
+    mapping={old:str(uuid.uuid5(uuid.NAMESPACE_URL,f"bcr2omr/assembly/formed-library/{i}")) for i,old in enumerate(ids)}
+    text=re.sub(r'"([0-9a-f-]{36})"',lambda m:'"'+mapping.get(m[1],m[1])+'"',text)
+    library_file.write_text(text,encoding="utf-8")
     for ref in references:
         source=original_fps[ref]
         assert source.GetValue()==components[ref]["value"]
