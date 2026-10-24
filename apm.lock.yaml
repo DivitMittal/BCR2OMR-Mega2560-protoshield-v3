@@ -1,0 +1,27 @@
+lockfile_version: '1'
+apm_version: 0.35.0
+dependencies: []
+deployments:
+- kind: uri
+  target: mcp
+  value: konnect
+  runtime: codex
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:538a0e505c4ae92a27bef7a89c50bcf4132f8c476b2345c7a9e0b306deac2369
+mcp_servers:
+- konnect
+mcp_configs:
+  konnect:
+    name: konnect
+    transport: stdio
+    args:
+    - --client
+    - codex
+    registry: false
+    command: konnect
+mcp_target_servers:
+  codex:
+  - konnect

@@ -1,0 +1,5 @@
+[mcp_servers.konnect]
+command = "konnect"
+args = ["--client", "codex"]
+
+[mcp_servers.konnect.env]

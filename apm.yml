@@ -1,0 +1,23 @@
+name: bcr2omr-mega2560
+version: 1.0.0
+description: Agent configuration for the BCR2OMR Mega2560 KiCad project
+
+# Konnect is used with Codex to edit and validate this KiCad project through MCP.
+targets:
+  - codex
+
+dependencies:
+  apm: []
+  mcp:
+    # Konnect is not published in the MCP registry yet, so define its local
+    # stdio transport explicitly. `konnect` must be on PATH; see
+    # docs/konnect-mcp.md for installation and setup.
+    - name: konnect
+      registry: false
+      transport: stdio
+      command: konnect
+      args:
+        - --client
+        - codex
+
+scripts: {}
