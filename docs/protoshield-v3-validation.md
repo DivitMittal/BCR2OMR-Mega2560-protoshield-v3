@@ -2,7 +2,9 @@
 
 > Historical results below describe parsing and a baseline DRC only. They do
 > not validate physical fidelity. See `protoshield-v3-audit.md` for the audit.
-> Regeneration now requires the explicit `--allow-unverified` flag.
+> The photo-derived replacement and its current generation/validation commands
+> are documented in `protoshield-v3-model.md`. The old regeneration guard has
+> been superseded by the explicit per-feature uncertainty specification.
 
 ## Automated checks
 

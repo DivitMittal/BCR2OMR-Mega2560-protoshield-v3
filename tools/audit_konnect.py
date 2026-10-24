@@ -17,10 +17,12 @@ def main():
     parser.add_argument("--open-ui", action="store_true")
     parser.add_argument("--kicad-bin", type=Path, help="KiCad binary directory, for this process only")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--board", type=Path, help="inspect this PCB instead of the circuit PCB")
+    parser.add_argument("--references", default="J1,J2,J7", help="comma-separated footprint references")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     project = root / "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pro"
-    board = str(project.with_suffix(".kicad_pcb"))
+    board = str(args.board.resolve() if args.board else project.with_suffix(".kicad_pcb"))
     environment = os.environ.copy()
     if args.kicad_bin:
         environment["PATH"] = str(args.kicad_bin) + os.pathsep + environment.get("PATH", "")
@@ -58,7 +60,7 @@ def main():
         request("tools/list", {})
         call("get_project_info", {"path": str(project)})
         call("get_board_info", {"board": board})
-        for reference in ("J1", "J2", "J7"):
+        for reference in args.references.split(","):
             call("get_component_pads", {"board": board, "reference": reference})
         if args.open_ui:
             call("launch_kicad_ui", {"project": str(project), "wait_ready": False})
