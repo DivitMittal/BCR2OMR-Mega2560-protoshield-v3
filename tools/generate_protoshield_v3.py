@@ -1,75 +1,147 @@
-"""Regenerate the legacy, UNVERIFIED ProtoShield geometry sketch.
+"""Generate a photo-derived KS0005 footprint and physical assembly maps.
 
-This is a diagnostic artifact, not a physical hole map. Its 24x8 extent,
-origin, drill, pad sizes and ICSP positions have no measurement provenance.
-Do not use it for component placement or assembly. See the audit report.
+Edit hardware/protoshield-v3/ks0005.json and rerun. No third-party dependencies.
+Never edits the BCR2OMR circuit board or schematic. Unknown is not isolated.
 """
 
-import argparse
+import csv
+import json
 from pathlib import Path
 
-
-OUT = Path(__file__).parents[1] / "hardware" / "BCR2OMR Mega2560 Circuit" / "ProtoShield_V3.pretty" / "Mega_ProtoShield_V3.kicad_mod"
-
-# Component-side coordinate system, mm.  (0, 0) is the top-left corner of the
-# Only the nominal 106 x 56 mm envelope is manufacturer documented.
-# All remaining constants below belong to the earlier unverified sketch.
-# They have NOT been established by counting or measuring the reference image.
-BOARD_W, BOARD_H = 106.0, 56.0
-GRID_X0, GRID_Y0 = 28.0, 15.0
-GRID_COLS, GRID_ROWS, PITCH = 24, 8, 2.54
-PAD_DRILL, PAD_DIA = 1.0, 1.8
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "hardware/protoshield-v3"
+LIBRARY = ROOT / "hardware/BCR2OMR Mega2560 Circuit/ProtoShield_V3.pretty"
 
 
-def fp_line(x1, y1, x2, y2, layer="F.Fab", width=0.25):
-    return f'''  (fp_line (start {x1} {y1}) (end {x2} {y2})
-    (stroke (width {width}) (type solid)) (fill none) (layer "{layer}"))'''
+def inventory(spec):
+    pitch, holes = spec["pitch_mm"], []
 
+    def add(name, x, y, role, signal=None, evidence="KS-FRONT;KS-PHOTO"):
+        holes.append(dict(id=name, x_mm=round(x, 4), y_mm=round(y, 4),
+                          role=role, signal=signal, evidence=evidence))
 
-def pad(name, x, y, shape="circle"):
-    return f'''  (pad "{name}" thru_hole {shape} (at {x:.2f} {y:.2f}) (size {PAD_DIA} {PAD_DIA})
-    (drill {PAD_DRILL}) (layers "*.Cu" "*.Mask"))'''
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--allow-unverified", action="store_true",
-                        help="explicitly regenerate the diagnostic sketch")
-    args = parser.parse_args()
-    if not args.allow_unverified:
-        parser.error("geometry is unverified; use --allow-unverified only to reproduce the diagnostic sketch")
-    lines = [
-        '(footprint "Mega_ProtoShield_V3"',
-        '  (version 20240108)',
-        '  (generator "BCR2OMR tools/generate_protoshield_v3.py")',
-        '  (layer "F.Cu")',
-        '  (attr through_hole)',
-        '  (fp_text reference "UNVERIFIED SKETCH" (at 53 2.5) (layer "F.SilkS")',
-        '    (effects (font (size 1.5 1.5) (thickness 0.25))))',
-        '  (fp_text value "NOT_FOR_ASSEMBLY" (at 53 53.5) (layer "F.Fab")',
-        '    (effects (font (size 1 1) (thickness 0.15))))',
+    for row, (first, last) in enumerate(spec["grid"]["populated_column_ranges"], 1):
+        for column in range(first, last + 1):
+            add(f"H_R{row:02d}_C{column:02d}", (column-1)*pitch, (row-1)*pitch, "proto")
+    ax, ay = spec["registration"]["mega_reference_in_model_mm"]
+    # Shared Mega contacts from the existing board; omit R3-only NC/IOREF and
+    # extra SDA/SCL contacts, which are absent from the selected KS0005 photo.
+    groups = [
+        (123.876,49.2,["AREF","GND_TOP"]+[f"D{n:02d}" for n in range(13,7,-1)]),
+        (145.72,49.2,[f"D{n:02d}" for n in range(7,-1,-1)]),
+        (168.58,49.2,[f"D{n:02d}" for n in range(14,22)]),
+        (133.02,97.46,["RESET","3V3","5V","GND_1","GND_2","VIN"]),
+        (150.8,97.46,[f"A{n:02d}" for n in range(8)]),
+        (173.66,97.46,[f"A{n:02d}" for n in range(8,16)]),
     ]
-    # Board envelope: reference only, never a fabricated board outline.
-    lines += [
-        fp_line(0, 0, BOARD_W, 0, "F.SilkS"), fp_line(BOARD_W, 0, BOARD_W, BOARD_H, "F.SilkS"),
-        fp_line(BOARD_W, BOARD_H, 0, BOARD_H, "F.SilkS"), fp_line(0, BOARD_H, 0, 0, "F.SilkS"),
-        fp_line(GRID_X0 - 1.27, GRID_Y0 - 1.27, GRID_X0 + (GRID_COLS - 1) * PITCH + 1.27, GRID_Y0 - 1.27, "F.Fab", 0.15),
-        fp_line(GRID_X0 + (GRID_COLS - 1) * PITCH + 1.27, GRID_Y0 - 1.27, GRID_X0 + (GRID_COLS - 1) * PITCH + 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, "F.Fab", 0.15),
-        fp_line(GRID_X0 + (GRID_COLS - 1) * PITCH + 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, GRID_X0 - 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, "F.Fab", 0.15),
-        fp_line(GRID_X0 - 1.27, GRID_Y0 + (GRID_ROWS - 1) * PITCH + 1.27, GRID_X0 - 1.27, GRID_Y0 - 1.27, "F.Fab", 0.15),
-    ]
-    lines.append('  (fp_text user "HOLE LOCATIONS AND CONNECTIVITY UNVERIFIED" (at 57.21 36.5) (layer "F.SilkS") (effects (font (size 0.9 0.9) (thickness 0.15))))')
-    for row in range(GRID_ROWS):
-        for col in range(GRID_COLS):
-            lines.append(pad(f"H_R{row + 1:02d}_C{col + 1:02d}", GRID_X0 + col * PITCH, GRID_Y0 + row * PITCH))
-    # The existence of ICSP is documented; these coordinates and numbering
-    # are unverified and must not be interpreted as a physical pinout.
-    for row in range(2):
-        for col in range(3):
-            lines.append(pad(f"ICSP_{row * 3 + col + 1}", 7.0 + col * PITCH, 7.0 + row * PITCH, "rect" if row == 0 and col == 0 else "circle"))
-    lines.append(')')
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    for x, y, signals in groups:
+        for i, signal in enumerate(signals):
+            add("M_"+signal, ax+x-193.98+i*pitch, ay+y-49.2, "mega_header",
+                "GND" if signal.startswith("GND") else signal,
+                "existing Mega contact pattern; KS-PINOUT")
+            ox,oy = spec["socket_rows"]["offset_from_mega_contact_mm"]
+            add("F_"+signal, ax+x-193.98+i*pitch+ox, ay+y-49.2+oy, "socket_header",
+                "GND" if signal.startswith("GND") else signal,
+                "KS-PHOTO parallel-row construction; concealed drill and offset inferred")
+    for prefix, rows, col_offset, role in (("M",18,0,"mega_header"),("B",20,2,"breakout")):
+        for row in range(rows):
+            for col in range(2):
+                signal = "5V" if row in (0,19) else "GND" if row in (17,18) else f"D{22+2*(row-1)+col:02d}"
+                add(f"{prefix}_RIGHT_R{row+1:02d}_C{col+1}", ax+(col+col_offset)*pitch,
+                    ay+row*pitch, role, signal, "existing J7 pattern; KS-PINOUT")
+    ix, iy = spec["icsp"]["top_left_mm"]
+    for row, signals in enumerate(spec["icsp"]["signals"]):
+        for col, signal in enumerate(signals):
+            add(f"ICSP_R{row+1}_C{col+1}", ix+col*pitch, iy+row*pitch, "icsp", signal,
+                "KS-PINOUT; position estimated")
+    smd = spec["smd28"]
+    for i in range(14):
+        for number, y in ((i+1,smd["lower_y_mm"]),(28-i,smd["upper_y_mm"])):
+            add(f"SMD_{number:02d}", smd["left_mm"]+i*smd["pitch_mm"], y, "smd",
+                evidence="KS-PINOUT; land geometry estimated")
+    return holes
+
+
+def connectivity(holes):
+    signals = {}
+    for h in holes:
+        if h["signal"] and h["role"] != "socket_header":
+            signals.setdefault(h["signal"], []).append(h["id"])
+    groups = [dict(id="SIGNAL_"+signal, members=members, state="documented_connected",
+                   evidence="KS-PINOUT signal labels; continuity not measured")
+              for signal, members in sorted(signals.items())]
+    for pin in range(1,29):
+        if pin <= 14:
+            row, column = (11 if pin%2 else 12), (pin+1)//2
+        else:
+            row, column = (3 if pin%2 else 4), (30-pin)//2
+        groups.append(dict(id=f"FANOUT_{pin:02d}",
+                           members=[f"SMD_{pin:02d}",f"H_R{row:02d}_C{column:02d}"],
+                           state="documented_connected", evidence="KS-PINOUT chip connection sequence"))
+    inferred = [dict(id="SOCKET_"+h["id"][2:],members=[h["id"],"M_"+h["id"][2:]],
+                     state="inferred_connected",evidence="parallel socket row construction; not established by a trace-readable image")
+                for h in holes if h["role"] == "socket_header"]
+    return dict(default_relation="unknown", confirmed_isolated_pads=[], groups=groups,inferred_groups=inferred,
+                group_state_definition="documented intended connection; not physically continuity verified",
+                unresolved=["remaining proto-pad copper groups", "hidden supply copper paths",
+                            "LED resistor values and terminal topology", "reset switch solder terminals"])
+
+
+def line(a, b, layer, width=0.15):
+    return f'  (fp_line (start {a[0]:.4f} {a[1]:.4f}) (end {b[0]:.4f} {b[1]:.4f}) (stroke (width {width}) (type solid)) (layer "{layer}"))'
+
+
+def footprint(spec, holes):
+    lines = ['(footprint "Mega_ProtoShield_V3" (version 20240108) (generator "pcbnew")',
+             '  (layer "F.Cu") (attr board_only exclude_from_pos_files exclude_from_bom)',
+             '  (descr "KS0005 reference reconstruction; hardware/protoshield-v3/ks0005.json records uncertainties.")',
+             '  (fp_text reference "SUBSTRATE" (at 50 45) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))',
+             '  (fp_text value "KS0005_REFERENCE_RECONSTRUCTION" (at 50 46.3) (layer "Dwgs.User") (effects (font (size 0.9 0.9) (thickness 0.15))))']
+    polygon = spec["outline"]["polygon_mm"]
+    for a, b in zip(polygon, polygon[1:]+polygon[:1]):
+        lines.append(line(a,b,"Edge.Cuts",0.05))
+    geometry = spec["assumed_pad_geometry"]
+    for h in holes:
+        x,y = h["x_mm"],h["y_mm"]
+        if h["role"] == "smd":
+            w,height = geometry["smd_size_mm"]
+            lines.append(f'  (pad "{h["id"]}" smd rect (at {x} {y}) (size {w} {height}) (layers "F.Cu" "F.Paste" "F.Mask"))')
+        else:
+            prefix = "proto" if h["role"] == "proto" else "header"
+            diameter,drill = geometry[prefix+"_diameter_mm"],geometry[prefix+"_drill_mm"]
+            lines.append(f'  (pad "{h["id"]}" thru_hole circle (at {x} {y}) (size {diameter} {diameter}) (drill {drill}) (layers "*.Cu" "*.Mask"))')
+    for obstruction in spec["obstructions"]:
+        x1,y1,x2,y2 = obstruction["rectangle_mm"]
+        vertices = [(x1,y1),(x2,y1),(x2,y2),(x1,y2)]
+        for a,b in zip(vertices,vertices[1:]+vertices[:1]):
+            lines.append(line(a,b,"F.Fab"))
+        lines.append(f'  (fp_text user "{obstruction["id"]}" (at {(x1+x2)/2:.3f} {(y1+y2)/2:.3f}) (layer "Dwgs.User") (effects (font (size 0.7 0.7) (thickness 0.12))))')
+        points = " ".join(f"(xy {x} {y})" for x,y in vertices)
+        lines.append(f'''  (zone (net 0) (net_name "") (layers "F.Cu" "B.Cu") (hatch edge 0.5)
+    (keepout (tracks not_allowed) (vias not_allowed) (pads allowed) (copperpour not_allowed) (footprints not_allowed))
+    (polygon (pts {points})))''')
+    for row in range(1,15):
+        lines.append(f'  (fp_text user "R{row:02d}" (at 82 {(row-1)*2.54:.3f}) (layer "Dwgs.User") (effects (font (size 0.65 0.65) (thickness 0.1))))')
+    for col in (1,8,16,24,32):
+        lines.append(f'  (fp_text user "C{col:02d}" (at {(col-1)*2.54:.3f} -1.3) (layer "Dwgs.User") (effects (font (size 0.65 0.65) (thickness 0.1))))')
+    return "\n".join(lines+["", ")"]) + "\n"
+
+
+def main():
+    spec = json.loads((DATA/"ks0005.json").read_text(encoding="utf-8"))
+    holes = inventory(spec)
+    assert len({h["id"] for h in holes}) == len(holes)
+    assert sum(h["role"] == "proto" for h in holes) == 316
+    assert len({(h["x_mm"],h["y_mm"]) for h in holes}) == len(holes)
+    LIBRARY.mkdir(parents=True,exist_ok=True)
+    (LIBRARY/"Mega_ProtoShield_V3.kicad_mod").write_text(footprint(spec,holes),encoding="utf-8")
+    for name,content in (("holes",holes),("connectivity",connectivity(holes))):
+        (DATA/(name+".json")).write_text(json.dumps(content,indent=2)+"\n",encoding="utf-8")
+    with (DATA/"holes.csv").open("w",encoding="utf-8",newline="") as stream:
+        writer = csv.DictWriter(stream,fieldnames=["id","x_mm","y_mm","role","signal","evidence"])
+        writer.writeheader()
+        writer.writerows(holes)
+    print(f"Generated {len(holes)} pads: 316 proto, 82 Mega, 46 socket, 40 breakout, 6 ICSP, 28 SMD")
 
 
 if __name__ == "__main__":
