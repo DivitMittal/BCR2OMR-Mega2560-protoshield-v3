@@ -19,7 +19,7 @@ colors={k:v["color"] for k,v in spec["domains"].items()}
 colors.update(isolation_boundary="#5e417d",external_connector="#37474f")
 
 
-def view(filename,title,bottom=False,wires=()):
+def view(filename,title,bottom=False,wires=(),crossings=()):
     def point(p):return (97.8-p[0],p[1]) if bottom else p
     def poly(points):return " ".join(f"{x:.3f},{y:.3f}" for x,y in map(point,points))
     parts=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11 -21 126 87" width="1764" height="1218">',
@@ -52,6 +52,13 @@ def view(filename,title,bottom=False,wires=()):
         parts.append(f'<polyline points="{poly(wire["path_mm"])}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"><title>{desc}</title></polyline>')
         p=wire["path_mm"][len(wire["path_mm"])//2];x,y=point(p)
         parts.append(f'<text x="{x+0.6}" y="{y-0.6}" font-size="0.85" fill="{color}" paint-order="stroke" stroke="white" stroke-width="0.35">{wire["id"]}</text>')
+    visible={w['id'] for w in wires}
+    for crossing in crossings:
+        if crossing['over'] not in visible and crossing['under'] not in visible:continue
+        x,y=point(crossing['position_component_side_mm'])
+        desc=html.escape(f"{crossing['id']}: {crossing['over']} OVER {crossing['under']}; insulation retained, no junction")
+        parts.append(f'<circle cx="{x}" cy="{y}" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>{desc}</title></circle>')
+        parts.append(f'<text x="{x+0.8}" y="{y+1.1}" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">{crossing["id"]}</text>')
     for row in range(1,15):
         x,y=point((82,(row-1)*2.54));parts.append(f'<text x="{x}" y="{y+0.3}" font-size="0.85">R{row:02d}</text>')
     for col in (1,8,16,24,32):
@@ -70,11 +77,14 @@ view("placement-top.svg","BCR2OMR — component placement")
 view("placement-bottom.svg","BCR2OMR — solder-side terminal map",bottom=True)
 if (DATA/"wiring.json").exists():
     wiring=json.loads((DATA/"wiring.json").read_text())
-    view("wiring-bottom.svg","BCR2OMR — assembly wiring, solder side",True,wiring["connections"])
-    view("wiring-top-projection.svg","BCR2OMR — solder-side wiring projected from top",False,wiring["connections"])
+    view("wiring-bottom.svg","BCR2OMR — assembly wiring, solder side",True,wiring["connections"],wiring['crossings'])
+    view("wiring-top-projection.svg","BCR2OMR — solder-side wiring projected from top",False,wiring["connections"],wiring['crossings'])
+    if (DATA/'crossover-baseline.json').exists():
+        baseline=json.loads((DATA/'crossover-baseline.json').read_text())
+        view('wiring-bottom-before.svg','BEFORE optimization — 23 crossover baseline',True,baseline['connections'],baseline['crossings'])
     index_lines=["# Individual solder-side net views", "", "Geometry is mirrored for the solder side. Hole IDs remain in the component-side naming convention.", "", "| Net | Connections | View |", "| --- | --- | --- |"]
     for index,net in enumerate(sorted({w["net"] for w in wiring["connections"]}),1):
-        view(f"net-{index:02d}-bottom.svg",f"Net {index:02d}: {net}",True,[w for w in wiring["connections"] if w["net"]==net])
+        view(f"net-{index:02d}-bottom.svg",f"Net {index:02d}: {net}",True,[w for w in wiring["connections"] if w["net"]==net],wiring['crossings'])
         ids=", ".join(w["id"] for w in wiring["connections"] if w["net"]==net)
         index_lines.append(f"| `{net}` | {ids} | [Open net {index:02d}](net-{index:02d}-bottom.svg) |")
     (ASSETS/"net-index.md").write_text("\n".join(index_lines)+"\n",encoding="utf-8")

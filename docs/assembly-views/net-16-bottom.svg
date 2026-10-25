@@ -627,8 +627,8 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="24.140,20.320 24.140,10.160 26.680,10.160" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W22 Net-(R1-Pad2): R1:2 (H_R09_C30) to U2:4 (H_R05_C29)</title></polyline>
-<text x="24.740000000000002" y="9.56" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W22</text>
+<polyline points="24.140,20.320 27.950,20.320 27.950,10.160 26.680,10.160" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W22 Net-(R1-Pad2): R1:2 (H_R09_C30) to U2:4 (H_R05_C29)</title></polyline>
+<text x="28.550000000000004" y="9.56" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W22</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>
