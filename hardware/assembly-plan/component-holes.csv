@@ -1,0 +1,48 @@
+reference,value,pin,hole,net,domain
+D1,LED,1,H_R04_C14,Net-(D1-K),arduino
+D1,LED,2,H_R05_C14,/*2,arduino
+D2,LED,1,H_R09_C23,Kern LE Signal,kern
+D2,LED,2,H_R09_C22,Net-(D2-A),kern
+D3,LED,1,H_R09_C25,Kern LE Signal,kern
+D3,LED,2,H_R09_C26,Net-(D3-A),kern
+D4,LED,1,H_R08_C31,DM290 IN0,cognex24
+D4,LED,2,H_R07_C31,Net-(D4-A),cognex24
+D5,LED,1,H_R11_C22,Net-(D5-K),kern
+D5,LED,2,H_R11_C23,Kern 12VDC,kern
+J8,Conn_01x10,1,H_R14_C21,unconnected-(J8-Pin_1-Pad1),external_connector
+J8,Conn_01x10,2,H_R14_C22,unconnected-(J8-Pin_2-Pad2),external_connector
+J8,Conn_01x10,3,H_R14_C23,unconnected-(J8-Pin_3-Pad3),external_connector
+J8,Conn_01x10,4,H_R14_C24,unconnected-(J8-Pin_4-Pad4),external_connector
+J8,Conn_01x10,5,H_R14_C25,Kern OMR Signal,external_connector
+J8,Conn_01x10,6,H_R14_C26,Kern LE Signal,external_connector
+J8,Conn_01x10,7,H_R14_C27,Kern GND,external_connector
+J8,Conn_01x10,8,H_R14_C28,Kern 12VDC,external_connector
+J8,Conn_01x10,9,H_R14_C29,+24VDC OmronPS,external_connector
+J8,Conn_01x10,10,H_R14_C30,DM290 IN0,external_connector
+Q2,2N7000,1,H_R06_C22,Kern GND,kern
+Q2,2N7000,2,H_R06_C23,Net-(Q2-G),kern
+Q2,2N7000,3,H_R06_C24,Kern OMR Signal,kern
+R1,4.7K,1,H_R10_C30,+24VDC OmronPS,cognex24
+R1,4.7K,2,H_R09_C30,Net-(R1-Pad2),cognex24
+R2,2.2K,1,H_R07_C25,Kern 12VDC,kern
+R2,2.2K,2,H_R06_C25,Net-(R2-Pad2),kern
+R3,2.2K,1,H_R05_C21,Kern 12VDC,kern
+R3,2.2K,2,H_R05_C20,Net-(R3-Pad2),kern
+R4,1K,1,H_R08_C15,/*4,arduino
+R4,1K,2,H_R09_C15,Net-(R4-Pad2),arduino
+R5,10K,1,H_R10_C20,Net-(D5-K),kern
+R5,10K,2,H_R11_C20,Net-(R5-Pad2),kern
+R6,5.6K,1,H_R09_C20,Net-(Q2-G),kern
+R6,5.6K,2,H_R09_C21,Kern GND,kern
+U1,PC817,1,H_R05_C19,Net-(R3-Pad2),isolation_boundary
+U1,PC817,2,H_R04_C19,Net-(D2-A),isolation_boundary
+U1,PC817,3,H_R04_C16,GND,isolation_boundary
+U1,PC817,4,H_R05_C16,Net-(D1-K),isolation_boundary
+U2,PC817,1,H_R05_C26,Net-(R2-Pad2),isolation_boundary
+U2,PC817,2,H_R06_C26,Net-(D3-A),isolation_boundary
+U2,PC817,3,H_R06_C29,Net-(D4-A),isolation_boundary
+U2,PC817,4,H_R05_C29,Net-(R1-Pad2),isolation_boundary
+U3,PC817,1,H_R11_C16,Net-(R4-Pad2),isolation_boundary
+U3,PC817,2,H_R12_C16,GND,isolation_boundary
+U3,PC817,3,H_R12_C19,Net-(Q2-G),isolation_boundary
+U3,PC817,4,H_R11_C19,Net-(R5-Pad2),isolation_boundary

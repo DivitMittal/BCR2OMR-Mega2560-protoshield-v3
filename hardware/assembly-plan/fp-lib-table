@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "BCR2OMR_Assembly")(type "KiCad")(uri "${KIPRJMOD}/Assembly.pretty")(options "")(descr "Unchanged KiCad TO-92 wide footprint for explicitly formed Q2 leads"))
+  (lib (name "ProtoShield_V3")(type "KiCad")(uri "${KIPRJMOD}/../BCR2OMR Mega2560 Circuit/ProtoShield_V3.pretty")(options "")(descr "Immutable KS0005 reference substrate"))
+)

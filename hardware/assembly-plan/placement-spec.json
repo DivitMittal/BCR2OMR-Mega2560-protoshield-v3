@@ -1,0 +1,35 @@
+{
+  "status": "conditional assembly draft; substrate continuity and mechanical validation outstanding",
+  "frame": "same component-side H_R01_C01 origin and millimetres as KS0005 substrate",
+  "seed": 17,
+  "courtyard_gap_mm": 0.3,
+  "excluded_holes": ["H_R03_C14"],
+  "fixed": {
+    "U1": {"pin1_hole":"H_R05_C19","rotation_deg":180},
+    "U2": {"pin1_hole":"H_R05_C26","rotation_deg":0},
+    "U3": {"pin1_hole":"H_R11_C16","rotation_deg":0},
+    "J8": {"pin1_hole":"H_R14_C21","rotation_deg":90}
+  },
+  "domains": {
+    "arduino": {"references":["D1","R4"],"body_x_range_mm":[20,39.1],"color":"#176ba0"},
+    "kern": {"references":["D2","D3","D5","R2","R3","R5","R6","Q2"],"body_x_range_mm":[46.9,65.1],"color":"#a36a08"},
+    "cognex24": {"references":["D4","R1"],"body_x_range_mm":[70.8,82.5],"color":"#9c3684"}
+  },
+  "free_order": ["R4","D1","R3","D2","R2","D3","R5","D5","R6","Q2","R1","D4"],
+  "header_terminations": {
+    "/*2":"M_D02",
+    "/*4":"M_D04",
+    "GND":"M_GND_1"
+  },
+  "lead_forming": {
+    "Q2": "TO-92_Inline_Wide: spread leads to 2.54 mm pitch without changing pin numbering 1/2/3; verify actual 2N7000 lead order and package before soldering"
+  },
+  "physical_conditions": [
+    "Confirm actual shield variant and 316-hole mask.",
+    "Continuity-map every occupied proto hole; unknown factory copper must not short distinct nets or isolation domains.",
+    "No candidate SMD fanout/socket-row joins are used as established connections.",
+    "Check 0.5 mm estimated header/grid registration, finished holes and stack-height clearance.",
+    "J8 retains its original ten-pin order, including four unused pins; its connector bay spans the external signal domains.",
+    "This placement is not an isolation/creepage certification. Do not energize an unverified physical assembly."
+  ]
+}
