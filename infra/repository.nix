@@ -44,4 +44,10 @@ in {
     archive_on_destroy = true;
     lifecycle.prevent_destroy = true;
   };
+
+  resource.github_branch_default.this = {
+    repository = "\${github_repository.this.name}";
+    branch = "main";
+    rename = true;
+  };
 }

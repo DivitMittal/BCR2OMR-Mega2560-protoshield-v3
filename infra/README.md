@@ -1,7 +1,7 @@
 # GitHub repository settings
 
 [`repository.nix`](repository.nix) declares this repository's GitHub description,
-topics, private visibility, feature switches, and merge settings using
+topics, private visibility, default branch, feature switches, and merge settings using
 [Terranix](https://terranix.org/). It generates Terraform JSON for the
 [`integrations/github` provider](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/repository).
 The target is the existing `DivitMittal/BCR2OMR-Mega2560-protoshield-v3`
@@ -23,6 +23,7 @@ export GITHUB_TOKEN="$(gh auth token)"
 terranix repository.nix > repository.tf.json
 tofu init
 tofu import github_repository.this BCR2OMR-Mega2560-protoshield-v3
+tofu import github_branch_default.this BCR2OMR-Mega2560-protoshield-v3
 tofu plan -out=repository.tfplan
 ```
 
@@ -34,7 +35,8 @@ using a GitHub App token. No token is embedded in Nix or committed files.
 
 Import binds the existing repository to local state; it does not create or edit
 the GitHub repository. Run import once per new state, then inspect the plan. The
-initial intended changes are the description and topics. Stop if the plan
+declared default branch is `main`; `rename = true` renames the existing default
+branch rather than creating a separate branch. Stop if the plan
 proposes creation, replacement, a visibility change, or unrelated settings.
 
 Apply the reviewed saved plan explicitly:
@@ -66,6 +68,6 @@ between runs, and coordinate a shared backend before multiple people apply
 changes. Do not run competing states against the same repository.
 
 The configuration manages repository settings. Design and documentation files
-remain normal Git sources. The current default branch is `protoshield-v3-model`;
-branch selection, permissions, secrets, and paid security features are not
-declared here.
+remain normal Git sources. The default branch is managed as `main` through
+`github_branch_default.this`. Other branches, permissions, secrets, and paid
+security features are not declared here.
