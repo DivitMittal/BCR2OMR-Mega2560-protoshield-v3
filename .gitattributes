@@ -1,2 +1,7 @@
-./* linguist-detectable
-./* -linguist-vendored
+# KiCad languages are classified as data and excluded from language stats by
+# default. Extension patterns without a slash match at every directory depth.
+*.kicad_pcb linguist-language=KiCad-Layout linguist-detectable -linguist-vendored
+*.kicad_mod linguist-language=KiCad-Layout linguist-detectable -linguist-vendored
+*.kicad_wks linguist-language=KiCad-Layout linguist-detectable -linguist-vendored
+*.kicad_sch linguist-language=KiCad-Schematic linguist-detectable -linguist-vendored
+*.kicad_sym linguist-language=KiCad-Schematic linguist-detectable -linguist-vendored
