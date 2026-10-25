@@ -15,7 +15,7 @@ receive fixes at the maintainers' discretion.
 **Please do not open a public issue for suspected security vulnerabilities.**
 
 Report privately through
-[GitHub Security Advisories](https://github.com/<owner>/{project-name}/security/advisories/new)
+[GitHub Security Advisories](https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/security/advisories/new)
 for this repository. If private reporting isn't available in your environment,
 contact the maintainers through the contact link on their GitHub profile.
 
@@ -37,8 +37,3 @@ A useful report includes:
 We follow coordinated disclosure: we will work with you on a fix and agree on a
 disclosure date before any public announcement. Please give us a reasonable
 window before publishing details.
-
----
-
-<sub>Optional: tailor the supported-versions table, response timeline, and
-reporting channel to your project's release cadence and community norms.</sub>

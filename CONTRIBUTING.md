@@ -1,4 +1,4 @@
-# Contributing to {project-name}
+# Contributing to BCR2OMR-Mega2560
 
 Thanks for your interest in contributing — bug reports, fixes, documentation,
 and ideas are all welcome.
@@ -12,7 +12,7 @@ and ideas are all welcome.
 
 ## Development Workflow
 
-1. Create a branch from `main`:
+1. Create a branch from the repository's default branch:
    - `feat/short-description` for new functionality
    - `fix/short-description` for bug fixes
    - `docs/short-description` for documentation-only changes
@@ -20,7 +20,7 @@ and ideas are all welcome.
 3. Follow [Conventional Commits](https://www.conventionalcommits.org/) for
    commit messages
 4. Run the formatter, linter, and tests for your change before pushing
-5. Push your branch and open a pull request against `main`
+5. Push your branch and open a pull request against the default branch
 
 ## Commit Messages
 
@@ -57,11 +57,6 @@ Open an issue with:
 - Expected vs. actual behavior
 - Your environment: OS, language/runtime version, relevant configuration
 - Any relevant logs, stack traces, or screenshots
-
-## Code of Conduct
-
-All contributors are expected to follow the project's
-[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
 ## Security
 
