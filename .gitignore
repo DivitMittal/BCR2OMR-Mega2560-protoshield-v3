@@ -58,3 +58,23 @@ htmlcov/
 .env.*
 !.env.example
 !.env.template
+
+## APM dependencies and generated agent runtime files
+apm_modules/
+/.codex/
+/.claude/
+/.mcp.json
+/AGENTS.md
+/CLAUDE.md
+
+## Local Terraform/OpenTofu runtime; keep the provider lockfile tracked
+/infra/.terraform/
+/infra/*.tf.json
+/infra/*.tfstate
+/infra/*.tfstate.*
+/infra/*.tfplan
+/infra/crash.log
+/infra/crash.*.log
+/infra/*.tfvars
+/infra/*.tfvars.json
+/infra/.terraform.tfstate.lock.info

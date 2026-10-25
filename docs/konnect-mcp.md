@@ -23,9 +23,14 @@ From the repository root, run:
 
 ```powershell
 apm install
+apm compile
 ```
 
-APM writes the `konnect` stdio MCP entry to Codex's project configuration. To
+APM writes the `konnect` stdio MCP entry to Codex's `.codex/config.toml` and
+Claude Code's `.mcp.json`, and compiles shared project rules for both clients.
+These are ignored runtime outputs; maintain `apm.yml` and `.apm/instructions/`
+instead. See [agent configuration](agent-configuration.md) for details. APM
+configures the server entry; it does not install the Konnect executable. To
 use PCB tools, open the target board in KiCad first and enable its KiCad API if
 prompted. Schematic tools and `kicad-cli` checks can work without an active PCB
 Editor session.

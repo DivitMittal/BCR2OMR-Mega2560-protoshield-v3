@@ -2,6 +2,24 @@ lockfile_version: '1'
 apm_version: 0.35.0
 dependencies: []
 deployments:
+- kind: project-relative
+  target: claude
+  value: .claude/rules/project.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:2b7fc7ad665983963b753cbd542b650f454ed79d590263d23f03a34aa622f4d1
+- kind: uri
+  target: mcp
+  value: konnect
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:1131b7a1cf381af7e56773261e440c8780c9a9c9dfc83df42bc7358e453355bc
 - kind: uri
   target: mcp
   value: konnect
@@ -10,18 +28,22 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:538a0e505c4ae92a27bef7a89c50bcf4132f8c476b2345c7a9e0b306deac2369
+  content_hash: sha256:a468292d015fbd00412c293c37fdb4abc8066c9a3b6fc90affd9be1506e4d4cd
 mcp_servers:
 - konnect
 mcp_configs:
   konnect:
     name: konnect
     transport: stdio
-    args:
-    - --client
-    - codex
+    args: []
     registry: false
     command: konnect
 mcp_target_servers:
+  claude:
+  - konnect
   codex:
   - konnect
+local_deployed_files:
+- .claude/rules/project.md
+local_deployed_file_hashes:
+  .claude/rules/project.md: sha256:2b7fc7ad665983963b753cbd542b650f454ed79d590263d23f03a34aa622f4d1
