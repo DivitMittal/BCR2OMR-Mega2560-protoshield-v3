@@ -1,5 +1,11 @@
 ## macOS finder metadata
 **/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+
+## Linked worktrees and local imported source material
+/.worktrees/
+/source-archive/
 
 ## disabled parts of configuration
 **/disabled/
@@ -13,7 +19,7 @@ result-*
 **/*.kicad_prl
 **/*.lck
 **/.history/
-hardware/**/*-backups/
+**/*-backups/
 **/_autosave-*
 **/*.kicad_*-bak
 **/*.sch-bak
@@ -30,6 +36,25 @@ hardware/**/*-backups/
 ## Local KiCad/Konnect diagnostic exports (contain machine-specific paths)
 .validation/
 
-## Python generator caches
+## Python generator environments, caches and diagnostic output
 **/__pycache__/
 **/*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+/.cache/
+*.log
+
+## Local credentials/configuration; keep portable examples
+.env
+.env.*
+!.env.example
+!.env.template
