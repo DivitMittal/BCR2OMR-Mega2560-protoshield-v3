@@ -11,6 +11,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/actions/workflows/flake-check.yml"><img src="https://img.shields.io/github/actions/workflow/status/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/flake-check.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=Flake%20check" alt="Flake check workflow status" /></a>
+  <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/actions/workflows/flake-lock-update.yml"><img src="https://img.shields.io/github/actions/workflow/status/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/flake-lock-update.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=Flake%20lock%20update" alt="Flake lock update workflow status" /></a>
+</p>
+
+<p align="center">
   <img src="docs/assets/protoshield-v3-top.png" alt="KiCad component-side render of the KS0005 ProtoShield reference model" width="780" />
 </p>
 
