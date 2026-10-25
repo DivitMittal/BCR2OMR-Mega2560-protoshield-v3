@@ -1,0 +1,29 @@
+{
+  "status": "logical wiring draft complete; physical confirmation outstanding",
+  "active_nets_checked": 20,
+  "planned_connections": 26,
+  "logical_opens": 0,
+  "cross_net_connections": 0,
+  "placement_unchanged": true,
+  "electrical_design_unchanged": true,
+  "endpoint_joint_clearance_mm": 1.0,
+  "path_keepout_violations": 0,
+  "path_board_boundary_violations": 0,
+  "native_copper_tracks": 0,
+  "wire_groups": 26,
+  "net_groups": 20,
+  "manufactured_copper_verified": false,
+  "three_dimensional_wire_clearance_verified": false,
+  "ready_for_soldering": false,
+  "insulated_overpasses_to_check": 23,
+  "native_drc_counts": {
+    "clearance": 8,
+    "pth_inside_courtyard": 72,
+    "solder_mask_bridge": 8,
+    "holes_co_located": 47,
+    "silk_overlap": 3,
+    "silk_over_copper": 71
+  },
+  "native_unconnected_items": 26,
+  "native_drc_note": "Assembly overlays are not PCB copper routing; retain the raw report and use the independent logical/physical draft checks. No DRC pass is claimed."
+}
