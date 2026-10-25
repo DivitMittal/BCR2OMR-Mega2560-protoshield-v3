@@ -72,6 +72,10 @@ if (DATA/"wiring.json").exists():
     wiring=json.loads((DATA/"wiring.json").read_text())
     view("wiring-bottom.svg","BCR2OMR — assembly wiring, solder side",True,wiring["connections"])
     view("wiring-top-projection.svg","BCR2OMR — solder-side wiring projected from top",False,wiring["connections"])
+    index_lines=["# Individual solder-side net views", "", "Geometry is mirrored for the solder side. Hole IDs remain in the component-side naming convention.", "", "| Net | Connections | View |", "| --- | --- | --- |"]
     for index,net in enumerate(sorted({w["net"] for w in wiring["connections"]}),1):
         view(f"net-{index:02d}-bottom.svg",f"Net {index:02d}: {net}",True,[w for w in wiring["connections"] if w["net"]==net])
+        ids=", ".join(w["id"] for w in wiring["connections"] if w["net"]==net)
+        index_lines.append(f"| `{net}` | {ids} | [Open net {index:02d}](net-{index:02d}-bottom.svg) |")
+    (ASSETS/"net-index.md").write_text("\n".join(index_lines)+"\n",encoding="utf-8")
 print(ASSETS)
