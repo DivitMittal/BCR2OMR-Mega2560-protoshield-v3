@@ -6,7 +6,8 @@
     isX86Darwin = system: system == "x86_64-darwin";
   in
     mkFlake {inherit inputs;} ({inputs, ...}: {
-      systems = import inputs.systems;
+      # nix-systems/default dropped x86_64-darwin, which this flake still serves via nixpkgs-2605.
+      systems = ["x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin"];
       imports = [(inputs.import-tree ./flake)];
       perSystem = {system, ...}: {
         _module.args.pkgs =
@@ -21,7 +22,6 @@
     "nixpkgs-2605".url = "github:NixOS/nixpkgs/nixpkgs-26.05-darwin";
     import-tree.url = "github:vic/import-tree";
     flake-parts.url = "github:hercules-ci/flake-parts";
-    systems.url = "github:nix-systems/default";
     devshell = {
       url = "github:numtide/devshell";
       inputs.nixpkgs.follows = "nixpkgs-2605";
