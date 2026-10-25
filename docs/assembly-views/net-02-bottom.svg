@@ -627,8 +627,10 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="64.780,10.160 64.780,8.890 48.270,8.890 48.270,-6.985 47.000,-6.985 46.860,-6.700" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W02 /*2: D1:2 (H_R05_C14) to HOST:M_D02 (M_D02)</title></polyline>
-<text x="48.87" y="-7.585" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W02</text>
+<polyline points="64.780,10.160 66.050,10.160 66.050,-0.635 48.270,-0.635 48.270,-6.985 47.000,-6.985 46.860,-6.700" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W02 /*2: D1:2 (H_R05_C14) to HOST:M_D02 (M_D02)</title></polyline>
+<text x="48.87" y="-1.2349999999999999" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W02</text>
+<circle cx="53.349999999999994" cy="-0.635" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>C01: W03 OVER W02; insulation retained, no junction</title></circle>
+<text x="54.14999999999999" y="0.4650000000000001" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">C01</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

@@ -627,8 +627,8 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="36.840,33.020 36.840,22.225 39.380,22.225 39.380,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W14 Kern OMR Signal: J8:5 (H_R14_C25) to Q2:3 (H_R06_C24)</title></polyline>
-<text x="39.98" y="21.625" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W14</text>
+<polyline points="36.840,33.020 35.570,33.020 35.570,13.970 39.380,13.970 39.380,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W14 Kern OMR Signal: J8:5 (H_R14_C25) to Q2:3 (H_R06_C24)</title></polyline>
+<text x="36.17" y="13.370000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W14</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

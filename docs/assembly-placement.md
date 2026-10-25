@@ -74,5 +74,6 @@ offset, hole diameters, connector access and stack height. Candidate socket/SMD
 fanout joins are not used to complete any assembly connection. The ambiguous
 photo-detection hole H_R03_C14 is excluded from the placement candidates.
 
-This branch intentionally stops at placement. The separate `assembly-wiring`
-branch builds on it and adds the jumper/bridge connection plan.
+This project intentionally stops at placement. The separate
+[wiring project](assembly-wiring.md) adds the jumper/bridge connection plan
+alongside it on `main`.

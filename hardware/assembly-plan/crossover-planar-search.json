@@ -1,0 +1,7 @@
+{
+  "status": "initial hard-obstacle planar search incomplete; previous routing retained",
+  "attempts": 180,
+  "maximum_routed": 23,
+  "spacing_mm": 0.8,
+  "elapsed_seconds": 19.08
+}

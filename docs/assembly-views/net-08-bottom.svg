@@ -629,8 +629,8 @@
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
 <polyline points="41.920,20.320 36.840,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W12 Kern LE Signal: D2:1 (H_R09_C23) to D3:1 (H_R09_C25)</title></polyline>
 <text x="37.44" y="19.72" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W12</text>
-<polyline points="36.840,20.320 35.570,20.320 35.570,33.020 34.300,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W13 Kern LE Signal: D3:1 (H_R09_C25) to J8:6 (H_R14_C26)</title></polyline>
-<text x="36.17" y="32.42" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W13</text>
+<polyline points="36.840,20.320 38.110,20.320 38.110,34.290 34.300,34.290 34.300,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W13 Kern LE Signal: D3:1 (H_R09_C25) to J8:6 (H_R14_C26)</title></polyline>
+<text x="38.71" y="33.69" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W13</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

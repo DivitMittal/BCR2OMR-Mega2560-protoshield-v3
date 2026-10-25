@@ -629,48 +629,48 @@
 <text x="45.72" y="25.68" text-anchor="middle" font-size="0.8">4</text>
 <polyline points="71.120,33.020 71.120,22.860 73.660,22.860" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W01 +24VDC OmronPS: J8:9 (H_R14_C29) to R1:1 (H_R10_C30)</title></polyline>
 <text x="71.72" y="22.259999999999998" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W01</text>
-<polyline points="33.020,10.160 33.020,8.890 49.530,8.890 49.530,-6.985 50.800,-6.985 50.940,-6.700" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W02 /*2: D1:2 (H_R05_C14) to HOST:M_D02 (M_D02)</title></polyline>
-<text x="50.13" y="-7.585" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W02</text>
+<polyline points="33.020,10.160 31.750,10.160 31.750,-0.635 49.530,-0.635 49.530,-6.985 50.800,-6.985 50.940,-6.700" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W02 /*2: D1:2 (H_R05_C14) to HOST:M_D02 (M_D02)</title></polyline>
+<text x="50.13" y="-1.2349999999999999" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W02</text>
 <polyline points="45.860,-6.700 45.720,-6.985 44.450,-6.985 44.450,17.780 35.560,17.780" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W03 /*4: HOST:M_D04 (M_D04) to R4:1 (H_R08_C15)</title></polyline>
 <text x="45.050000000000004" y="-7.585" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W03</text>
 <polyline points="76.200,17.780 76.200,33.020 73.660,33.020" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W04 DM290 IN0: D4:1 (H_R08_C31) to J8:10 (H_R14_C30)</title></polyline>
 <text x="76.8" y="32.42" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W04</text>
-<polyline points="33.160,41.560 33.020,41.275 33.020,27.940 38.100,27.940" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W05 GND: HOST:M_GND_1 (M_GND_1) to U3:2 (H_R12_C16)</title></polyline>
-<text x="33.620000000000005" y="27.34" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W05</text>
-<polyline points="38.100,27.940 39.370,27.940 39.370,7.620 38.100,7.620" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W06 GND: U3:2 (H_R12_C16) to U1:3 (H_R04_C16)</title></polyline>
-<text x="39.97" y="7.0200000000000005" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W06</text>
-<polyline points="55.880,25.400 59.690,25.400 59.690,15.240 60.960,15.240" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W07 Kern 12VDC: D5:2 (H_R11_C23) to R2:1 (H_R07_C25)</title></polyline>
-<text x="60.29" y="14.64" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W07</text>
-<polyline points="60.960,15.240 60.960,13.970 50.800,13.970 50.800,10.160" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W08 Kern 12VDC: R2:1 (H_R07_C25) to R3:1 (H_R05_C21)</title></polyline>
-<text x="51.4" y="13.370000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W08</text>
-<polyline points="55.880,25.400 55.880,31.750 68.580,31.750 68.580,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W09 Kern 12VDC: D5:2 (H_R11_C23) to J8:8 (H_R14_C28)</title></polyline>
-<text x="69.17999999999999" y="31.15" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W09</text>
-<polyline points="66.040,33.020 66.040,21.590 50.800,21.590 50.800,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W10 Kern GND: J8:7 (H_R14_C27) to R6:2 (H_R09_C21)</title></polyline>
-<text x="51.4" y="20.99" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W10</text>
-<polyline points="50.800,20.320 52.070,20.320 52.070,12.700 53.340,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W11 Kern GND: R6:2 (H_R09_C21) to Q2:1 (H_R06_C22)</title></polyline>
-<text x="52.67" y="12.1" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W11</text>
+<polyline points="33.160,41.560 33.020,41.275 33.020,29.210 38.100,29.210 38.100,27.940" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W05 GND: HOST:M_GND_1 (M_GND_1) to U3:2 (H_R12_C16)</title></polyline>
+<text x="33.620000000000005" y="28.61" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W05</text>
+<polyline points="38.100,27.940 34.290,27.940 34.290,11.430 39.370,11.430 39.370,7.620 38.100,7.620" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W06 GND: U3:2 (H_R12_C16) to U1:3 (H_R04_C16)</title></polyline>
+<text x="39.97" y="10.83" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W06</text>
+<polyline points="55.880,25.400 54.610,25.400 54.610,16.510 60.960,16.510 60.960,15.240" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W07 Kern 12VDC: D5:2 (H_R11_C23) to R2:1 (H_R07_C25)</title></polyline>
+<text x="55.21" y="15.910000000000002" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W07</text>
+<polyline points="60.960,15.240 54.610,15.240 54.610,10.160 50.800,10.160" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W08 Kern 12VDC: R2:1 (H_R07_C25) to R3:1 (H_R05_C21)</title></polyline>
+<text x="55.21" y="9.56" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W08</text>
+<polyline points="55.880,25.400 57.150,25.400 57.150,35.560 68.580,35.560 68.580,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W09 Kern 12VDC: D5:2 (H_R11_C23) to J8:8 (H_R14_C28)</title></polyline>
+<text x="57.75" y="34.96" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W09</text>
+<polyline points="66.040,33.020 66.040,31.750 69.850,31.750 69.850,36.830 49.530,36.830 49.530,24.130 46.990,24.130 46.990,21.590 50.800,21.590 50.800,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W10 Kern GND: J8:7 (H_R14_C27) to R6:2 (H_R09_C21)</title></polyline>
+<text x="50.13" y="23.529999999999998" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W10</text>
+<polyline points="50.800,20.320 50.800,12.700 53.340,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W11 Kern GND: R6:2 (H_R09_C21) to Q2:1 (H_R06_C22)</title></polyline>
+<text x="51.4" y="12.1" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W11</text>
 <polyline points="55.880,20.320 60.960,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W12 Kern LE Signal: D2:1 (H_R09_C23) to D3:1 (H_R09_C25)</title></polyline>
 <text x="61.56" y="19.72" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W12</text>
-<polyline points="60.960,20.320 62.230,20.320 62.230,33.020 63.500,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W13 Kern LE Signal: D3:1 (H_R09_C25) to J8:6 (H_R14_C26)</title></polyline>
-<text x="62.83" y="32.42" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W13</text>
-<polyline points="60.960,33.020 60.960,22.225 58.420,22.225 58.420,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W14 Kern OMR Signal: J8:5 (H_R14_C25) to Q2:3 (H_R06_C24)</title></polyline>
-<text x="59.02" y="21.625" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W14</text>
+<polyline points="60.960,20.320 59.690,20.320 59.690,34.290 63.500,34.290 63.500,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W13 Kern LE Signal: D3:1 (H_R09_C25) to J8:6 (H_R14_C26)</title></polyline>
+<text x="60.29" y="33.69" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W13</text>
+<polyline points="60.960,33.020 62.230,33.020 62.230,13.970 58.420,13.970 58.420,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W14 Kern OMR Signal: J8:5 (H_R14_C25) to Q2:3 (H_R06_C24)</title></polyline>
+<text x="62.83" y="13.370000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W14</text>
 <polyline points="33.020,7.620 36.830,7.620 36.830,10.160 38.100,10.160" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W15 Net-(D1-K): D1:1 (H_R04_C14) to U1:4 (H_R05_C16)</title></polyline>
 <text x="37.43" y="9.56" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W15</text>
-<polyline points="53.340,20.320 53.340,14.605 46.990,14.605 46.990,7.620 45.720,7.620" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W16 Net-(D2-A): D2:2 (H_R09_C22) to U1:2 (H_R04_C19)</title></polyline>
-<text x="47.59" y="14.005" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W16</text>
+<polyline points="53.340,20.320 53.340,13.970 57.150,13.970 57.150,7.620 45.720,7.620" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W16 Net-(D2-A): D2:2 (H_R09_C22) to U1:2 (H_R04_C19)</title></polyline>
+<text x="57.75" y="13.370000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W16</text>
 <polyline points="63.500,20.320 63.500,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W17 Net-(D3-A): D3:2 (H_R09_C26) to U2:2 (H_R06_C26)</title></polyline>
 <text x="64.1" y="12.1" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W17</text>
 <polyline points="76.200,15.240 71.120,15.240 71.120,12.700" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W18 Net-(D4-A): D4:2 (H_R07_C31) to U2:3 (H_R06_C29)</title></polyline>
 <text x="71.72" y="14.64" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W18</text>
 <polyline points="53.340,25.400 53.340,22.860 48.260,22.860" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W19 Net-(D5-K): D5:1 (H_R11_C22) to R5:1 (H_R10_C20)</title></polyline>
 <text x="53.940000000000005" y="22.259999999999998" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W19</text>
-<polyline points="55.880,12.700 55.880,19.050 48.260,19.050 48.260,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W20 Net-(Q2-G): Q2:2 (H_R06_C23) to R6:1 (H_R09_C20)</title></polyline>
-<text x="48.86" y="18.45" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W20</text>
-<polyline points="48.260,20.320 46.990,20.320 46.990,27.940 45.720,27.940" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W21 Net-(Q2-G): R6:1 (H_R09_C20) to U3:3 (H_R12_C19)</title></polyline>
-<text x="47.59" y="27.34" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W21</text>
-<polyline points="73.660,20.320 73.660,10.160 71.120,10.160" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W22 Net-(R1-Pad2): R1:2 (H_R09_C30) to U2:4 (H_R05_C29)</title></polyline>
-<text x="74.25999999999999" y="9.56" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W22</text>
+<polyline points="55.880,12.700 55.880,8.890 49.530,8.890 49.530,20.320 48.260,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W20 Net-(Q2-G): Q2:2 (H_R06_C23) to R6:1 (H_R09_C20)</title></polyline>
+<text x="50.13" y="8.290000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W20</text>
+<polyline points="48.260,20.320 44.450,20.320 44.450,27.940 45.720,27.940" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W21 Net-(Q2-G): R6:1 (H_R09_C20) to U3:3 (H_R12_C19)</title></polyline>
+<text x="45.050000000000004" y="27.34" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W21</text>
+<polyline points="73.660,20.320 69.850,20.320 69.850,10.160 71.120,10.160" fill="none" stroke="#9c3684" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W22 Net-(R1-Pad2): R1:2 (H_R09_C30) to U2:4 (H_R05_C29)</title></polyline>
+<text x="70.44999999999999" y="9.56" font-size="0.85" fill="#9c3684" paint-order="stroke" stroke="white" stroke-width="0.35">W22</text>
 <polyline points="60.960,12.700 60.960,10.160 63.500,10.160" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W23 Net-(R2-Pad2): R2:2 (H_R06_C25) to U2:1 (H_R05_C26)</title></polyline>
 <text x="61.56" y="9.56" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W23</text>
 <polyline points="48.260,10.160 45.720,10.160" fill="none" stroke="#d23b27" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"><title>W24 Net-(R3-Pad2): R3:2 (H_R05_C20) to U1:1 (H_R05_C19)</title></polyline>
@@ -679,6 +679,10 @@
 <text x="36.160000000000004" y="24.799999999999997" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W25</text>
 <polyline points="48.260,25.400 45.720,25.400" fill="none" stroke="#d23b27" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"><title>W26 Net-(R5-Pad2): R5:2 (H_R11_C20) to U3:4 (H_R11_C19)</title></polyline>
 <text x="46.32" y="24.799999999999997" font-size="0.85" fill="#d23b27" paint-order="stroke" stroke="white" stroke-width="0.35">W26</text>
+<circle cx="44.45" cy="-0.635" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>C01: W03 OVER W02; insulation retained, no junction</title></circle>
+<text x="45.25" y="0.4650000000000001" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">C01</text>
+<circle cx="54.61" cy="13.97" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>C02: W16 OVER W08; insulation retained, no junction</title></circle>
+<text x="55.41" y="15.07" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">C02</text>
 <text x="82" y="0.3" font-size="0.85">R01</text>
 <text x="82" y="2.84" font-size="0.85">R02</text>
 <text x="82" y="5.38" font-size="0.85">R03</text>

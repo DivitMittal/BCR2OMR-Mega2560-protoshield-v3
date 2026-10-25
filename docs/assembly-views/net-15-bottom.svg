@@ -627,10 +627,10 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="41.920,12.700 41.920,19.050 49.540,19.050 49.540,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W20 Net-(Q2-G): Q2:2 (H_R06_C23) to R6:1 (H_R09_C20)</title></polyline>
-<text x="50.14" y="18.45" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W20</text>
-<polyline points="49.540,20.320 50.810,20.320 50.810,27.940 52.080,27.940" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W21 Net-(Q2-G): R6:1 (H_R09_C20) to U3:3 (H_R12_C19)</title></polyline>
-<text x="51.41" y="27.34" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W21</text>
+<polyline points="41.920,12.700 41.920,8.890 48.270,8.890 48.270,20.320 49.540,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W20 Net-(Q2-G): Q2:2 (H_R06_C23) to R6:1 (H_R09_C20)</title></polyline>
+<text x="48.87" y="8.290000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W20</text>
+<polyline points="49.540,20.320 53.350,20.320 53.350,27.940 52.080,27.940" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W21 Net-(Q2-G): R6:1 (H_R09_C20) to U3:3 (H_R12_C19)</title></polyline>
+<text x="53.949999999999996" y="27.34" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W21</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

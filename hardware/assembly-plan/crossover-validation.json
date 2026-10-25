@@ -1,0 +1,386 @@
+{
+  "status": "pass: crossovers reduced; continuous spacing checked outside declared joints/overpasses",
+  "baseline_recorded_crossings": 23,
+  "baseline_independent": {
+    "wire_pairs_with_intersections": 23,
+    "intersecting_pairs": [
+      [
+        "W02",
+        "W03"
+      ],
+      [
+        "W02",
+        "W06"
+      ],
+      [
+        "W02",
+        "W15"
+      ],
+      [
+        "W02",
+        "W16"
+      ],
+      [
+        "W03",
+        "W06"
+      ],
+      [
+        "W07",
+        "W10"
+      ],
+      [
+        "W07",
+        "W12"
+      ],
+      [
+        "W07",
+        "W14"
+      ],
+      [
+        "W08",
+        "W11"
+      ],
+      [
+        "W08",
+        "W14"
+      ],
+      [
+        "W08",
+        "W20"
+      ],
+      [
+        "W09",
+        "W10"
+      ],
+      [
+        "W09",
+        "W13"
+      ],
+      [
+        "W09",
+        "W14"
+      ],
+      [
+        "W10",
+        "W13"
+      ],
+      [
+        "W10",
+        "W14"
+      ],
+      [
+        "W11",
+        "W16"
+      ],
+      [
+        "W11",
+        "W20"
+      ],
+      [
+        "W12",
+        "W14"
+      ],
+      [
+        "W16",
+        "W20"
+      ],
+      [
+        "W16",
+        "W24"
+      ],
+      [
+        "W18",
+        "W22"
+      ],
+      [
+        "W21",
+        "W26"
+      ]
+    ],
+    "crossing_count": 23,
+    "crossing_points": [
+      {
+        "wires": [
+          "W02",
+          "W03"
+        ],
+        "position_mm": [
+          44.45,
+          8.89
+        ]
+      },
+      {
+        "wires": [
+          "W02",
+          "W06"
+        ],
+        "position_mm": [
+          39.37,
+          8.89
+        ]
+      },
+      {
+        "wires": [
+          "W02",
+          "W15"
+        ],
+        "position_mm": [
+          36.83,
+          8.89
+        ]
+      },
+      {
+        "wires": [
+          "W02",
+          "W16"
+        ],
+        "position_mm": [
+          46.99,
+          8.89
+        ]
+      },
+      {
+        "wires": [
+          "W03",
+          "W06"
+        ],
+        "position_mm": [
+          39.37,
+          17.78
+        ]
+      },
+      {
+        "wires": [
+          "W07",
+          "W10"
+        ],
+        "position_mm": [
+          59.69,
+          21.59
+        ]
+      },
+      {
+        "wires": [
+          "W07",
+          "W12"
+        ],
+        "position_mm": [
+          59.69,
+          20.32
+        ]
+      },
+      {
+        "wires": [
+          "W07",
+          "W14"
+        ],
+        "position_mm": [
+          59.69,
+          22.225
+        ]
+      },
+      {
+        "wires": [
+          "W08",
+          "W11"
+        ],
+        "position_mm": [
+          52.07,
+          13.97
+        ]
+      },
+      {
+        "wires": [
+          "W08",
+          "W14"
+        ],
+        "position_mm": [
+          58.42,
+          13.97
+        ]
+      },
+      {
+        "wires": [
+          "W08",
+          "W20"
+        ],
+        "position_mm": [
+          55.88,
+          13.97
+        ]
+      },
+      {
+        "wires": [
+          "W09",
+          "W10"
+        ],
+        "position_mm": [
+          66.04,
+          31.75
+        ]
+      },
+      {
+        "wires": [
+          "W09",
+          "W13"
+        ],
+        "position_mm": [
+          62.23,
+          31.75
+        ]
+      },
+      {
+        "wires": [
+          "W09",
+          "W14"
+        ],
+        "position_mm": [
+          60.96,
+          31.75
+        ]
+      },
+      {
+        "wires": [
+          "W10",
+          "W13"
+        ],
+        "position_mm": [
+          62.23,
+          21.59
+        ]
+      },
+      {
+        "wires": [
+          "W10",
+          "W14"
+        ],
+        "position_mm": [
+          58.42,
+          21.59
+        ]
+      },
+      {
+        "wires": [
+          "W11",
+          "W16"
+        ],
+        "position_mm": [
+          52.07,
+          14.605
+        ]
+      },
+      {
+        "wires": [
+          "W11",
+          "W20"
+        ],
+        "position_mm": [
+          52.07,
+          19.05
+        ]
+      },
+      {
+        "wires": [
+          "W12",
+          "W14"
+        ],
+        "position_mm": [
+          58.42,
+          20.32
+        ]
+      },
+      {
+        "wires": [
+          "W16",
+          "W20"
+        ],
+        "position_mm": [
+          53.34,
+          19.05
+        ]
+      },
+      {
+        "wires": [
+          "W16",
+          "W24"
+        ],
+        "position_mm": [
+          46.99,
+          10.16
+        ]
+      },
+      {
+        "wires": [
+          "W18",
+          "W22"
+        ],
+        "position_mm": [
+          73.66,
+          15.24
+        ]
+      },
+      {
+        "wires": [
+          "W21",
+          "W26"
+        ],
+        "position_mm": [
+          46.99,
+          25.4
+        ]
+      }
+    ],
+    "parallel_overlaps": [],
+    "same_net_crossings_away_from_terminals": [],
+    "spacing_violations": [],
+    "minimum_centerline_distance_mm": 0.0
+  },
+  "optimized": {
+    "wire_pairs_with_intersections": 2,
+    "intersecting_pairs": [
+      [
+        "W02",
+        "W03"
+      ],
+      [
+        "W08",
+        "W16"
+      ]
+    ],
+    "crossing_count": 2,
+    "crossing_points": [
+      {
+        "wires": [
+          "W02",
+          "W03"
+        ],
+        "position_mm": [
+          44.45,
+          -0.635
+        ]
+      },
+      {
+        "wires": [
+          "W08",
+          "W16"
+        ],
+        "position_mm": [
+          54.61,
+          13.97
+        ]
+      }
+    ],
+    "parallel_overlaps": [],
+    "same_net_crossings_away_from_terminals": [],
+    "spacing_violations": [],
+    "minimum_centerline_distance_mm": 1.027619
+  },
+  "configured_centerline_spacing_mm": 0.8,
+  "common_terminal_fanout_exemption_radius_mm": 1.6,
+  "overpass_clearance_exemption_radius_mm": 1.6,
+  "global_minimum_proven": false,
+  "placement_unchanged": true,
+  "all_26_terminations_and_connection_kinds_preserved": true,
+  "actual_wire_diameter_verified": false,
+  "manufactured_copper_verified": false
+}

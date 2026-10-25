@@ -128,12 +128,13 @@ def main():
             pa,pb=a["position_mm"],b["position_mm"]
             adjacent=abs(math.dist(pa,pb)-2.54)<1e-6 and (abs(pa[0]-pb[0])<1e-6 or abs(pa[1]-pb[1])<1e-6)
             bridge=adjacent and a["reference"]!="HOST" and b["reference"]!="HOST"
-            path=[tuple(pa),tuple(pb)] if bridge else route(a,b)
             wire_id=f"W{len(connections)+1:02d}"
             if wire_id in spec.get("path_overrides",{}):
                 path=spec["path_overrides"][wire_id]
                 if math.dist(path[0],pa)>1e-6 or math.dist(path[-1],pb)>1e-6:
                     raise RuntimeError("Path override changes termination: "+wire_id)
+            else:
+                path=[tuple(pa),tuple(pb)] if bridge else route(a,b)
             length=sum(math.dist(p,q) for p,q in zip(path,path[1:]))
             connections.append(dict(id=wire_id,net=net["name"],domain=net["domain"],
                                     kind="soldered_lead_bridge" if bridge else "insulated_jumper",side="solder",

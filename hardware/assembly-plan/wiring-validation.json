@@ -15,7 +15,7 @@
   "manufactured_copper_verified": false,
   "three_dimensional_wire_clearance_verified": false,
   "ready_for_soldering": false,
-  "insulated_overpasses_to_check": 23,
+  "insulated_overpasses_to_check": 2,
   "native_drc_counts": {
     "clearance": 8,
     "pth_inside_courtyard": 72,

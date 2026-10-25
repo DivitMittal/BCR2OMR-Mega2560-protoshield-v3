@@ -1,26 +1,26 @@
 id,net,kind,side,from_pin,from_hole,to_pin,to_hole,path_length_mm,suggested_cut_length_mm
 W01,+24VDC OmronPS,insulated_jumper,solder,J8:9,H_R14_C29,R1:1,H_R10_C30,12.7,25
-W02,/*2,insulated_jumper,solder,D1:2,H_R05_C14,HOST:M_D02,M_D02,35.243,45
+W02,/*2,insulated_jumper,solder,D1:2,H_R05_C14,HOST:M_D02,M_D02,37.783,50
 W03,/*4,insulated_jumper,solder,HOST:M_D04,M_D04,R4:1,H_R08_C15,35.243,45
 W04,DM290 IN0,insulated_jumper,solder,D4:1,H_R08_C31,J8:10,H_R14_C30,17.78,30
 W05,GND,insulated_jumper,solder,HOST:M_GND_1,M_GND_1,U3:2,H_R12_C16,18.733,30
-W06,GND,insulated_jumper,solder,U3:2,H_R12_C16,U1:3,H_R04_C16,22.86,35
-W07,Kern 12VDC,insulated_jumper,solder,D5:2,H_R11_C23,R2:1,H_R07_C25,15.24,25
+W06,GND,insulated_jumper,solder,U3:2,H_R12_C16,U1:3,H_R04_C16,30.48,40
+W07,Kern 12VDC,insulated_jumper,solder,D5:2,H_R11_C23,R2:1,H_R07_C25,17.78,30
 W08,Kern 12VDC,insulated_jumper,solder,R2:1,H_R07_C25,R3:1,H_R05_C21,15.24,25
-W09,Kern 12VDC,insulated_jumper,solder,D5:2,H_R11_C23,J8:8,H_R14_C28,20.32,30
-W10,Kern GND,insulated_jumper,solder,J8:7,H_R14_C27,R6:2,H_R09_C21,27.94,40
+W09,Kern 12VDC,insulated_jumper,solder,D5:2,H_R11_C23,J8:8,H_R14_C28,25.4,35
+W10,Kern GND,insulated_jumper,solder,J8:7,H_R14_C27,R6:2,H_R09_C21,53.34,65
 W11,Kern GND,insulated_jumper,solder,R6:2,H_R09_C21,Q2:1,H_R06_C22,10.16,20
 W12,Kern LE Signal,insulated_jumper,solder,D2:1,H_R09_C23,D3:1,H_R09_C25,5.08,15
-W13,Kern LE Signal,insulated_jumper,solder,D3:1,H_R09_C25,J8:6,H_R14_C26,15.24,25
-W14,Kern OMR Signal,insulated_jumper,solder,J8:5,H_R14_C25,Q2:3,H_R06_C24,22.86,35
+W13,Kern LE Signal,insulated_jumper,solder,D3:1,H_R09_C25,J8:6,H_R14_C26,20.32,30
+W14,Kern OMR Signal,insulated_jumper,solder,J8:5,H_R14_C25,Q2:3,H_R06_C24,25.4,35
 W15,Net-(D1-K),insulated_jumper,solder,D1:1,H_R04_C14,U1:4,H_R05_C16,7.62,20
-W16,Net-(D2-A),insulated_jumper,solder,D2:2,H_R09_C22,U1:2,H_R04_C19,20.32,30
+W16,Net-(D2-A),insulated_jumper,solder,D2:2,H_R09_C22,U1:2,H_R04_C19,27.94,40
 W17,Net-(D3-A),insulated_jumper,solder,D3:2,H_R09_C26,U2:2,H_R06_C26,7.62,20
 W18,Net-(D4-A),insulated_jumper,solder,D4:2,H_R07_C31,U2:3,H_R06_C29,7.62,20
 W19,Net-(D5-K),insulated_jumper,solder,D5:1,H_R11_C22,R5:1,H_R10_C20,7.62,20
-W20,Net-(Q2-G),insulated_jumper,solder,Q2:2,H_R06_C23,R6:1,H_R09_C20,15.24,25
-W21,Net-(Q2-G),insulated_jumper,solder,R6:1,H_R09_C20,U3:3,H_R12_C19,10.16,20
-W22,Net-(R1-Pad2),insulated_jumper,solder,R1:2,H_R09_C30,U2:4,H_R05_C29,12.7,25
+W20,Net-(Q2-G),insulated_jumper,solder,Q2:2,H_R06_C23,R6:1,H_R09_C20,22.86,35
+W21,Net-(Q2-G),insulated_jumper,solder,R6:1,H_R09_C20,U3:3,H_R12_C19,12.7,25
+W22,Net-(R1-Pad2),insulated_jumper,solder,R1:2,H_R09_C30,U2:4,H_R05_C29,15.24,25
 W23,Net-(R2-Pad2),insulated_jumper,solder,R2:2,H_R06_C25,U2:1,H_R05_C26,5.08,15
 W24,Net-(R3-Pad2),soldered_lead_bridge,solder,R3:2,H_R05_C20,U1:1,H_R05_C19,2.54,
 W25,Net-(R4-Pad2),insulated_jumper,solder,R4:2,H_R09_C15,U3:1,H_R11_C16,7.62,20

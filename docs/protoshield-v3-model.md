@@ -14,8 +14,9 @@ positions and reserved regions; hovering over a pad displays its ID.
 One project-local footprint, `ProtoShield_V3:Mega_ProtoShield_V3`, contains the
 fixed substrate geometry. Its instance is locked in a **separate reference PCB**.
 This preserves the existing BCR2OMR electrical design and preliminary placement
-while making the substrate independently reviewable. No BCR2OMR circuit routing
-or jumper planning was performed.
+while making the substrate independently reviewable. Separate conditional
+[placement](assembly-placement.md) and [jumper](assembly-wiring.md) drafts now
+use this reference; they do not change the source circuit or substrate geometry.
 
 The nominal board envelope is **106 x 56 mm**. Its stepped corner and its
 position relative to the grid are photographic estimates. There are no large
@@ -90,8 +91,9 @@ that area is selected for use; it is not general free proto area.
 - B.Cu / B.Mask: solder-side manufactured lands.
 - F.Fab / Dwgs.User: fixed-body/access envelopes, labels and coordinate aids.
 - Edge.Cuts: nominal reference outline, not a fabrication specification.
-- Future insulated jumpers and solder bridges: separate assembly records, with
-  endpoints expressed as physical hole IDs. There are no such records yet.
+- Insulated jumpers and solder bridges: separate assembly records in
+  `hardware/assembly-plan/`, with endpoints expressed as physical hole IDs and
+  guides on User.1/User.2/User.3. They do not represent substrate copper.
 
 Clearance to the underlying Mega's USB connector, barrel jack and other tall
 parts depends on the actual stacking height and remains a physical check.
@@ -137,5 +139,6 @@ in this session; KiCad's first-run setup prevented an interactive editor review.
 
 The model is ready for substrate review with these uncertainties visible.
 Physical confirmation is needed before trusting a component-placement or
-jumper-assembly plan. The next stage remains substrate approval, then component
-placement; routing has not begun.
+jumper-assembly plan. The separate placement and wiring drafts are available
+for review, but do not replace these physical checks or establish readiness
+for soldering.
