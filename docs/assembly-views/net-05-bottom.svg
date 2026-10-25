@@ -627,10 +627,10 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="64.640,41.560 64.780,41.275 64.780,27.940 59.700,27.940" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W05 GND: HOST:M_GND_1 (M_GND_1) to U3:2 (H_R12_C16)</title></polyline>
-<text x="65.38" y="27.34" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W05</text>
-<polyline points="59.700,27.940 58.430,27.940 58.430,7.620 59.700,7.620" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W06 GND: U3:2 (H_R12_C16) to U1:3 (H_R04_C16)</title></polyline>
-<text x="59.03" y="7.0200000000000005" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W06</text>
+<polyline points="64.640,41.560 64.780,41.275 64.780,29.210 59.700,29.210 59.700,27.940" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W05 GND: HOST:M_GND_1 (M_GND_1) to U3:2 (H_R12_C16)</title></polyline>
+<text x="65.38" y="28.61" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W05</text>
+<polyline points="59.700,27.940 63.510,27.940 63.510,11.430 58.430,11.430 58.430,7.620 59.700,7.620" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W06 GND: U3:2 (H_R12_C16) to U1:3 (H_R04_C16)</title></polyline>
+<text x="59.03" y="10.83" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W06</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

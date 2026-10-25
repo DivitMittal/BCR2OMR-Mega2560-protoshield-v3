@@ -627,12 +627,14 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="41.920,25.400 38.110,25.400 38.110,15.240 36.840,15.240" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W07 Kern 12VDC: D5:2 (H_R11_C23) to R2:1 (H_R07_C25)</title></polyline>
-<text x="38.71" y="14.64" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W07</text>
-<polyline points="36.840,15.240 36.840,13.970 47.000,13.970 47.000,10.160" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W08 Kern 12VDC: R2:1 (H_R07_C25) to R3:1 (H_R05_C21)</title></polyline>
-<text x="47.6" y="13.370000000000001" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W08</text>
-<polyline points="41.920,25.400 41.920,31.750 29.220,31.750 29.220,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W09 Kern 12VDC: D5:2 (H_R11_C23) to J8:8 (H_R14_C28)</title></polyline>
-<text x="29.82" y="31.15" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W09</text>
+<polyline points="41.920,25.400 43.190,25.400 43.190,16.510 36.840,16.510 36.840,15.240" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W07 Kern 12VDC: D5:2 (H_R11_C23) to R2:1 (H_R07_C25)</title></polyline>
+<text x="43.79" y="15.910000000000002" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W07</text>
+<polyline points="36.840,15.240 43.190,15.240 43.190,10.160 47.000,10.160" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W08 Kern 12VDC: R2:1 (H_R07_C25) to R3:1 (H_R05_C21)</title></polyline>
+<text x="43.79" y="9.56" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W08</text>
+<polyline points="41.920,25.400 40.650,25.400 40.650,35.560 29.220,35.560 29.220,33.020" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W09 Kern 12VDC: D5:2 (H_R11_C23) to J8:8 (H_R14_C28)</title></polyline>
+<text x="41.25" y="34.96" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W09</text>
+<circle cx="43.19" cy="13.97" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>C02: W16 OVER W08; insulation retained, no junction</title></circle>
+<text x="43.989999999999995" y="15.07" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">C02</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

@@ -1,0 +1,5906 @@
+{
+  "status": "reduced-crossover routing found",
+  "placement_changed": false,
+  "terminations_changed": false,
+  "baseline": {
+    "crossings": 23,
+    "length_mm": 381.319
+  },
+  "optimized": {
+    "crossings": 2,
+    "length_mm": 452.438,
+    "bends": 56,
+    "minimum_wire_centerline_separation_outside_joints_and_overpasses_mm": 1.027619
+  },
+  "configured_separation_mm": 0.8,
+  "common_joint_fanout_radius_mm": 1.6,
+  "attempts_run": 1200,
+  "complete_solutions": 980,
+  "selected_attempt": 366,
+  "seed": 17,
+  "crossing_penalty_mm": 20,
+  "global_minimum_proven": false,
+  "search_history": [
+    {
+      "attempt": 2,
+      "crossings": 6,
+      "length_mm": 477.838,
+      "bends": 54
+    },
+    {
+      "attempt": 3,
+      "crossings": 5,
+      "length_mm": 472.758,
+      "bends": 54
+    },
+    {
+      "attempt": 5,
+      "crossings": 8,
+      "length_mm": 482.918,
+      "bends": 52
+    },
+    {
+      "attempt": 6,
+      "crossings": 5,
+      "length_mm": 465.138,
+      "bends": 54
+    },
+    {
+      "attempt": 7,
+      "crossings": 5,
+      "length_mm": 472.758,
+      "bends": 53
+    },
+    {
+      "attempt": 8,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 9,
+      "crossings": 10,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 10,
+      "crossings": 4,
+      "length_mm": 465.138,
+      "bends": 54
+    },
+    {
+      "attempt": 11,
+      "crossings": 8,
+      "length_mm": 581.978,
+      "bends": 67
+    },
+    {
+      "attempt": 12,
+      "crossings": 4,
+      "length_mm": 470.218,
+      "bends": 54
+    },
+    {
+      "attempt": 13,
+      "crossings": 5,
+      "length_mm": 510.858,
+      "bends": 64
+    },
+    {
+      "attempt": 15,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 54
+    },
+    {
+      "attempt": 16,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 17,
+      "crossings": 6,
+      "length_mm": 604.838,
+      "bends": 67
+    },
+    {
+      "attempt": 18,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 58
+    },
+    {
+      "attempt": 19,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 21,
+      "crossings": 12,
+      "length_mm": 446.088,
+      "bends": 52
+    },
+    {
+      "attempt": 22,
+      "crossings": 7,
+      "length_mm": 574.358,
+      "bends": 65
+    },
+    {
+      "attempt": 24,
+      "crossings": 8,
+      "length_mm": 546.418,
+      "bends": 60
+    },
+    {
+      "attempt": 25,
+      "crossings": 11,
+      "length_mm": 635.318,
+      "bends": 65
+    },
+    {
+      "attempt": 26,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 50
+    },
+    {
+      "attempt": 27,
+      "crossings": 5,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 28,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 30,
+      "crossings": 14,
+      "length_mm": 614.998,
+      "bends": 63
+    },
+    {
+      "attempt": 31,
+      "crossings": 7,
+      "length_mm": 536.258,
+      "bends": 65
+    },
+    {
+      "attempt": 32,
+      "crossings": 8,
+      "length_mm": 531.178,
+      "bends": 57
+    },
+    {
+      "attempt": 33,
+      "crossings": 9,
+      "length_mm": 597.218,
+      "bends": 61
+    },
+    {
+      "attempt": 34,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 53
+    },
+    {
+      "attempt": 35,
+      "crossings": 7,
+      "length_mm": 518.478,
+      "bends": 64
+    },
+    {
+      "attempt": 36,
+      "crossings": 5,
+      "length_mm": 500.698,
+      "bends": 59
+    },
+    {
+      "attempt": 37,
+      "crossings": 8,
+      "length_mm": 480.378,
+      "bends": 57
+    },
+    {
+      "attempt": 38,
+      "crossings": 9,
+      "length_mm": 532.448,
+      "bends": 57
+    },
+    {
+      "attempt": 39,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 52
+    },
+    {
+      "attempt": 40,
+      "crossings": 3,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 41,
+      "crossings": 8,
+      "length_mm": 429.578,
+      "bends": 55
+    },
+    {
+      "attempt": 42,
+      "crossings": 6,
+      "length_mm": 493.078,
+      "bends": 57
+    },
+    {
+      "attempt": 44,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 52
+    },
+    {
+      "attempt": 45,
+      "crossings": 8,
+      "length_mm": 533.718,
+      "bends": 58
+    },
+    {
+      "attempt": 46,
+      "crossings": 6,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 47,
+      "crossings": 4,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 48,
+      "crossings": 7,
+      "length_mm": 470.218,
+      "bends": 60
+    },
+    {
+      "attempt": 50,
+      "crossings": 4,
+      "length_mm": 454.978,
+      "bends": 57
+    },
+    {
+      "attempt": 51,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 55
+    },
+    {
+      "attempt": 52,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 53
+    },
+    {
+      "attempt": 53,
+      "crossings": 7,
+      "length_mm": 498.158,
+      "bends": 58
+    },
+    {
+      "attempt": 54,
+      "crossings": 8,
+      "length_mm": 554.038,
+      "bends": 68
+    },
+    {
+      "attempt": 55,
+      "crossings": 3,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 56,
+      "crossings": 7,
+      "length_mm": 548.958,
+      "bends": 69
+    },
+    {
+      "attempt": 57,
+      "crossings": 7,
+      "length_mm": 509.588,
+      "bends": 62
+    },
+    {
+      "attempt": 58,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 60
+    },
+    {
+      "attempt": 59,
+      "crossings": 8,
+      "length_mm": 465.138,
+      "bends": 54
+    },
+    {
+      "attempt": 60,
+      "crossings": 4,
+      "length_mm": 480.378,
+      "bends": 56
+    },
+    {
+      "attempt": 61,
+      "crossings": 10,
+      "length_mm": 490.538,
+      "bends": 60
+    },
+    {
+      "attempt": 62,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 63,
+      "crossings": 5,
+      "length_mm": 485.458,
+      "bends": 63
+    },
+    {
+      "attempt": 64,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 66,
+      "crossings": 6,
+      "length_mm": 470.218,
+      "bends": 56
+    },
+    {
+      "attempt": 67,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 68,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 69,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 61
+    },
+    {
+      "attempt": 70,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 72,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 57
+    },
+    {
+      "attempt": 73,
+      "crossings": 10,
+      "length_mm": 519.748,
+      "bends": 57
+    },
+    {
+      "attempt": 74,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 75,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 76,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 77,
+      "crossings": 4,
+      "length_mm": 515.938,
+      "bends": 57
+    },
+    {
+      "attempt": 78,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 79,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 80,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 55
+    },
+    {
+      "attempt": 82,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 59
+    },
+    {
+      "attempt": 83,
+      "crossings": 7,
+      "length_mm": 602.298,
+      "bends": 62
+    },
+    {
+      "attempt": 84,
+      "crossings": 8,
+      "length_mm": 462.598,
+      "bends": 54
+    },
+    {
+      "attempt": 85,
+      "crossings": 7,
+      "length_mm": 597.218,
+      "bends": 63
+    },
+    {
+      "attempt": 86,
+      "crossings": 5,
+      "length_mm": 457.518,
+      "bends": 52
+    },
+    {
+      "attempt": 87,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 88,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 89,
+      "crossings": 6,
+      "length_mm": 477.838,
+      "bends": 54
+    },
+    {
+      "attempt": 90,
+      "crossings": 12,
+      "length_mm": 559.118,
+      "bends": 59
+    },
+    {
+      "attempt": 91,
+      "crossings": 6,
+      "length_mm": 561.658,
+      "bends": 59
+    },
+    {
+      "attempt": 92,
+      "crossings": 5,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 93,
+      "crossings": 7,
+      "length_mm": 528.638,
+      "bends": 66
+    },
+    {
+      "attempt": 94,
+      "crossings": 4,
+      "length_mm": 454.978,
+      "bends": 57
+    },
+    {
+      "attempt": 95,
+      "crossings": 6,
+      "length_mm": 508.318,
+      "bends": 63
+    },
+    {
+      "attempt": 96,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 56
+    },
+    {
+      "attempt": 98,
+      "crossings": 5,
+      "length_mm": 465.138,
+      "bends": 55
+    },
+    {
+      "attempt": 99,
+      "crossings": 6,
+      "length_mm": 523.558,
+      "bends": 60
+    },
+    {
+      "attempt": 100,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 101,
+      "crossings": 9,
+      "length_mm": 551.498,
+      "bends": 61
+    },
+    {
+      "attempt": 102,
+      "crossings": 7,
+      "length_mm": 477.838,
+      "bends": 61
+    },
+    {
+      "attempt": 103,
+      "crossings": 7,
+      "length_mm": 495.618,
+      "bends": 55
+    },
+    {
+      "attempt": 104,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 52
+    },
+    {
+      "attempt": 106,
+      "crossings": 5,
+      "length_mm": 454.978,
+      "bends": 54
+    },
+    {
+      "attempt": 107,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 108,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 53
+    },
+    {
+      "attempt": 109,
+      "crossings": 8,
+      "length_mm": 457.518,
+      "bends": 52
+    },
+    {
+      "attempt": 110,
+      "crossings": 12,
+      "length_mm": 482.918,
+      "bends": 54
+    },
+    {
+      "attempt": 112,
+      "crossings": 5,
+      "length_mm": 452.438,
+      "bends": 53
+    },
+    {
+      "attempt": 114,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 50
+    },
+    {
+      "attempt": 115,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 59
+    },
+    {
+      "attempt": 116,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 117,
+      "crossings": 8,
+      "length_mm": 485.458,
+      "bends": 54
+    },
+    {
+      "attempt": 118,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 119,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 52
+    },
+    {
+      "attempt": 122,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 124,
+      "crossings": 6,
+      "length_mm": 508.318,
+      "bends": 63
+    },
+    {
+      "attempt": 125,
+      "crossings": 6,
+      "length_mm": 513.398,
+      "bends": 57
+    },
+    {
+      "attempt": 126,
+      "crossings": 6,
+      "length_mm": 439.738,
+      "bends": 53
+    },
+    {
+      "attempt": 128,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 130,
+      "crossings": 5,
+      "length_mm": 490.538,
+      "bends": 61
+    },
+    {
+      "attempt": 131,
+      "crossings": 5,
+      "length_mm": 452.438,
+      "bends": 53
+    },
+    {
+      "attempt": 132,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 51
+    },
+    {
+      "attempt": 136,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 137,
+      "crossings": 7,
+      "length_mm": 641.668,
+      "bends": 61
+    },
+    {
+      "attempt": 139,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 140,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 141,
+      "crossings": 11,
+      "length_mm": 505.778,
+      "bends": 54
+    },
+    {
+      "attempt": 142,
+      "crossings": 6,
+      "length_mm": 416.878,
+      "bends": 47
+    },
+    {
+      "attempt": 143,
+      "crossings": 7,
+      "length_mm": 556.578,
+      "bends": 59
+    },
+    {
+      "attempt": 144,
+      "crossings": 6,
+      "length_mm": 472.758,
+      "bends": 54
+    },
+    {
+      "attempt": 145,
+      "crossings": 14,
+      "length_mm": 498.158,
+      "bends": 55
+    },
+    {
+      "attempt": 146,
+      "crossings": 5,
+      "length_mm": 467.678,
+      "bends": 57
+    },
+    {
+      "attempt": 147,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 148,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 59
+    },
+    {
+      "attempt": 149,
+      "crossings": 10,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 150,
+      "crossings": 5,
+      "length_mm": 467.678,
+      "bends": 55
+    },
+    {
+      "attempt": 151,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 152,
+      "crossings": 7,
+      "length_mm": 457.518,
+      "bends": 50
+    },
+    {
+      "attempt": 153,
+      "crossings": 8,
+      "length_mm": 467.678,
+      "bends": 54
+    },
+    {
+      "attempt": 154,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 155,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 156,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 157,
+      "crossings": 12,
+      "length_mm": 594.678,
+      "bends": 69
+    },
+    {
+      "attempt": 158,
+      "crossings": 4,
+      "length_mm": 432.118,
+      "bends": 52
+    },
+    {
+      "attempt": 162,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 62
+    },
+    {
+      "attempt": 163,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 52
+    },
+    {
+      "attempt": 164,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 166,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 167,
+      "crossings": 7,
+      "length_mm": 447.358,
+      "bends": 49
+    },
+    {
+      "attempt": 168,
+      "crossings": 5,
+      "length_mm": 482.918,
+      "bends": 57
+    },
+    {
+      "attempt": 169,
+      "crossings": 10,
+      "length_mm": 472.758,
+      "bends": 56
+    },
+    {
+      "attempt": 170,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 56
+    },
+    {
+      "attempt": 171,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 172,
+      "crossings": 5,
+      "length_mm": 454.978,
+      "bends": 54
+    },
+    {
+      "attempt": 173,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 50
+    },
+    {
+      "attempt": 174,
+      "crossings": 5,
+      "length_mm": 444.818,
+      "bends": 56
+    },
+    {
+      "attempt": 175,
+      "crossings": 3,
+      "length_mm": 475.298,
+      "bends": 56
+    },
+    {
+      "attempt": 176,
+      "crossings": 6,
+      "length_mm": 416.878,
+      "bends": 47
+    },
+    {
+      "attempt": 177,
+      "crossings": 6,
+      "length_mm": 513.398,
+      "bends": 60
+    },
+    {
+      "attempt": 178,
+      "crossings": 3,
+      "length_mm": 477.838,
+      "bends": 59
+    },
+    {
+      "attempt": 179,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 180,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 59
+    },
+    {
+      "attempt": 181,
+      "crossings": 9,
+      "length_mm": 447.358,
+      "bends": 56
+    },
+    {
+      "attempt": 182,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 54
+    },
+    {
+      "attempt": 183,
+      "crossings": 8,
+      "length_mm": 513.398,
+      "bends": 57
+    },
+    {
+      "attempt": 184,
+      "crossings": 7,
+      "length_mm": 495.618,
+      "bends": 55
+    },
+    {
+      "attempt": 185,
+      "crossings": 11,
+      "length_mm": 518.478,
+      "bends": 62
+    },
+    {
+      "attempt": 187,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 188,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 55
+    },
+    {
+      "attempt": 189,
+      "crossings": 10,
+      "length_mm": 434.658,
+      "bends": 54
+    },
+    {
+      "attempt": 190,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 191,
+      "crossings": 7,
+      "length_mm": 503.238,
+      "bends": 56
+    },
+    {
+      "attempt": 193,
+      "crossings": 10,
+      "length_mm": 546.418,
+      "bends": 56
+    },
+    {
+      "attempt": 194,
+      "crossings": 5,
+      "length_mm": 500.698,
+      "bends": 59
+    },
+    {
+      "attempt": 195,
+      "crossings": 6,
+      "length_mm": 439.738,
+      "bends": 52
+    },
+    {
+      "attempt": 196,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 197,
+      "crossings": 9,
+      "length_mm": 454.978,
+      "bends": 58
+    },
+    {
+      "attempt": 198,
+      "crossings": 5,
+      "length_mm": 460.058,
+      "bends": 55
+    },
+    {
+      "attempt": 199,
+      "crossings": 6,
+      "length_mm": 564.198,
+      "bends": 58
+    },
+    {
+      "attempt": 200,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 201,
+      "crossings": 8,
+      "length_mm": 457.518,
+      "bends": 57
+    },
+    {
+      "attempt": 202,
+      "crossings": 7,
+      "length_mm": 602.298,
+      "bends": 62
+    },
+    {
+      "attempt": 203,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 204,
+      "crossings": 8,
+      "length_mm": 447.358,
+      "bends": 56
+    },
+    {
+      "attempt": 205,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 53
+    },
+    {
+      "attempt": 207,
+      "crossings": 8,
+      "length_mm": 460.058,
+      "bends": 52
+    },
+    {
+      "attempt": 208,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 209,
+      "crossings": 5,
+      "length_mm": 500.698,
+      "bends": 62
+    },
+    {
+      "attempt": 210,
+      "crossings": 5,
+      "length_mm": 454.978,
+      "bends": 54
+    },
+    {
+      "attempt": 211,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 59
+    },
+    {
+      "attempt": 212,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 52
+    },
+    {
+      "attempt": 213,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 64
+    },
+    {
+      "attempt": 214,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 55
+    },
+    {
+      "attempt": 215,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 57
+    },
+    {
+      "attempt": 216,
+      "crossings": 6,
+      "length_mm": 475.298,
+      "bends": 54
+    },
+    {
+      "attempt": 217,
+      "crossings": 7,
+      "length_mm": 485.458,
+      "bends": 59
+    },
+    {
+      "attempt": 218,
+      "crossings": 4,
+      "length_mm": 482.918,
+      "bends": 60
+    },
+    {
+      "attempt": 220,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 221,
+      "crossings": 11,
+      "length_mm": 493.078,
+      "bends": 53
+    },
+    {
+      "attempt": 222,
+      "crossings": 5,
+      "length_mm": 462.598,
+      "bends": 54
+    },
+    {
+      "attempt": 223,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 224,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 225,
+      "crossings": 9,
+      "length_mm": 574.358,
+      "bends": 58
+    },
+    {
+      "attempt": 226,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 227,
+      "crossings": 5,
+      "length_mm": 444.818,
+      "bends": 55
+    },
+    {
+      "attempt": 228,
+      "crossings": 3,
+      "length_mm": 477.838,
+      "bends": 59
+    },
+    {
+      "attempt": 230,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 232,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 233,
+      "crossings": 8,
+      "length_mm": 546.418,
+      "bends": 57
+    },
+    {
+      "attempt": 234,
+      "crossings": 5,
+      "length_mm": 470.218,
+      "bends": 54
+    },
+    {
+      "attempt": 235,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 236,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 238,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 239,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 240,
+      "crossings": 5,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 241,
+      "crossings": 12,
+      "length_mm": 521.018,
+      "bends": 54
+    },
+    {
+      "attempt": 244,
+      "crossings": 3,
+      "length_mm": 477.838,
+      "bends": 59
+    },
+    {
+      "attempt": 246,
+      "crossings": 4,
+      "length_mm": 454.978,
+      "bends": 57
+    },
+    {
+      "attempt": 247,
+      "crossings": 7,
+      "length_mm": 564.198,
+      "bends": 60
+    },
+    {
+      "attempt": 248,
+      "crossings": 5,
+      "length_mm": 498.158,
+      "bends": 54
+    },
+    {
+      "attempt": 249,
+      "crossings": 8,
+      "length_mm": 454.978,
+      "bends": 53
+    },
+    {
+      "attempt": 250,
+      "crossings": 7,
+      "length_mm": 556.578,
+      "bends": 59
+    },
+    {
+      "attempt": 251,
+      "crossings": 6,
+      "length_mm": 429.578,
+      "bends": 49
+    },
+    {
+      "attempt": 253,
+      "crossings": 8,
+      "length_mm": 482.918,
+      "bends": 59
+    },
+    {
+      "attempt": 255,
+      "crossings": 7,
+      "length_mm": 505.778,
+      "bends": 62
+    },
+    {
+      "attempt": 256,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 257,
+      "crossings": 8,
+      "length_mm": 648.018,
+      "bends": 64
+    },
+    {
+      "attempt": 258,
+      "crossings": 5,
+      "length_mm": 515.938,
+      "bends": 58
+    },
+    {
+      "attempt": 259,
+      "crossings": 8,
+      "length_mm": 465.138,
+      "bends": 55
+    },
+    {
+      "attempt": 260,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 261,
+      "crossings": 8,
+      "length_mm": 696.278,
+      "bends": 64
+    },
+    {
+      "attempt": 262,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 263,
+      "crossings": 3,
+      "length_mm": 475.298,
+      "bends": 56
+    },
+    {
+      "attempt": 264,
+      "crossings": 7,
+      "length_mm": 538.798,
+      "bends": 59
+    },
+    {
+      "attempt": 266,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 267,
+      "crossings": 6,
+      "length_mm": 487.998,
+      "bends": 56
+    },
+    {
+      "attempt": 268,
+      "crossings": 5,
+      "length_mm": 490.538,
+      "bends": 61
+    },
+    {
+      "attempt": 269,
+      "crossings": 7,
+      "length_mm": 585.788,
+      "bends": 69
+    },
+    {
+      "attempt": 270,
+      "crossings": 10,
+      "length_mm": 500.698,
+      "bends": 56
+    },
+    {
+      "attempt": 271,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 57
+    },
+    {
+      "attempt": 272,
+      "crossings": 6,
+      "length_mm": 416.878,
+      "bends": 47
+    },
+    {
+      "attempt": 274,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 275,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 276,
+      "crossings": 5,
+      "length_mm": 444.818,
+      "bends": 56
+    },
+    {
+      "attempt": 279,
+      "crossings": 12,
+      "length_mm": 495.618,
+      "bends": 55
+    },
+    {
+      "attempt": 280,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 282,
+      "crossings": 6,
+      "length_mm": 416.878,
+      "bends": 47
+    },
+    {
+      "attempt": 283,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 284,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 52
+    },
+    {
+      "attempt": 285,
+      "crossings": 10,
+      "length_mm": 513.398,
+      "bends": 58
+    },
+    {
+      "attempt": 286,
+      "crossings": 7,
+      "length_mm": 564.198,
+      "bends": 60
+    },
+    {
+      "attempt": 287,
+      "crossings": 5,
+      "length_mm": 460.058,
+      "bends": 54
+    },
+    {
+      "attempt": 288,
+      "crossings": 5,
+      "length_mm": 528.638,
+      "bends": 62
+    },
+    {
+      "attempt": 289,
+      "crossings": 7,
+      "length_mm": 625.158,
+      "bends": 67
+    },
+    {
+      "attempt": 290,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 55
+    },
+    {
+      "attempt": 291,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 54
+    },
+    {
+      "attempt": 292,
+      "crossings": 4,
+      "length_mm": 432.118,
+      "bends": 52
+    },
+    {
+      "attempt": 293,
+      "crossings": 10,
+      "length_mm": 574.358,
+      "bends": 67
+    },
+    {
+      "attempt": 294,
+      "crossings": 9,
+      "length_mm": 536.258,
+      "bends": 59
+    },
+    {
+      "attempt": 295,
+      "crossings": 7,
+      "length_mm": 510.858,
+      "bends": 63
+    },
+    {
+      "attempt": 296,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 55
+    },
+    {
+      "attempt": 297,
+      "crossings": 8,
+      "length_mm": 454.978,
+      "bends": 53
+    },
+    {
+      "attempt": 299,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 300,
+      "crossings": 4,
+      "length_mm": 467.678,
+      "bends": 57
+    },
+    {
+      "attempt": 302,
+      "crossings": 7,
+      "length_mm": 428.308,
+      "bends": 53
+    },
+    {
+      "attempt": 304,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 50
+    },
+    {
+      "attempt": 305,
+      "crossings": 7,
+      "length_mm": 551.498,
+      "bends": 63
+    },
+    {
+      "attempt": 306,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 307,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 308,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 57
+    },
+    {
+      "attempt": 309,
+      "crossings": 13,
+      "length_mm": 513.398,
+      "bends": 54
+    },
+    {
+      "attempt": 310,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 311,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 312,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 314,
+      "crossings": 4,
+      "length_mm": 480.378,
+      "bends": 60
+    },
+    {
+      "attempt": 315,
+      "crossings": 3,
+      "length_mm": 465.138,
+      "bends": 56
+    },
+    {
+      "attempt": 316,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 317,
+      "crossings": 8,
+      "length_mm": 505.778,
+      "bends": 61
+    },
+    {
+      "attempt": 318,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 319,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 54
+    },
+    {
+      "attempt": 320,
+      "crossings": 4,
+      "length_mm": 465.138,
+      "bends": 55
+    },
+    {
+      "attempt": 321,
+      "crossings": 4,
+      "length_mm": 637.858,
+      "bends": 68
+    },
+    {
+      "attempt": 322,
+      "crossings": 6,
+      "length_mm": 574.358,
+      "bends": 61
+    },
+    {
+      "attempt": 323,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 57
+    },
+    {
+      "attempt": 327,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 54
+    },
+    {
+      "attempt": 328,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 331,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 332,
+      "crossings": 4,
+      "length_mm": 498.158,
+      "bends": 55
+    },
+    {
+      "attempt": 333,
+      "crossings": 5,
+      "length_mm": 592.138,
+      "bends": 58
+    },
+    {
+      "attempt": 334,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 57
+    },
+    {
+      "attempt": 335,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 337,
+      "crossings": 7,
+      "length_mm": 439.738,
+      "bends": 52
+    },
+    {
+      "attempt": 338,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 339,
+      "crossings": 10,
+      "length_mm": 485.458,
+      "bends": 53
+    },
+    {
+      "attempt": 340,
+      "crossings": 6,
+      "length_mm": 508.318,
+      "bends": 61
+    },
+    {
+      "attempt": 341,
+      "crossings": 9,
+      "length_mm": 551.498,
+      "bends": 60
+    },
+    {
+      "attempt": 342,
+      "crossings": 10,
+      "length_mm": 536.258,
+      "bends": 60
+    },
+    {
+      "attempt": 343,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 344,
+      "crossings": 9,
+      "length_mm": 531.178,
+      "bends": 60
+    },
+    {
+      "attempt": 345,
+      "crossings": 7,
+      "length_mm": 551.498,
+      "bends": 68
+    },
+    {
+      "attempt": 346,
+      "crossings": 3,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 347,
+      "crossings": 3,
+      "length_mm": 449.898,
+      "bends": 56
+    },
+    {
+      "attempt": 348,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 349,
+      "crossings": 13,
+      "length_mm": 533.718,
+      "bends": 59
+    },
+    {
+      "attempt": 350,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 351,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 352,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 354,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 355,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 356,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 54
+    },
+    {
+      "attempt": 358,
+      "crossings": 6,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 359,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 51
+    },
+    {
+      "attempt": 360,
+      "crossings": 12,
+      "length_mm": 510.858,
+      "bends": 54
+    },
+    {
+      "attempt": 361,
+      "crossings": 11,
+      "length_mm": 480.378,
+      "bends": 51
+    },
+    {
+      "attempt": 362,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 363,
+      "crossings": 8,
+      "length_mm": 493.078,
+      "bends": 59
+    },
+    {
+      "attempt": 366,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 367,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 55
+    },
+    {
+      "attempt": 368,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 369,
+      "crossings": 5,
+      "length_mm": 551.498,
+      "bends": 61
+    },
+    {
+      "attempt": 370,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 371,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 372,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 373,
+      "crossings": 6,
+      "length_mm": 599.758,
+      "bends": 70
+    },
+    {
+      "attempt": 374,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 375,
+      "crossings": 5,
+      "length_mm": 437.198,
+      "bends": 52
+    },
+    {
+      "attempt": 376,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 377,
+      "crossings": 7,
+      "length_mm": 569.278,
+      "bends": 60
+    },
+    {
+      "attempt": 378,
+      "crossings": 8,
+      "length_mm": 500.698,
+      "bends": 60
+    },
+    {
+      "attempt": 379,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 380,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 55
+    },
+    {
+      "attempt": 383,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 385,
+      "crossings": 8,
+      "length_mm": 569.278,
+      "bends": 63
+    },
+    {
+      "attempt": 386,
+      "crossings": 4,
+      "length_mm": 510.858,
+      "bends": 59
+    },
+    {
+      "attempt": 387,
+      "crossings": 14,
+      "length_mm": 561.658,
+      "bends": 62
+    },
+    {
+      "attempt": 388,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 390,
+      "crossings": 8,
+      "length_mm": 491.808,
+      "bends": 66
+    },
+    {
+      "attempt": 392,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 393,
+      "crossings": 8,
+      "length_mm": 556.578,
+      "bends": 57
+    },
+    {
+      "attempt": 394,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 395,
+      "crossings": 5,
+      "length_mm": 437.198,
+      "bends": 49
+    },
+    {
+      "attempt": 398,
+      "crossings": 4,
+      "length_mm": 465.138,
+      "bends": 57
+    },
+    {
+      "attempt": 399,
+      "crossings": 9,
+      "length_mm": 495.618,
+      "bends": 49
+    },
+    {
+      "attempt": 400,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 403,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 404,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 405,
+      "crossings": 5,
+      "length_mm": 538.798,
+      "bends": 62
+    },
+    {
+      "attempt": 406,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 407,
+      "crossings": 7,
+      "length_mm": 467.678,
+      "bends": 54
+    },
+    {
+      "attempt": 408,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 410,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 411,
+      "crossings": 6,
+      "length_mm": 521.018,
+      "bends": 64
+    },
+    {
+      "attempt": 414,
+      "crossings": 13,
+      "length_mm": 515.938,
+      "bends": 51
+    },
+    {
+      "attempt": 415,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 416,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 417,
+      "crossings": 13,
+      "length_mm": 579.438,
+      "bends": 63
+    },
+    {
+      "attempt": 418,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 419,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 420,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 421,
+      "crossings": 6,
+      "length_mm": 521.018,
+      "bends": 64
+    },
+    {
+      "attempt": 422,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 423,
+      "crossings": 5,
+      "length_mm": 548.958,
+      "bends": 60
+    },
+    {
+      "attempt": 424,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 425,
+      "crossings": 8,
+      "length_mm": 541.338,
+      "bends": 67
+    },
+    {
+      "attempt": 426,
+      "crossings": 6,
+      "length_mm": 523.558,
+      "bends": 54
+    },
+    {
+      "attempt": 427,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 429,
+      "crossings": 6,
+      "length_mm": 493.078,
+      "bends": 61
+    },
+    {
+      "attempt": 430,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 432,
+      "crossings": 9,
+      "length_mm": 603.568,
+      "bends": 68
+    },
+    {
+      "attempt": 433,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 54
+    },
+    {
+      "attempt": 434,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 436,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 437,
+      "crossings": 11,
+      "length_mm": 480.378,
+      "bends": 57
+    },
+    {
+      "attempt": 438,
+      "crossings": 8,
+      "length_mm": 541.338,
+      "bends": 58
+    },
+    {
+      "attempt": 439,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 440,
+      "crossings": 3,
+      "length_mm": 487.998,
+      "bends": 58
+    },
+    {
+      "attempt": 441,
+      "crossings": 7,
+      "length_mm": 487.998,
+      "bends": 59
+    },
+    {
+      "attempt": 442,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 443,
+      "crossings": 8,
+      "length_mm": 513.398,
+      "bends": 58
+    },
+    {
+      "attempt": 444,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 445,
+      "crossings": 14,
+      "length_mm": 599.758,
+      "bends": 66
+    },
+    {
+      "attempt": 446,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 447,
+      "crossings": 6,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 448,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 449,
+      "crossings": 10,
+      "length_mm": 594.678,
+      "bends": 65
+    },
+    {
+      "attempt": 450,
+      "crossings": 9,
+      "length_mm": 571.818,
+      "bends": 64
+    },
+    {
+      "attempt": 451,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 52
+    },
+    {
+      "attempt": 452,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 51
+    },
+    {
+      "attempt": 453,
+      "crossings": 7,
+      "length_mm": 487.998,
+      "bends": 52
+    },
+    {
+      "attempt": 455,
+      "crossings": 3,
+      "length_mm": 504.508,
+      "bends": 60
+    },
+    {
+      "attempt": 457,
+      "crossings": 8,
+      "length_mm": 554.038,
+      "bends": 65
+    },
+    {
+      "attempt": 458,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 459,
+      "crossings": 7,
+      "length_mm": 465.138,
+      "bends": 52
+    },
+    {
+      "attempt": 460,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 461,
+      "crossings": 15,
+      "length_mm": 584.518,
+      "bends": 56
+    },
+    {
+      "attempt": 462,
+      "crossings": 3,
+      "length_mm": 505.778,
+      "bends": 57
+    },
+    {
+      "attempt": 463,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 464,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 465,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 55
+    },
+    {
+      "attempt": 466,
+      "crossings": 5,
+      "length_mm": 485.458,
+      "bends": 60
+    },
+    {
+      "attempt": 467,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 468,
+      "crossings": 10,
+      "length_mm": 543.878,
+      "bends": 62
+    },
+    {
+      "attempt": 469,
+      "crossings": 12,
+      "length_mm": 490.538,
+      "bends": 54
+    },
+    {
+      "attempt": 470,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 471,
+      "crossings": 10,
+      "length_mm": 487.998,
+      "bends": 56
+    },
+    {
+      "attempt": 472,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 474,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 52
+    },
+    {
+      "attempt": 475,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 476,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 478,
+      "crossings": 2,
+      "length_mm": 510.858,
+      "bends": 59
+    },
+    {
+      "attempt": 479,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 480,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 62
+    },
+    {
+      "attempt": 482,
+      "crossings": 7,
+      "length_mm": 449.898,
+      "bends": 51
+    },
+    {
+      "attempt": 483,
+      "crossings": 7,
+      "length_mm": 447.358,
+      "bends": 55
+    },
+    {
+      "attempt": 484,
+      "crossings": 4,
+      "length_mm": 447.358,
+      "bends": 52
+    },
+    {
+      "attempt": 485,
+      "crossings": 12,
+      "length_mm": 564.198,
+      "bends": 60
+    },
+    {
+      "attempt": 486,
+      "crossings": 3,
+      "length_mm": 503.238,
+      "bends": 56
+    },
+    {
+      "attempt": 487,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 488,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 50
+    },
+    {
+      "attempt": 489,
+      "crossings": 10,
+      "length_mm": 584.518,
+      "bends": 53
+    },
+    {
+      "attempt": 490,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 51
+    },
+    {
+      "attempt": 491,
+      "crossings": 6,
+      "length_mm": 472.758,
+      "bends": 53
+    },
+    {
+      "attempt": 492,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 494,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 496,
+      "crossings": 6,
+      "length_mm": 490.538,
+      "bends": 57
+    },
+    {
+      "attempt": 498,
+      "crossings": 5,
+      "length_mm": 505.778,
+      "bends": 61
+    },
+    {
+      "attempt": 499,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 500,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 501,
+      "crossings": 6,
+      "length_mm": 500.698,
+      "bends": 61
+    },
+    {
+      "attempt": 502,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 503,
+      "crossings": 8,
+      "length_mm": 505.778,
+      "bends": 53
+    },
+    {
+      "attempt": 504,
+      "crossings": 6,
+      "length_mm": 432.118,
+      "bends": 49
+    },
+    {
+      "attempt": 505,
+      "crossings": 12,
+      "length_mm": 597.218,
+      "bends": 68
+    },
+    {
+      "attempt": 506,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 507,
+      "crossings": 8,
+      "length_mm": 495.618,
+      "bends": 57
+    },
+    {
+      "attempt": 508,
+      "crossings": 6,
+      "length_mm": 462.598,
+      "bends": 52
+    },
+    {
+      "attempt": 510,
+      "crossings": 8,
+      "length_mm": 495.618,
+      "bends": 57
+    },
+    {
+      "attempt": 511,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 512,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 513,
+      "crossings": 4,
+      "length_mm": 505.778,
+      "bends": 58
+    },
+    {
+      "attempt": 514,
+      "crossings": 8,
+      "length_mm": 465.138,
+      "bends": 50
+    },
+    {
+      "attempt": 515,
+      "crossings": 8,
+      "length_mm": 470.218,
+      "bends": 50
+    },
+    {
+      "attempt": 516,
+      "crossings": 6,
+      "length_mm": 515.938,
+      "bends": 59
+    },
+    {
+      "attempt": 517,
+      "crossings": 5,
+      "length_mm": 457.518,
+      "bends": 55
+    },
+    {
+      "attempt": 519,
+      "crossings": 4,
+      "length_mm": 432.118,
+      "bends": 52
+    },
+    {
+      "attempt": 520,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 521,
+      "crossings": 8,
+      "length_mm": 518.478,
+      "bends": 58
+    },
+    {
+      "attempt": 522,
+      "crossings": 3,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 523,
+      "crossings": 10,
+      "length_mm": 495.618,
+      "bends": 61
+    },
+    {
+      "attempt": 524,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 526,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 57
+    },
+    {
+      "attempt": 528,
+      "crossings": 7,
+      "length_mm": 480.378,
+      "bends": 64
+    },
+    {
+      "attempt": 529,
+      "crossings": 5,
+      "length_mm": 452.438,
+      "bends": 53
+    },
+    {
+      "attempt": 530,
+      "crossings": 4,
+      "length_mm": 465.138,
+      "bends": 57
+    },
+    {
+      "attempt": 532,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 533,
+      "crossings": 10,
+      "length_mm": 569.278,
+      "bends": 61
+    },
+    {
+      "attempt": 534,
+      "crossings": 6,
+      "length_mm": 465.138,
+      "bends": 51
+    },
+    {
+      "attempt": 535,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 536,
+      "crossings": 5,
+      "length_mm": 564.198,
+      "bends": 64
+    },
+    {
+      "attempt": 537,
+      "crossings": 9,
+      "length_mm": 477.838,
+      "bends": 60
+    },
+    {
+      "attempt": 538,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 539,
+      "crossings": 12,
+      "length_mm": 510.858,
+      "bends": 54
+    },
+    {
+      "attempt": 541,
+      "crossings": 10,
+      "length_mm": 538.798,
+      "bends": 55
+    },
+    {
+      "attempt": 542,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 543,
+      "crossings": 9,
+      "length_mm": 485.458,
+      "bends": 56
+    },
+    {
+      "attempt": 544,
+      "crossings": 4,
+      "length_mm": 515.938,
+      "bends": 56
+    },
+    {
+      "attempt": 546,
+      "crossings": 6,
+      "length_mm": 465.138,
+      "bends": 51
+    },
+    {
+      "attempt": 547,
+      "crossings": 4,
+      "length_mm": 432.118,
+      "bends": 52
+    },
+    {
+      "attempt": 548,
+      "crossings": 9,
+      "length_mm": 490.538,
+      "bends": 49
+    },
+    {
+      "attempt": 549,
+      "crossings": 5,
+      "length_mm": 444.818,
+      "bends": 51
+    },
+    {
+      "attempt": 550,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 551,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 552,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 50
+    },
+    {
+      "attempt": 554,
+      "crossings": 7,
+      "length_mm": 480.378,
+      "bends": 60
+    },
+    {
+      "attempt": 555,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 556,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 557,
+      "crossings": 7,
+      "length_mm": 513.398,
+      "bends": 63
+    },
+    {
+      "attempt": 558,
+      "crossings": 2,
+      "length_mm": 546.418,
+      "bends": 63
+    },
+    {
+      "attempt": 559,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 560,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 60
+    },
+    {
+      "attempt": 561,
+      "crossings": 12,
+      "length_mm": 485.458,
+      "bends": 56
+    },
+    {
+      "attempt": 562,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 563,
+      "crossings": 10,
+      "length_mm": 531.178,
+      "bends": 56
+    },
+    {
+      "attempt": 564,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 565,
+      "crossings": 13,
+      "length_mm": 495.618,
+      "bends": 58
+    },
+    {
+      "attempt": 567,
+      "crossings": 6,
+      "length_mm": 467.678,
+      "bends": 52
+    },
+    {
+      "attempt": 568,
+      "crossings": 4,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 570,
+      "crossings": 5,
+      "length_mm": 498.158,
+      "bends": 61
+    },
+    {
+      "attempt": 571,
+      "crossings": 8,
+      "length_mm": 490.538,
+      "bends": 53
+    },
+    {
+      "attempt": 572,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 574,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 575,
+      "crossings": 2,
+      "length_mm": 510.858,
+      "bends": 59
+    },
+    {
+      "attempt": 576,
+      "crossings": 10,
+      "length_mm": 541.338,
+      "bends": 60
+    },
+    {
+      "attempt": 580,
+      "crossings": 6,
+      "length_mm": 432.118,
+      "bends": 49
+    },
+    {
+      "attempt": 581,
+      "crossings": 8,
+      "length_mm": 503.238,
+      "bends": 59
+    },
+    {
+      "attempt": 582,
+      "crossings": 10,
+      "length_mm": 528.638,
+      "bends": 55
+    },
+    {
+      "attempt": 583,
+      "crossings": 4,
+      "length_mm": 434.658,
+      "bends": 51
+    },
+    {
+      "attempt": 584,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 585,
+      "crossings": 8,
+      "length_mm": 556.578,
+      "bends": 67
+    },
+    {
+      "attempt": 586,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 587,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 59
+    },
+    {
+      "attempt": 588,
+      "crossings": 9,
+      "length_mm": 541.338,
+      "bends": 62
+    },
+    {
+      "attempt": 589,
+      "crossings": 10,
+      "length_mm": 534.988,
+      "bends": 56
+    },
+    {
+      "attempt": 590,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 591,
+      "crossings": 7,
+      "length_mm": 447.358,
+      "bends": 55
+    },
+    {
+      "attempt": 592,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 593,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 50
+    },
+    {
+      "attempt": 594,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 595,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 596,
+      "crossings": 5,
+      "length_mm": 564.198,
+      "bends": 64
+    },
+    {
+      "attempt": 597,
+      "crossings": 9,
+      "length_mm": 536.258,
+      "bends": 61
+    },
+    {
+      "attempt": 599,
+      "crossings": 5,
+      "length_mm": 485.458,
+      "bends": 60
+    },
+    {
+      "attempt": 600,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 57
+    },
+    {
+      "attempt": 601,
+      "crossings": 5,
+      "length_mm": 679.768,
+      "bends": 63
+    },
+    {
+      "attempt": 603,
+      "crossings": 4,
+      "length_mm": 505.778,
+      "bends": 64
+    },
+    {
+      "attempt": 604,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 605,
+      "crossings": 12,
+      "length_mm": 566.738,
+      "bends": 62
+    },
+    {
+      "attempt": 606,
+      "crossings": 8,
+      "length_mm": 523.558,
+      "bends": 54
+    },
+    {
+      "attempt": 607,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 608,
+      "crossings": 6,
+      "length_mm": 432.118,
+      "bends": 51
+    },
+    {
+      "attempt": 610,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 611,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 612,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 613,
+      "crossings": 8,
+      "length_mm": 514.668,
+      "bends": 59
+    },
+    {
+      "attempt": 614,
+      "crossings": 6,
+      "length_mm": 419.418,
+      "bends": 48
+    },
+    {
+      "attempt": 616,
+      "crossings": 2,
+      "length_mm": 462.598,
+      "bends": 56
+    },
+    {
+      "attempt": 617,
+      "crossings": 11,
+      "length_mm": 432.118,
+      "bends": 49
+    },
+    {
+      "attempt": 619,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 621,
+      "crossings": 12,
+      "length_mm": 487.998,
+      "bends": 51
+    },
+    {
+      "attempt": 622,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 623,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 624,
+      "crossings": 4,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 626,
+      "crossings": 7,
+      "length_mm": 460.058,
+      "bends": 51
+    },
+    {
+      "attempt": 627,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 60
+    },
+    {
+      "attempt": 628,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 630,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 56
+    },
+    {
+      "attempt": 631,
+      "crossings": 5,
+      "length_mm": 543.878,
+      "bends": 61
+    },
+    {
+      "attempt": 632,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 634,
+      "crossings": 3,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 635,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 638,
+      "crossings": 10,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 639,
+      "crossings": 5,
+      "length_mm": 528.638,
+      "bends": 58
+    },
+    {
+      "attempt": 640,
+      "crossings": 5,
+      "length_mm": 498.158,
+      "bends": 61
+    },
+    {
+      "attempt": 641,
+      "crossings": 8,
+      "length_mm": 513.398,
+      "bends": 58
+    },
+    {
+      "attempt": 643,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 644,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 51
+    },
+    {
+      "attempt": 646,
+      "crossings": 5,
+      "length_mm": 485.458,
+      "bends": 60
+    },
+    {
+      "attempt": 647,
+      "crossings": 3,
+      "length_mm": 449.898,
+      "bends": 53
+    },
+    {
+      "attempt": 649,
+      "crossings": 6,
+      "length_mm": 482.918,
+      "bends": 54
+    },
+    {
+      "attempt": 650,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 651,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 652,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 654,
+      "crossings": 8,
+      "length_mm": 465.138,
+      "bends": 49
+    },
+    {
+      "attempt": 655,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 656,
+      "crossings": 6,
+      "length_mm": 551.498,
+      "bends": 58
+    },
+    {
+      "attempt": 658,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 659,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 660,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 661,
+      "crossings": 11,
+      "length_mm": 574.358,
+      "bends": 67
+    },
+    {
+      "attempt": 662,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 663,
+      "crossings": 7,
+      "length_mm": 454.978,
+      "bends": 53
+    },
+    {
+      "attempt": 664,
+      "crossings": 12,
+      "length_mm": 513.398,
+      "bends": 55
+    },
+    {
+      "attempt": 665,
+      "crossings": 7,
+      "length_mm": 518.478,
+      "bends": 60
+    },
+    {
+      "attempt": 667,
+      "crossings": 5,
+      "length_mm": 543.878,
+      "bends": 61
+    },
+    {
+      "attempt": 668,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 670,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 671,
+      "crossings": 7,
+      "length_mm": 523.558,
+      "bends": 56
+    },
+    {
+      "attempt": 672,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 50
+    },
+    {
+      "attempt": 673,
+      "crossings": 8,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 674,
+      "crossings": 8,
+      "length_mm": 424.498,
+      "bends": 49
+    },
+    {
+      "attempt": 675,
+      "crossings": 7,
+      "length_mm": 503.238,
+      "bends": 58
+    },
+    {
+      "attempt": 676,
+      "crossings": 6,
+      "length_mm": 533.718,
+      "bends": 59
+    },
+    {
+      "attempt": 678,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 679,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 680,
+      "crossings": 9,
+      "length_mm": 510.858,
+      "bends": 50
+    },
+    {
+      "attempt": 681,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 61
+    },
+    {
+      "attempt": 682,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 683,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 684,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 50
+    },
+    {
+      "attempt": 686,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 687,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 688,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 689,
+      "crossings": 4,
+      "length_mm": 521.018,
+      "bends": 59
+    },
+    {
+      "attempt": 690,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 50
+    },
+    {
+      "attempt": 691,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 692,
+      "crossings": 3,
+      "length_mm": 467.678,
+      "bends": 60
+    },
+    {
+      "attempt": 693,
+      "crossings": 6,
+      "length_mm": 495.618,
+      "bends": 57
+    },
+    {
+      "attempt": 694,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 695,
+      "crossings": 9,
+      "length_mm": 454.978,
+      "bends": 48
+    },
+    {
+      "attempt": 696,
+      "crossings": 9,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 697,
+      "crossings": 7,
+      "length_mm": 523.558,
+      "bends": 63
+    },
+    {
+      "attempt": 698,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 699,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 700,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 50
+    },
+    {
+      "attempt": 701,
+      "crossings": 9,
+      "length_mm": 503.238,
+      "bends": 59
+    },
+    {
+      "attempt": 702,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 57
+    },
+    {
+      "attempt": 703,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 705,
+      "crossings": 7,
+      "length_mm": 463.868,
+      "bends": 60
+    },
+    {
+      "attempt": 706,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 707,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 708,
+      "crossings": 7,
+      "length_mm": 523.558,
+      "bends": 60
+    },
+    {
+      "attempt": 710,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 712,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 713,
+      "crossings": 4,
+      "length_mm": 561.658,
+      "bends": 66
+    },
+    {
+      "attempt": 714,
+      "crossings": 6,
+      "length_mm": 528.638,
+      "bends": 59
+    },
+    {
+      "attempt": 715,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 717,
+      "crossings": 11,
+      "length_mm": 532.448,
+      "bends": 60
+    },
+    {
+      "attempt": 718,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 719,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 720,
+      "crossings": 3,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 721,
+      "crossings": 8,
+      "length_mm": 454.978,
+      "bends": 53
+    },
+    {
+      "attempt": 722,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 723,
+      "crossings": 9,
+      "length_mm": 472.758,
+      "bends": 55
+    },
+    {
+      "attempt": 724,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 725,
+      "crossings": 8,
+      "length_mm": 512.128,
+      "bends": 59
+    },
+    {
+      "attempt": 726,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 57
+    },
+    {
+      "attempt": 727,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 728,
+      "crossings": 8,
+      "length_mm": 490.538,
+      "bends": 53
+    },
+    {
+      "attempt": 729,
+      "crossings": 9,
+      "length_mm": 632.778,
+      "bends": 66
+    },
+    {
+      "attempt": 730,
+      "crossings": 7,
+      "length_mm": 526.098,
+      "bends": 62
+    },
+    {
+      "attempt": 731,
+      "crossings": 5,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 732,
+      "crossings": 3,
+      "length_mm": 475.298,
+      "bends": 54
+    },
+    {
+      "attempt": 733,
+      "crossings": 8,
+      "length_mm": 513.398,
+      "bends": 65
+    },
+    {
+      "attempt": 734,
+      "crossings": 6,
+      "length_mm": 490.538,
+      "bends": 57
+    },
+    {
+      "attempt": 735,
+      "crossings": 5,
+      "length_mm": 437.198,
+      "bends": 52
+    },
+    {
+      "attempt": 738,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 740,
+      "crossings": 11,
+      "length_mm": 487.998,
+      "bends": 51
+    },
+    {
+      "attempt": 741,
+      "crossings": 8,
+      "length_mm": 472.758,
+      "bends": 57
+    },
+    {
+      "attempt": 742,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 743,
+      "crossings": 5,
+      "length_mm": 457.518,
+      "bends": 52
+    },
+    {
+      "attempt": 744,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 58
+    },
+    {
+      "attempt": 745,
+      "crossings": 10,
+      "length_mm": 498.158,
+      "bends": 61
+    },
+    {
+      "attempt": 746,
+      "crossings": 4,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 749,
+      "crossings": 8,
+      "length_mm": 472.758,
+      "bends": 60
+    },
+    {
+      "attempt": 750,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 51
+    },
+    {
+      "attempt": 751,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 754,
+      "crossings": 3,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 755,
+      "crossings": 11,
+      "length_mm": 523.558,
+      "bends": 55
+    },
+    {
+      "attempt": 758,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 53
+    },
+    {
+      "attempt": 759,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 760,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 762,
+      "crossings": 5,
+      "length_mm": 435.928,
+      "bends": 56
+    },
+    {
+      "attempt": 763,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 764,
+      "crossings": 8,
+      "length_mm": 470.218,
+      "bends": 50
+    },
+    {
+      "attempt": 765,
+      "crossings": 7,
+      "length_mm": 518.478,
+      "bends": 66
+    },
+    {
+      "attempt": 766,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 767,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 768,
+      "crossings": 4,
+      "length_mm": 467.678,
+      "bends": 52
+    },
+    {
+      "attempt": 769,
+      "crossings": 9,
+      "length_mm": 463.868,
+      "bends": 54
+    },
+    {
+      "attempt": 770,
+      "crossings": 3,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 771,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 772,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 775,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 776,
+      "crossings": 3,
+      "length_mm": 505.778,
+      "bends": 57
+    },
+    {
+      "attempt": 778,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 779,
+      "crossings": 3,
+      "length_mm": 465.138,
+      "bends": 58
+    },
+    {
+      "attempt": 780,
+      "crossings": 5,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 781,
+      "crossings": 7,
+      "length_mm": 515.938,
+      "bends": 62
+    },
+    {
+      "attempt": 782,
+      "crossings": 4,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 783,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 785,
+      "crossings": 8,
+      "length_mm": 579.438,
+      "bends": 60
+    },
+    {
+      "attempt": 787,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 788,
+      "crossings": 9,
+      "length_mm": 500.698,
+      "bends": 53
+    },
+    {
+      "attempt": 789,
+      "crossings": 8,
+      "length_mm": 461.328,
+      "bends": 54
+    },
+    {
+      "attempt": 790,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 791,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 792,
+      "crossings": 9,
+      "length_mm": 454.978,
+      "bends": 48
+    },
+    {
+      "attempt": 794,
+      "crossings": 7,
+      "length_mm": 447.358,
+      "bends": 55
+    },
+    {
+      "attempt": 795,
+      "crossings": 9,
+      "length_mm": 487.998,
+      "bends": 52
+    },
+    {
+      "attempt": 796,
+      "crossings": 3,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 797,
+      "crossings": 13,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 798,
+      "crossings": 4,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 799,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 800,
+      "crossings": 6,
+      "length_mm": 465.138,
+      "bends": 51
+    },
+    {
+      "attempt": 801,
+      "crossings": 4,
+      "length_mm": 435.928,
+      "bends": 53
+    },
+    {
+      "attempt": 802,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 803,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 804,
+      "crossings": 6,
+      "length_mm": 447.358,
+      "bends": 51
+    },
+    {
+      "attempt": 806,
+      "crossings": 8,
+      "length_mm": 465.138,
+      "bends": 49
+    },
+    {
+      "attempt": 807,
+      "crossings": 6,
+      "length_mm": 462.598,
+      "bends": 52
+    },
+    {
+      "attempt": 808,
+      "crossings": 6,
+      "length_mm": 432.118,
+      "bends": 49
+    },
+    {
+      "attempt": 809,
+      "crossings": 4,
+      "length_mm": 467.678,
+      "bends": 55
+    },
+    {
+      "attempt": 810,
+      "crossings": 8,
+      "length_mm": 503.238,
+      "bends": 55
+    },
+    {
+      "attempt": 813,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 55
+    },
+    {
+      "attempt": 814,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 815,
+      "crossings": 8,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 816,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 817,
+      "crossings": 7,
+      "length_mm": 461.328,
+      "bends": 57
+    },
+    {
+      "attempt": 818,
+      "crossings": 7,
+      "length_mm": 509.588,
+      "bends": 60
+    },
+    {
+      "attempt": 819,
+      "crossings": 6,
+      "length_mm": 528.638,
+      "bends": 60
+    },
+    {
+      "attempt": 822,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 823,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 824,
+      "crossings": 7,
+      "length_mm": 444.818,
+      "bends": 50
+    },
+    {
+      "attempt": 825,
+      "crossings": 10,
+      "length_mm": 510.858,
+      "bends": 64
+    },
+    {
+      "attempt": 826,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 828,
+      "crossings": 3,
+      "length_mm": 498.158,
+      "bends": 57
+    },
+    {
+      "attempt": 831,
+      "crossings": 4,
+      "length_mm": 518.478,
+      "bends": 58
+    },
+    {
+      "attempt": 832,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 833,
+      "crossings": 10,
+      "length_mm": 484.188,
+      "bends": 56
+    },
+    {
+      "attempt": 834,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 50
+    },
+    {
+      "attempt": 835,
+      "crossings": 10,
+      "length_mm": 495.618,
+      "bends": 61
+    },
+    {
+      "attempt": 836,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 837,
+      "crossings": 9,
+      "length_mm": 554.038,
+      "bends": 52
+    },
+    {
+      "attempt": 838,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 839,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 840,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 51
+    },
+    {
+      "attempt": 841,
+      "crossings": 5,
+      "length_mm": 465.138,
+      "bends": 60
+    },
+    {
+      "attempt": 842,
+      "crossings": 6,
+      "length_mm": 467.678,
+      "bends": 52
+    },
+    {
+      "attempt": 844,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 845,
+      "crossings": 8,
+      "length_mm": 543.878,
+      "bends": 66
+    },
+    {
+      "attempt": 846,
+      "crossings": 11,
+      "length_mm": 500.698,
+      "bends": 53
+    },
+    {
+      "attempt": 848,
+      "crossings": 7,
+      "length_mm": 505.778,
+      "bends": 54
+    },
+    {
+      "attempt": 850,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 851,
+      "crossings": 3,
+      "length_mm": 510.858,
+      "bends": 55
+    },
+    {
+      "attempt": 852,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 52
+    },
+    {
+      "attempt": 853,
+      "crossings": 10,
+      "length_mm": 538.798,
+      "bends": 60
+    },
+    {
+      "attempt": 854,
+      "crossings": 9,
+      "length_mm": 480.378,
+      "bends": 57
+    },
+    {
+      "attempt": 855,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 856,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 858,
+      "crossings": 11,
+      "length_mm": 521.018,
+      "bends": 54
+    },
+    {
+      "attempt": 859,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 51
+    },
+    {
+      "attempt": 860,
+      "crossings": 5,
+      "length_mm": 429.578,
+      "bends": 49
+    },
+    {
+      "attempt": 861,
+      "crossings": 9,
+      "length_mm": 442.278,
+      "bends": 53
+    },
+    {
+      "attempt": 862,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 866,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 867,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 868,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 870,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 872,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 874,
+      "crossings": 4,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 875,
+      "crossings": 5,
+      "length_mm": 546.418,
+      "bends": 61
+    },
+    {
+      "attempt": 878,
+      "crossings": 3,
+      "length_mm": 454.978,
+      "bends": 56
+    },
+    {
+      "attempt": 879,
+      "crossings": 6,
+      "length_mm": 528.638,
+      "bends": 59
+    },
+    {
+      "attempt": 880,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 881,
+      "crossings": 6,
+      "length_mm": 508.318,
+      "bends": 58
+    },
+    {
+      "attempt": 882,
+      "crossings": 7,
+      "length_mm": 470.218,
+      "bends": 50
+    },
+    {
+      "attempt": 883,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 884,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 886,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 887,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 888,
+      "crossings": 4,
+      "length_mm": 460.058,
+      "bends": 56
+    },
+    {
+      "attempt": 889,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 55
+    },
+    {
+      "attempt": 891,
+      "crossings": 4,
+      "length_mm": 510.858,
+      "bends": 59
+    },
+    {
+      "attempt": 892,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 893,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 58
+    },
+    {
+      "attempt": 894,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 53
+    },
+    {
+      "attempt": 895,
+      "crossings": 3,
+      "length_mm": 465.138,
+      "bends": 58
+    },
+    {
+      "attempt": 896,
+      "crossings": 11,
+      "length_mm": 571.818,
+      "bends": 61
+    },
+    {
+      "attempt": 897,
+      "crossings": 11,
+      "length_mm": 512.128,
+      "bends": 61
+    },
+    {
+      "attempt": 898,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 899,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 900,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 54
+    },
+    {
+      "attempt": 901,
+      "crossings": 7,
+      "length_mm": 528.638,
+      "bends": 61
+    },
+    {
+      "attempt": 902,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 903,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 905,
+      "crossings": 6,
+      "length_mm": 485.458,
+      "bends": 53
+    },
+    {
+      "attempt": 906,
+      "crossings": 3,
+      "length_mm": 434.658,
+      "bends": 53
+    },
+    {
+      "attempt": 907,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 908,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 909,
+      "crossings": 8,
+      "length_mm": 447.358,
+      "bends": 52
+    },
+    {
+      "attempt": 910,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 911,
+      "crossings": 6,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 912,
+      "crossings": 6,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 913,
+      "crossings": 9,
+      "length_mm": 531.178,
+      "bends": 57
+    },
+    {
+      "attempt": 915,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 916,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 917,
+      "crossings": 8,
+      "length_mm": 614.998,
+      "bends": 64
+    },
+    {
+      "attempt": 918,
+      "crossings": 7,
+      "length_mm": 526.098,
+      "bends": 62
+    },
+    {
+      "attempt": 919,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 920,
+      "crossings": 4,
+      "length_mm": 510.858,
+      "bends": 61
+    },
+    {
+      "attempt": 922,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 923,
+      "crossings": 9,
+      "length_mm": 482.918,
+      "bends": 57
+    },
+    {
+      "attempt": 925,
+      "crossings": 6,
+      "length_mm": 427.038,
+      "bends": 53
+    },
+    {
+      "attempt": 926,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 53
+    },
+    {
+      "attempt": 927,
+      "crossings": 7,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 932,
+      "crossings": 4,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 933,
+      "crossings": 11,
+      "length_mm": 495.618,
+      "bends": 49
+    },
+    {
+      "attempt": 934,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 935,
+      "crossings": 11,
+      "length_mm": 536.258,
+      "bends": 55
+    },
+    {
+      "attempt": 936,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 59
+    },
+    {
+      "attempt": 939,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 52
+    },
+    {
+      "attempt": 940,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 941,
+      "crossings": 8,
+      "length_mm": 554.038,
+      "bends": 62
+    },
+    {
+      "attempt": 942,
+      "crossings": 11,
+      "length_mm": 536.258,
+      "bends": 55
+    },
+    {
+      "attempt": 943,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 52
+    },
+    {
+      "attempt": 944,
+      "crossings": 6,
+      "length_mm": 449.898,
+      "bends": 50
+    },
+    {
+      "attempt": 945,
+      "crossings": 8,
+      "length_mm": 486.728,
+      "bends": 53
+    },
+    {
+      "attempt": 946,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 947,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 948,
+      "crossings": 11,
+      "length_mm": 599.758,
+      "bends": 60
+    },
+    {
+      "attempt": 949,
+      "crossings": 5,
+      "length_mm": 626.428,
+      "bends": 61
+    },
+    {
+      "attempt": 950,
+      "crossings": 7,
+      "length_mm": 447.358,
+      "bends": 55
+    },
+    {
+      "attempt": 951,
+      "crossings": 4,
+      "length_mm": 437.198,
+      "bends": 55
+    },
+    {
+      "attempt": 952,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 953,
+      "crossings": 8,
+      "length_mm": 495.618,
+      "bends": 60
+    },
+    {
+      "attempt": 954,
+      "crossings": 3,
+      "length_mm": 513.398,
+      "bends": 59
+    },
+    {
+      "attempt": 955,
+      "crossings": 3,
+      "length_mm": 495.618,
+      "bends": 59
+    },
+    {
+      "attempt": 956,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 957,
+      "crossings": 5,
+      "length_mm": 475.298,
+      "bends": 60
+    },
+    {
+      "attempt": 958,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 959,
+      "crossings": 3,
+      "length_mm": 493.078,
+      "bends": 62
+    },
+    {
+      "attempt": 960,
+      "crossings": 8,
+      "length_mm": 467.678,
+      "bends": 48
+    },
+    {
+      "attempt": 962,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 963,
+      "crossings": 8,
+      "length_mm": 513.398,
+      "bends": 55
+    },
+    {
+      "attempt": 964,
+      "crossings": 6,
+      "length_mm": 460.058,
+      "bends": 52
+    },
+    {
+      "attempt": 966,
+      "crossings": 10,
+      "length_mm": 584.518,
+      "bends": 59
+    },
+    {
+      "attempt": 967,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 968,
+      "crossings": 5,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 969,
+      "crossings": 8,
+      "length_mm": 562.928,
+      "bends": 65
+    },
+    {
+      "attempt": 970,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 973,
+      "crossings": 8,
+      "length_mm": 729.298,
+      "bends": 68
+    },
+    {
+      "attempt": 974,
+      "crossings": 6,
+      "length_mm": 465.138,
+      "bends": 51
+    },
+    {
+      "attempt": 975,
+      "crossings": 13,
+      "length_mm": 500.698,
+      "bends": 52
+    },
+    {
+      "attempt": 976,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 977,
+      "crossings": 6,
+      "length_mm": 432.118,
+      "bends": 53
+    },
+    {
+      "attempt": 978,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 51
+    },
+    {
+      "attempt": 979,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 981,
+      "crossings": 9,
+      "length_mm": 470.218,
+      "bends": 52
+    },
+    {
+      "attempt": 984,
+      "crossings": 9,
+      "length_mm": 510.858,
+      "bends": 58
+    },
+    {
+      "attempt": 985,
+      "crossings": 8,
+      "length_mm": 452.438,
+      "bends": 52
+    },
+    {
+      "attempt": 986,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 51
+    },
+    {
+      "attempt": 987,
+      "crossings": 9,
+      "length_mm": 442.278,
+      "bends": 50
+    },
+    {
+      "attempt": 988,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 990,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 991,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 992,
+      "crossings": 5,
+      "length_mm": 437.198,
+      "bends": 52
+    },
+    {
+      "attempt": 993,
+      "crossings": 10,
+      "length_mm": 477.838,
+      "bends": 60
+    },
+    {
+      "attempt": 994,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 995,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 997,
+      "crossings": 7,
+      "length_mm": 487.998,
+      "bends": 58
+    },
+    {
+      "attempt": 998,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 999,
+      "crossings": 4,
+      "length_mm": 432.118,
+      "bends": 53
+    },
+    {
+      "attempt": 1000,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 1001,
+      "crossings": 7,
+      "length_mm": 508.318,
+      "bends": 60
+    },
+    {
+      "attempt": 1002,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1003,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1004,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1005,
+      "crossings": 5,
+      "length_mm": 482.918,
+      "bends": 57
+    },
+    {
+      "attempt": 1006,
+      "crossings": 3,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 1007,
+      "crossings": 2,
+      "length_mm": 510.858,
+      "bends": 59
+    },
+    {
+      "attempt": 1008,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1010,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1011,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 51
+    },
+    {
+      "attempt": 1012,
+      "crossings": 12,
+      "length_mm": 510.858,
+      "bends": 54
+    },
+    {
+      "attempt": 1013,
+      "crossings": 9,
+      "length_mm": 442.278,
+      "bends": 47
+    },
+    {
+      "attempt": 1014,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 1015,
+      "crossings": 6,
+      "length_mm": 574.358,
+      "bends": 61
+    },
+    {
+      "attempt": 1016,
+      "crossings": 9,
+      "length_mm": 490.538,
+      "bends": 50
+    },
+    {
+      "attempt": 1019,
+      "crossings": 6,
+      "length_mm": 518.478,
+      "bends": 53
+    },
+    {
+      "attempt": 1022,
+      "crossings": 9,
+      "length_mm": 490.538,
+      "bends": 51
+    },
+    {
+      "attempt": 1023,
+      "crossings": 5,
+      "length_mm": 528.638,
+      "bends": 60
+    },
+    {
+      "attempt": 1024,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1025,
+      "crossings": 7,
+      "length_mm": 518.478,
+      "bends": 55
+    },
+    {
+      "attempt": 1026,
+      "crossings": 3,
+      "length_mm": 447.358,
+      "bends": 54
+    },
+    {
+      "attempt": 1027,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1028,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 1029,
+      "crossings": 9,
+      "length_mm": 531.178,
+      "bends": 63
+    },
+    {
+      "attempt": 1030,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 1031,
+      "crossings": 3,
+      "length_mm": 487.998,
+      "bends": 58
+    },
+    {
+      "attempt": 1032,
+      "crossings": 3,
+      "length_mm": 457.518,
+      "bends": 55
+    },
+    {
+      "attempt": 1034,
+      "crossings": 6,
+      "length_mm": 411.798,
+      "bends": 49
+    },
+    {
+      "attempt": 1035,
+      "crossings": 5,
+      "length_mm": 554.038,
+      "bends": 64
+    },
+    {
+      "attempt": 1036,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1037,
+      "crossings": 6,
+      "length_mm": 444.818,
+      "bends": 54
+    },
+    {
+      "attempt": 1039,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1040,
+      "crossings": 8,
+      "length_mm": 467.678,
+      "bends": 49
+    },
+    {
+      "attempt": 1041,
+      "crossings": 8,
+      "length_mm": 571.818,
+      "bends": 61
+    },
+    {
+      "attempt": 1042,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 1043,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 1045,
+      "crossings": 13,
+      "length_mm": 579.438,
+      "bends": 58
+    },
+    {
+      "attempt": 1046,
+      "crossings": 7,
+      "length_mm": 554.038,
+      "bends": 62
+    },
+    {
+      "attempt": 1047,
+      "crossings": 12,
+      "length_mm": 513.398,
+      "bends": 55
+    },
+    {
+      "attempt": 1048,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1049,
+      "crossings": 15,
+      "length_mm": 518.478,
+      "bends": 55
+    },
+    {
+      "attempt": 1051,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1052,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 1053,
+      "crossings": 6,
+      "length_mm": 442.278,
+      "bends": 52
+    },
+    {
+      "attempt": 1054,
+      "crossings": 5,
+      "length_mm": 437.198,
+      "bends": 52
+    },
+    {
+      "attempt": 1055,
+      "crossings": 6,
+      "length_mm": 526.098,
+      "bends": 59
+    },
+    {
+      "attempt": 1056,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 1058,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1060,
+      "crossings": 4,
+      "length_mm": 449.898,
+      "bends": 54
+    },
+    {
+      "attempt": 1061,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 1063,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 1065,
+      "crossings": 8,
+      "length_mm": 432.118,
+      "bends": 51
+    },
+    {
+      "attempt": 1066,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1068,
+      "crossings": 2,
+      "length_mm": 460.058,
+      "bends": 57
+    },
+    {
+      "attempt": 1071,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1072,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1073,
+      "crossings": 5,
+      "length_mm": 495.618,
+      "bends": 53
+    },
+    {
+      "attempt": 1074,
+      "crossings": 3,
+      "length_mm": 510.858,
+      "bends": 55
+    },
+    {
+      "attempt": 1075,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 1076,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1077,
+      "crossings": 8,
+      "length_mm": 456.248,
+      "bends": 56
+    },
+    {
+      "attempt": 1078,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1079,
+      "crossings": 9,
+      "length_mm": 498.158,
+      "bends": 52
+    },
+    {
+      "attempt": 1082,
+      "crossings": 9,
+      "length_mm": 541.338,
+      "bends": 62
+    },
+    {
+      "attempt": 1084,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1085,
+      "crossings": 8,
+      "length_mm": 543.878,
+      "bends": 60
+    },
+    {
+      "attempt": 1086,
+      "crossings": 6,
+      "length_mm": 452.438,
+      "bends": 55
+    },
+    {
+      "attempt": 1088,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 50
+    },
+    {
+      "attempt": 1090,
+      "crossings": 2,
+      "length_mm": 462.598,
+      "bends": 56
+    },
+    {
+      "attempt": 1091,
+      "crossings": 3,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 1092,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1093,
+      "crossings": 12,
+      "length_mm": 538.798,
+      "bends": 57
+    },
+    {
+      "attempt": 1095,
+      "crossings": 7,
+      "length_mm": 475.298,
+      "bends": 57
+    },
+    {
+      "attempt": 1096,
+      "crossings": 3,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 1098,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 1099,
+      "crossings": 4,
+      "length_mm": 515.938,
+      "bends": 56
+    },
+    {
+      "attempt": 1100,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1101,
+      "crossings": 6,
+      "length_mm": 505.778,
+      "bends": 60
+    },
+    {
+      "attempt": 1102,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1103,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1104,
+      "crossings": 8,
+      "length_mm": 500.698,
+      "bends": 52
+    },
+    {
+      "attempt": 1106,
+      "crossings": 5,
+      "length_mm": 543.878,
+      "bends": 61
+    },
+    {
+      "attempt": 1107,
+      "crossings": 11,
+      "length_mm": 538.798,
+      "bends": 63
+    },
+    {
+      "attempt": 1108,
+      "crossings": 3,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1109,
+      "crossings": 10,
+      "length_mm": 503.238,
+      "bends": 62
+    },
+    {
+      "attempt": 1110,
+      "crossings": 7,
+      "length_mm": 449.898,
+      "bends": 51
+    },
+    {
+      "attempt": 1111,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1112,
+      "crossings": 5,
+      "length_mm": 434.658,
+      "bends": 50
+    },
+    {
+      "attempt": 1115,
+      "crossings": 8,
+      "length_mm": 487.998,
+      "bends": 55
+    },
+    {
+      "attempt": 1117,
+      "crossings": 9,
+      "length_mm": 467.678,
+      "bends": 54
+    },
+    {
+      "attempt": 1118,
+      "crossings": 5,
+      "length_mm": 424.498,
+      "bends": 50
+    },
+    {
+      "attempt": 1119,
+      "crossings": 6,
+      "length_mm": 480.378,
+      "bends": 55
+    },
+    {
+      "attempt": 1120,
+      "crossings": 8,
+      "length_mm": 490.538,
+      "bends": 53
+    },
+    {
+      "attempt": 1121,
+      "crossings": 7,
+      "length_mm": 622.618,
+      "bends": 64
+    },
+    {
+      "attempt": 1122,
+      "crossings": 6,
+      "length_mm": 467.678,
+      "bends": 52
+    },
+    {
+      "attempt": 1123,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1125,
+      "crossings": 7,
+      "length_mm": 528.638,
+      "bends": 55
+    },
+    {
+      "attempt": 1126,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 1129,
+      "crossings": 6,
+      "length_mm": 493.078,
+      "bends": 56
+    },
+    {
+      "attempt": 1130,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 1131,
+      "crossings": 5,
+      "length_mm": 462.598,
+      "bends": 55
+    },
+    {
+      "attempt": 1132,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1134,
+      "crossings": 5,
+      "length_mm": 467.678,
+      "bends": 55
+    },
+    {
+      "attempt": 1135,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1137,
+      "crossings": 15,
+      "length_mm": 602.298,
+      "bends": 66
+    },
+    {
+      "attempt": 1138,
+      "crossings": 7,
+      "length_mm": 493.078,
+      "bends": 57
+    },
+    {
+      "attempt": 1139,
+      "crossings": 2,
+      "length_mm": 462.598,
+      "bends": 56
+    },
+    {
+      "attempt": 1140,
+      "crossings": 7,
+      "length_mm": 482.918,
+      "bends": 52
+    },
+    {
+      "attempt": 1142,
+      "crossings": 7,
+      "length_mm": 415.608,
+      "bends": 52
+    },
+    {
+      "attempt": 1144,
+      "crossings": 9,
+      "length_mm": 493.078,
+      "bends": 52
+    },
+    {
+      "attempt": 1146,
+      "crossings": 5,
+      "length_mm": 477.838,
+      "bends": 55
+    },
+    {
+      "attempt": 1147,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1148,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1150,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 1151,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 1152,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 1153,
+      "crossings": 7,
+      "length_mm": 526.098,
+      "bends": 61
+    },
+    {
+      "attempt": 1154,
+      "crossings": 6,
+      "length_mm": 454.978,
+      "bends": 51
+    },
+    {
+      "attempt": 1155,
+      "crossings": 9,
+      "length_mm": 472.758,
+      "bends": 54
+    },
+    {
+      "attempt": 1156,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1157,
+      "crossings": 9,
+      "length_mm": 500.698,
+      "bends": 57
+    },
+    {
+      "attempt": 1159,
+      "crossings": 3,
+      "length_mm": 470.218,
+      "bends": 57
+    },
+    {
+      "attempt": 1160,
+      "crossings": 4,
+      "length_mm": 442.278,
+      "bends": 56
+    },
+    {
+      "attempt": 1161,
+      "crossings": 9,
+      "length_mm": 552.768,
+      "bends": 58
+    },
+    {
+      "attempt": 1163,
+      "crossings": 6,
+      "length_mm": 447.358,
+      "bends": 51
+    },
+    {
+      "attempt": 1164,
+      "crossings": 5,
+      "length_mm": 432.118,
+      "bends": 54
+    },
+    {
+      "attempt": 1165,
+      "crossings": 10,
+      "length_mm": 523.558,
+      "bends": 53
+    },
+    {
+      "attempt": 1167,
+      "crossings": 9,
+      "length_mm": 592.138,
+      "bends": 60
+    },
+    {
+      "attempt": 1168,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1169,
+      "crossings": 8,
+      "length_mm": 546.418,
+      "bends": 58
+    },
+    {
+      "attempt": 1170,
+      "crossings": 4,
+      "length_mm": 444.818,
+      "bends": 55
+    },
+    {
+      "attempt": 1171,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1172,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1173,
+      "crossings": 9,
+      "length_mm": 524.828,
+      "bends": 61
+    },
+    {
+      "attempt": 1174,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1175,
+      "crossings": 3,
+      "length_mm": 444.818,
+      "bends": 53
+    },
+    {
+      "attempt": 1176,
+      "crossings": 5,
+      "length_mm": 454.978,
+      "bends": 56
+    },
+    {
+      "attempt": 1177,
+      "crossings": 10,
+      "length_mm": 490.538,
+      "bends": 62
+    },
+    {
+      "attempt": 1178,
+      "crossings": 3,
+      "length_mm": 515.938,
+      "bends": 63
+    },
+    {
+      "attempt": 1179,
+      "crossings": 5,
+      "length_mm": 487.998,
+      "bends": 54
+    },
+    {
+      "attempt": 1181,
+      "crossings": 10,
+      "length_mm": 508.318,
+      "bends": 56
+    },
+    {
+      "attempt": 1182,
+      "crossings": 14,
+      "length_mm": 548.958,
+      "bends": 64
+    },
+    {
+      "attempt": 1184,
+      "crossings": 3,
+      "length_mm": 526.098,
+      "bends": 58
+    },
+    {
+      "attempt": 1185,
+      "crossings": 9,
+      "length_mm": 490.538,
+      "bends": 58
+    },
+    {
+      "attempt": 1186,
+      "crossings": 11,
+      "length_mm": 523.558,
+      "bends": 55
+    },
+    {
+      "attempt": 1187,
+      "crossings": 9,
+      "length_mm": 437.198,
+      "bends": 52
+    },
+    {
+      "attempt": 1188,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1190,
+      "crossings": 2,
+      "length_mm": 454.978,
+      "bends": 55
+    },
+    {
+      "attempt": 1191,
+      "crossings": 9,
+      "length_mm": 467.678,
+      "bends": 50
+    },
+    {
+      "attempt": 1192,
+      "crossings": 4,
+      "length_mm": 439.738,
+      "bends": 51
+    },
+    {
+      "attempt": 1193,
+      "crossings": 11,
+      "length_mm": 462.598,
+      "bends": 58
+    },
+    {
+      "attempt": 1194,
+      "crossings": 4,
+      "length_mm": 457.518,
+      "bends": 53
+    },
+    {
+      "attempt": 1195,
+      "crossings": 3,
+      "length_mm": 442.278,
+      "bends": 55
+    },
+    {
+      "attempt": 1196,
+      "crossings": 12,
+      "length_mm": 510.858,
+      "bends": 54
+    },
+    {
+      "attempt": 1198,
+      "crossings": 2,
+      "length_mm": 452.438,
+      "bends": 56
+    },
+    {
+      "attempt": 1199,
+      "crossings": 5,
+      "length_mm": 554.038,
+      "bends": 65
+    },
+    {
+      "attempt": 1200,
+      "crossings": 3,
+      "length_mm": 454.978,
+      "bends": 55
+    }
+  ],
+  "limits": "2D reference geometry only. Wire outside diameter, factory copper and stack height still require physical validation."
+}

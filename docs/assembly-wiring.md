@@ -16,8 +16,13 @@ There are twenty separate SVG net views. A
 
 The draft connects **all 20 active assembly nets** using **24 insulated
 jumpers and two short soldered lead bridges**. Their 26 centreline paths total
-approximately 381 mm, excluding service allowance and three-dimensional bends.
+approximately 452 mm, excluding service allowance and three-dimensional bends.
 No normal PCB copper tracks or vias are introduced.
+
+This `assembly-low-crossovers` variant reduces the earlier draft from 23
+crossovers to two while preserving placement and every connection endpoint.
+See [crossover minimization](crossover-minimization.md) for the comparison,
+search limits and spacing checks. The earlier draft remains on `assembly-wiring`.
 
 | KiCad layer | Meaning |
 | --- | --- |
@@ -42,7 +47,7 @@ The two lead bridges are:
 - W24: R3 pin 2, H_R05_C20, to U1 pin 1, H_R05_C19.
 - W26: R5 pin 2, H_R11_C20, to U3 pin 4, H_R11_C19.
 
-The other paths require intact insulation. There are **23 explicitly recorded
+The other paths require intact insulation. There are **two explicitly recorded
 crossings** and no different-net parallel path overlaps. `overpass-list.csv`
 states which wire passes above which, using component-frame coordinates.
 Crossings are not junctions. Physical overpass height and stacking clearance
@@ -65,10 +70,11 @@ preserve manual path changes in the overrides before rerunning it.
 python tools/assembly_views.py
 ```
 
-Paths are generated from a minimum-spanning connection tree for each net,
+Paths retain the original minimum-spanning connection tree for each net,
 then use a quarter-pitch grid to avoid other solder joints and fixed-access
-regions. Header terminations have narrow escape corridors. Used path cells
-are penalized to reduce congestion. These are flexible wire guides, not
+regions. Header terminations have narrow escape corridors. The crossover
+optimizer searches routing orders with a high overpass penalty and checks
+continuous spacing; its selected paths are stored as overrides. These are flexible wire guides, not
 fabrication-precise wire shapes. Suggested cut lengths include an 8 mm service
 allowance, rounded up to 5 mm; trim after fitting the actual board.
 

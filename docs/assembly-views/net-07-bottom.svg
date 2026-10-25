@@ -627,10 +627,10 @@
 <text x="52.08" y="28.220000000000002" text-anchor="middle" font-size="0.8">3</text>
 <circle cx="52.08" cy="25.4" r="0.72" fill="white" stroke="#5e417d" stroke-width="0.28"><title>U3:4 / H_R11_C19</title></circle>
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
-<polyline points="31.760,33.020 31.760,21.590 47.000,21.590 47.000,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W10 Kern GND: J8:7 (H_R14_C27) to R6:2 (H_R09_C21)</title></polyline>
-<text x="47.6" y="20.99" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W10</text>
-<polyline points="47.000,20.320 45.730,20.320 45.730,12.700 44.460,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W11 Kern GND: R6:2 (H_R09_C21) to Q2:1 (H_R06_C22)</title></polyline>
-<text x="46.33" y="12.1" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W11</text>
+<polyline points="31.760,33.020 31.760,31.750 27.950,31.750 27.950,36.830 48.270,36.830 48.270,24.130 50.810,24.130 50.810,21.590 47.000,21.590 47.000,20.320" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W10 Kern GND: J8:7 (H_R14_C27) to R6:2 (H_R09_C21)</title></polyline>
+<text x="48.87" y="23.529999999999998" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W10</text>
+<polyline points="47.000,20.320 47.000,12.700 44.460,12.700" fill="none" stroke="#a36a08" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W11 Kern GND: R6:2 (H_R09_C21) to Q2:1 (H_R06_C22)</title></polyline>
+<text x="47.6" y="12.1" font-size="0.85" fill="#a36a08" paint-order="stroke" stroke="white" stroke-width="0.35">W11</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>

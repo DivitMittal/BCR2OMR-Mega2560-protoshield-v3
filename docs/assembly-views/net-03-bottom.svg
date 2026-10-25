@@ -629,6 +629,8 @@
 <text x="52.08" y="25.68" text-anchor="middle" font-size="0.8">4</text>
 <polyline points="51.940,-6.700 52.080,-6.985 53.350,-6.985 53.350,17.780 62.240,17.780" fill="none" stroke="#176ba0" stroke-width="0.28" stroke-linecap="round" stroke-linejoin="round"><title>W03 /*4: HOST:M_D04 (M_D04) to R4:1 (H_R08_C15)</title></polyline>
 <text x="53.949999999999996" y="-7.585" font-size="0.85" fill="#176ba0" paint-order="stroke" stroke="white" stroke-width="0.35">W03</text>
+<circle cx="53.349999999999994" cy="-0.635" r="0.65" fill="none" stroke="#cb2828" stroke-width="0.14"><title>C01: W03 OVER W02; insulation retained, no junction</title></circle>
+<text x="54.14999999999999" y="0.4650000000000001" font-size="0.85" fill="#b32323" paint-order="stroke" stroke="white" stroke-width="0.35">C01</text>
 <text x="15.799999999999997" y="0.3" font-size="0.85">R01</text>
 <text x="15.799999999999997" y="2.84" font-size="0.85">R02</text>
 <text x="15.799999999999997" y="5.38" font-size="0.85">R03</text>
