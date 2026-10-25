@@ -21,25 +21,27 @@ in {
             ${config.pre-commit.installationScript}
           '';
         };
-        packages = lib.attrsets.attrValues {
-          inherit
-            (pkgs)
-            ### LSPs & Formatters
-            ## Nix
-            nixd
-            alejandra
-            ## Source and structured-file inspection
-            jq
-            ripgrep
-            ## Electronics design: KiCad GUI and kicad-cli (ERC/DRC, plot, export)
-            kicad
-            ## Repository settings as Terraform JSON from Nix
-            terranix
-            opentofu
-            ;
-          ## AI context
-          apm = customLib.mkUvxBin pkgs "apm" "--from apm-cli apm";
-        };
+        packages =
+          lib.attrsets.attrValues {
+            inherit
+              (pkgs)
+              ### LSPs & Formatters
+              ## Nix
+              nixd
+              alejandra
+              ## Source and structured-file inspection
+              jq
+              ripgrep
+              ## Repository settings as Terraform JSON from Nix
+              terranix
+              opentofu
+              ;
+            ## AI context
+            apm = customLib.mkUvxBin pkgs "apm" "--from apm-cli apm";
+          }
+          ## Electronics design: KiCad GUI and kicad-cli (ERC/DRC, plot, export).
+          ## nixpkgs marks KiCad broken on Darwin, so macOS uses a native KiCad 10 install.
+          ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [pkgs.kicad];
       };
     };
   };
