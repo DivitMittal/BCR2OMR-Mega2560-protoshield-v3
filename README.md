@@ -21,6 +21,7 @@
 - [Overview](#overview)
 - [Quick start](#quick-start)
 - [Design status](#design-status)
+- [Assembly plan](#assembly-plan)
 - [Project structure](#project-structure)
 - [Validation](#validation)
 - [Coding agents and MCP](#coding-agents-and-mcp)
@@ -38,12 +39,13 @@ layout for an **Arduino Mega 2560**, alongside a separate reference model of the
 The reference model provides named holes, Mega header coordinates, reserved
 hardware regions, and evidence-tagged connectivity. Python tools generate the
 model, query individual pads, and check its geometry against the circuit's Mega
-template. The repository currently contains hardware design sources and tooling;
-Arduino firmware is not included.
+template. Separate placement and optimized jumper projects provide an editable
+assembly draft without changing the original electrical design. The repository
+contains hardware design sources and tooling; Arduino firmware is not included.
 
 ## Quick start
 
-Install **KiCad 10** and open either project from KiCad's project manager:
+Install **KiCad 10** and open the project you want to inspect from KiCad's project manager:
 
 | Project | Open | Purpose |
 | --- | --- | --- |
@@ -72,8 +74,8 @@ KiCad's Python environment.
 ## Design status
 
 **The substrate, component placement and jumper routing are available for
-review; physical confirmation is still pending.** This is a photographic reconstruction for
-assembly planning. Board registration, concealed holes, drills, and copper
+review; physical confirmation is still pending.** The substrate is a photographic
+reconstruction for assembly planning. Board registration, concealed holes, drills, and copper
 continuity still need checking on the actual shield.
 
 | Reference-model feature | Current inventory |
@@ -99,6 +101,42 @@ unverified. See the [PR integration checks](docs/pr-integration-validation.md).
 <p align="center">
   <a href="docs/assets/protoshield-v3-layout.svg"><img src="docs/assets/protoshield-v3-layout.svg" alt="Annotated KS0005 layout with physical pad IDs and reserved hardware regions" width="900" /></a>
 </p>
+
+## Assembly plan
+
+The merged assembly projects are available on `main`. Start with the
+[mirrored solder-side overview](docs/assembly-views/wiring-bottom.svg), then use
+the [individual net views](docs/assembly-views/net-index.md) and
+[wire list](hardware/assembly-plan/wire-list.csv) to inspect each connection.
+Hole IDs retain their component-side names in every view.
+
+| Assembly feature | Current draft |
+| --- | --- |
+| Add-on components | 16, with 47 leads on distinct modeled holes |
+| Active circuit nets | 20, with no planned opens or cross-net joins |
+| Connections | 24 insulated jumpers and two short lead bridges |
+| Insulated overpasses | 2, reduced from 23 in the original draft |
+| Total wire centreline length | 452.4 mm, excluding service allowance and 3D bends |
+| Minimum checked centreline spacing | 1.027619 mm outside declared joint/overpass regions; 0.8 mm required |
+
+<p align="center">
+  <a href="docs/assembly-views/wiring-bottom.svg"><img src="docs/assembly-views/wiring-bottom.png" alt="Mirrored solder-side assembly draft showing component terminations, jumper paths and two insulated overpasses" width="900" /></a>
+</p>
+
+Open the placement project to edit components, or the wiring project to edit
+the jumper guides. Preserve reproducible edits in
+[`placement-spec.json`](hardware/assembly-plan/placement-spec.json) and
+[`wiring-spec.json`](hardware/assembly-plan/wiring-spec.json) before regenerating.
+The substrate stays locked. User.1/User.2/User.3 contain assembly guides;
+they do not create PCB copper connections. The original paths remain in
+[`crossover-baseline.json`](hardware/assembly-plan/crossover-baseline.json).
+
+Before physical assembly, confirm factory copper continuity, header/grid
+registration, hole sizes, Q2 lead order and forming, wire insulation, overpass
+heights and stack clearance. These drafts are not ready for soldering or
+energizing until those checks are complete. Follow the
+[placement](docs/assembly-placement.md), [wiring](docs/assembly-wiring.md), and
+[crossover](docs/crossover-minimization.md) guides for details.
 
 ## Project structure
 
@@ -137,19 +175,48 @@ Run ERC/DRC from the repository root, with `kicad-cli` on `PATH` and an existing
 kicad-cli sch erc --format json -o .validation/schematic-erc.json "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_sch"
 kicad-cli pcb drc --format json -o .validation/board-drc.json "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pcb"
 kicad-cli pcb drc --format json -o .validation/substrate-drc.json hardware/protoshield-v3/KS0005-reference.kicad_pcb
+kicad-cli pcb drc --format json -o .validation/placement-drc.json hardware/assembly-plan/BCR2OMR-placement.kicad_pcb
+kicad-cli pcb drc --format json -o .validation/wiring-drc.json hardware/assembly-plan/BCR2OMR-wiring.kicad_pcb
 ```
 
 `nix flake check` also runs circuit ERC/DRC and repository hooks. Its KiCad check
 verifies parsing and report generation; existing violations do not fail it.
 
-The [recorded KiCad 10.0.7 validation](docs/protoshield-v3-validation.md) reports
-zero standalone substrate DRC violations and 82 matching Mega contacts. That PCB
-has no circuit nets or routing, so the result validates model consistency rather
-than electrical correctness. The circuit's recorded baseline is separate:
-46 DRC violations and 34 unconnected items.
+The [integration validation on 2026-10-25](docs/pr-integration-validation.md)
+used KiCad 10.0.7 and recorded these **KiCad CLI** results:
+
+| Artifact | Check | Violations | Unconnected items |
+| --- | --- | --- | --- |
+| Original circuit schematic | ERC | 78 | — |
+| Original circuit PCB | DRC | 30 | 34 |
+| Standalone KS0005 reference PCB | DRC | 0 | 0 |
+| Assembly placement PCB | DRC | 209 | 26 |
+| Optimized assembly wiring PCB | DRC | 209 | 26 |
+
+The circuit previously had a recorded baseline of 46 DRC violations and 34
+unconnected items; the original design files remain unchanged. The standalone
+substrate has no circuit nets or routing, so its zero-violation result establishes
+model consistency rather than electrical correctness. Assembly overlays retain
+shared-hole, pad/body and legend findings, while drawing-layer wires leave
+native copper connections unrouted. No assembly DRC pass is claimed.
+
+Independent file-backed `pcbnew` and geometry checks confirm 82 matching Mega
+contacts, 47 unique installed lead holes, no placement collisions, all planned
+net connections and the two-overpass spacing result. Regeneration matched the
+reviewed outputs. These checks do not verify manufactured copper or physical fit.
 
 For regeneration and `pcbnew` geometry checks, follow the commands in the
 [model documentation](docs/protoshield-v3-model.md#reproduction-and-checks).
+Run the assembly checks with KiCad's bundled Python after generating reports:
+
+```powershell
+& '<KiCad bin>/python.exe' tools/validate_assembly_placement.py
+& '<KiCad bin>/python.exe' tools/validate_assembly_wiring.py
+python tools/validate_assembly_crossovers.py
+```
+
+Reproduction instructions in the assembly guides use the committed path
+overrides; rerunning the optimizer is optional.
 
 ## Coding agents and MCP
 
