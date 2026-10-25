@@ -66,4 +66,7 @@ open a public issue for suspected vulnerabilities.
 ## License
 
 By contributing, you agree that your contributions will be licensed under the
-same license as the project (see [`LICENSE`](LICENSE)).
+same license as the project (see [`LICENSE`](LICENSE) and
+[`LICENSE-NOTICE.md`](LICENSE-NOTICE.md)). This is a source-available copyleft
+license with restrictions on AI training and unauthorized AI reading. Retain
+third-party notices and contribute only material you are entitled to license.

@@ -27,6 +27,7 @@
 - [Repository settings](#repository-settings)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
+- [License](#license)
 
 ## Overview
 
@@ -187,3 +188,15 @@ provider lockfile are versioned.
 
 This is a private repository. See [CONTRIBUTING.md](CONTRIBUTING.md) for the
 development workflow and [SECURITY.md](SECURITY.md) for private reporting.
+
+## License
+
+Original project material uses the **BCR2OMR Non-AI Copyleft License 1.0**:
+file-level copyleft with restrictions on AI training and unauthorized AI reading.
+Copyright holders can expressly authorize coding assistants for project tasks;
+that does not authorize model training or dataset reuse.
+
+These are source-available terms, adapted from the NON-AI-MPL template, rather
+than an OSI-approved open-source license. See [LICENSE](LICENSE) for the full
+terms and [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for scope, provenance, and
+third-party exclusions.
