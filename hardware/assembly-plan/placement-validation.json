@@ -1,0 +1,25 @@
+{
+  "status": "conditional physical-assembly draft",
+  "components": 16,
+  "installed_leads": 47,
+  "source_design_unchanged": true,
+  "maximum_pad_to_hole_error_mm": 1.4210854715202004e-14,
+  "component_body_collisions": 0,
+  "fixed_keepout_collisions": 0,
+  "schematic_connectivity_preserved": true,
+  "substrate_locked": true,
+  "native_tracks": 0,
+  "manufactured_copper_verified": false,
+  "ready_for_soldering": false,
+  "native_drc_counts": {
+    "clearance": 8,
+    "pth_inside_courtyard": 72,
+    "solder_mask_bridge": 8,
+    "holes_co_located": 47,
+    "silk_overlap": 3,
+    "silk_over_copper": 71
+  },
+  "native_unconnected_items": 26,
+  "native_drc_interpretation": "Shared substrate/component holes, prototype pads under component bodies, and non-manufactured legend overlays are expected in this assembly view; native DRC is not an assembly certification. Unconnected items remain until copper traces exist, and the planned wires are separate assembly objects.",
+  "unexpected_native_drc_items": []
+}
