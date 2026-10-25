@@ -33,6 +33,9 @@ in {
             ripgrep
             ## Electronics design: KiCad GUI and kicad-cli (ERC/DRC, plot, export)
             kicad
+            ## Repository settings as Terraform JSON from Nix
+            terranix
+            opentofu
             ;
           ## AI context
           apm = customLib.mkUvxBin pkgs "apm" "--from apm-cli apm";
