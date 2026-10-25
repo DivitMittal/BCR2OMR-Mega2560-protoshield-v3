@@ -1,7 +1,12 @@
 {inputs, ...}: let
-  circuitDir = ../. + "/hardware/BCR2OMR Mega2560 Circuit";
-  schematic = circuitDir + "/BCR2OMR Mega2560 Circuit.kicad_sch";
-  board = circuitDir + "/BCR2OMR Mega2560 Circuit.kicad_pcb";
+  # Store path names cannot contain spaces, so the directory is copied under a
+  # sanitized name and the spaced filenames are referenced inside it.
+  circuitDir = builtins.path {
+    name = "bcr2omr-circuit";
+    path = ../. + "/hardware/BCR2OMR Mega2560 Circuit";
+  };
+  schematic = "${circuitDir}/BCR2OMR Mega2560 Circuit.kicad_sch";
+  board = "${circuitDir}/BCR2OMR Mega2560 Circuit.kicad_pcb";
 in {
   imports = [inputs.git-hooks.flakeModule];
 
