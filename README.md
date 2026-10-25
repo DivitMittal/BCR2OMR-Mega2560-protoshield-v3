@@ -49,6 +49,8 @@ Install **KiCad 10** and open either project from KiCad's project manager:
 | --- | --- | --- |
 | BCR2OMR circuit | `hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pro` | Electrical schematic and preliminary circuit PCB |
 | KS0005 reference | `hardware/protoshield-v3/KS0005-reference.kicad_pro` | Standalone substrate geometry and review |
+| Assembly placement | `hardware/assembly-plan/BCR2OMR-placement.kicad_pro` | Conditional component placement draft |
+| Assembly wiring | `hardware/assembly-plan/BCR2OMR-wiring.kicad_pro` | Conditional jumper plan with two insulated overpasses |
 
 Footprints and library tables are included under `hardware/`. Keep their relative
 directory layout intact when copying or opening a project.
@@ -69,8 +71,8 @@ KiCad's Python environment.
 
 ## Design status
 
-**The substrate is ready for review; component placement and jumper routing are
-pending physical confirmation.** This is a photographic reconstruction for
+**The substrate, component placement and jumper routing are available for
+review; physical confirmation is still pending.** This is a photographic reconstruction for
 assembly planning. Board registration, concealed holes, drills, and copper
 continuity still need checking on the actual shield.
 
@@ -87,6 +89,13 @@ Unassigned nets do not prove physical isolation. See the
 [current model and physical-check list](docs/protoshield-v3-model.md) before
 using the reference for component placement or wiring.
 
+The separate [assembly placement](docs/assembly-placement.md) and
+[jumper plan](docs/assembly-wiring.md) preserve the circuit design. The
+[optimized plan](docs/crossover-minimization.md) connects 20 nets with 24
+insulated jumpers and two lead bridges, reducing crossovers from 23 to two.
+These remain conditional drafts, with factory copper and physical clearances
+unverified. See the [PR integration checks](docs/pr-integration-validation.md).
+
 <p align="center">
   <a href="docs/assets/protoshield-v3-layout.svg"><img src="docs/assets/protoshield-v3-layout.svg" alt="Annotated KS0005 layout with physical pad IDs and reserved hardware regions" width="900" /></a>
 </p>
@@ -97,7 +106,8 @@ using the reference for component placement or wiring.
 .
 ├── hardware/
 │   ├── BCR2OMR Mega2560 Circuit/   # Circuit project and local footprints
-│   └── protoshield-v3/            # KS0005 reference PCB, geometry, connectivity
+│   ├── protoshield-v3/            # KS0005 reference PCB, geometry, connectivity
+│   └── assembly-plan/            # Conditional placement and jumper drafts
 ├── tools/                        # Generators, pad queries, validation, MCP audit
 ├── docs/                         # Evidence, model limits, review assets, setup
 ├── flake/                        # Nix dev shell, checks, formatters, action definitions
@@ -171,6 +181,10 @@ separately; `apm install` configures the MCP entry.
 | [Evidence](docs/protoshield-v3-evidence.md) | Selected variant and manufacturer references |
 | [Coordinate map](docs/protoshield-v3-coordinate-map.md) | Pad naming and registration |
 | [Validation](docs/protoshield-v3-validation.md) | Recorded checks and their limits |
+| [Assembly placement](docs/assembly-placement.md) | Component holes, lead forming and placement checks |
+| [Assembly wiring](docs/assembly-wiring.md) | Wire list, solder-side views and assembly conditions |
+| [Crossover minimization](docs/crossover-minimization.md) | Two-overpass variant and continuous spacing checks |
+| [PR integration validation](docs/pr-integration-validation.md) | Checks repeated during integration into main |
 | [Historical audit](docs/protoshield-v3-audit.md) | Earlier model issues and corrections |
 | [Repository policy](docs/kicad-repository-policy.md) | Tracked design sources and ignored KiCad state |
 | [Worktrees](docs/worktrees.md) | Local branch/worktree layout |

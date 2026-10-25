@@ -2,8 +2,7 @@
 
 Open `hardware/assembly-plan/BCR2OMR-wiring.kicad_pro` to work on the wiring
 overlay. The placement-only project remains alongside it, unchanged. The
-`assembly-wiring` branch builds on `assembly-placement`; each has its own
-worktree and draft PR.
+placement and optimized wiring projects are both available on `main`.
 
 Start with the [mirrored solder-side overview](assembly-views/wiring-bottom.svg)
 or [PNG overview](assembly-views/wiring-bottom.png). To inspect one circuit net
@@ -19,10 +18,11 @@ jumpers and two short soldered lead bridges**. Their 26 centreline paths total
 approximately 452 mm, excluding service allowance and three-dimensional bends.
 No normal PCB copper tracks or vias are introduced.
 
-This `assembly-low-crossovers` variant reduces the earlier draft from 23
+This optimized variant reduces the earlier draft from 23
 crossovers to two while preserving placement and every connection endpoint.
 See [crossover minimization](crossover-minimization.md) for the comparison,
-search limits and spacing checks. The earlier draft remains on `assembly-wiring`.
+search limits and spacing checks. The earlier paths are preserved in
+`hardware/assembly-plan/crossover-baseline.json` and the before-optimization views.
 
 | KiCad layer | Meaning |
 | --- | --- |

@@ -1,9 +1,10 @@
 # Jumper crossover minimization
 
-This branch keeps the component placement, all 26 connection endpoint pairs,
+This optimized plan keeps the component placement, all 26 connection endpoint pairs,
 20 circuit nets, two short lead bridges and the locked substrate unchanged.
 Only insulated jumper paths are optimized. The earlier `assembly-wiring` draft
-remains available for comparison; this work lives on `assembly-low-crossovers`.
+remains in `crossover-baseline.json` and the before-optimization views for
+comparison; the optimized wiring project is now available on `main`.
 
 | Metric | Original draft | Optimized draft |
 | --- | --- | --- |
@@ -30,7 +31,7 @@ At C01 both wires belong to separate Arduino circuit nets. At C02 both belong
 to separate Kern circuit nets. Neither crossing joins the isolation domains.
 The insulation and physical overpass height still require checking.
 
-Open `hardware/assembly-plan/BCR2OMR-wiring.kicad_pro` from this worktree to
+Open `hardware/assembly-plan/BCR2OMR-wiring.kicad_pro` to
 inspect the optimized overlay. Use the [solder-side overview](assembly-views/wiring-bottom.svg),
 [original overview](assembly-views/wiring-bottom-before.svg) and
 [individual net views](assembly-views/net-index.md). Red Cxx rings identify
@@ -61,7 +62,7 @@ for flexible wire bends, not a requirement to solder at intermediate holes.
 
 ## Reproduce and validate
 
-Run from this branch's worktree, with KiCad's bundled Python:
+Run from the repository root, with KiCad's bundled Python:
 
 ```powershell
 & '<KiCad bin>/python.exe' tools/optimize_assembly_crossovers.py --attempts 1200 --solutions 3 --seed 17 --spacing-mm 0.8 --crossing-penalty-mm 20
