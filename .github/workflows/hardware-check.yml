@@ -1,0 +1,108 @@
+name: Hardware Check & Release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+    paths:
+      - "hardware/**"
+      - "tools/export-hardware.sh"
+      - ".github/workflows/hardware-check.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "hardware/**"
+      - "tools/export-hardware.sh"
+      - ".github/workflows/hardware-check.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  hardware-check:
+    name: ERC, DRC & Hardware Exports
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run KiCad ERC and DRC reports
+        run: |
+          mkdir -p dist/hardware/reports
+
+          # Capture authoritative JSON reports without failing on known unrouted
+          # circuit baseline violations (matches flake/checks.nix).
+          kicad-cli sch erc \
+            --format json \
+            --output dist/hardware/reports/circuit-erc.json \
+            "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_sch"
+
+          kicad-cli pcb drc \
+            --format json \
+            --output dist/hardware/reports/circuit-drc.json \
+            "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pcb"
+
+          kicad-cli pcb drc \
+            --format json \
+            --output dist/hardware/reports/protoshield-drc.json \
+            "hardware/protoshield-v3/KS0005-reference.kicad_pcb"
+
+          test -s dist/hardware/reports/circuit-erc.json
+          test -s dist/hardware/reports/circuit-drc.json
+          test -s dist/hardware/reports/protoshield-drc.json
+
+      - name: Export fab, BOM, STEP, and render bundle
+        run: |
+          ./tools/export-hardware.sh --out dist/hardware
+
+      - name: Package release archive
+        run: |
+          mkdir -p dist/release
+          tar -czf dist/release/bcr2omr-hardware-bundle.tar.gz -C dist/hardware .
+          cp dist/hardware/bcr2omr-mega2560-circuit/bcr2omr-mega2560-circuit-gerbers.zip dist/release/
+          cp dist/hardware/bcr2omr-mega2560-circuit/bcr2omr-mega2560-circuit-bom.csv dist/release/
+          cp dist/hardware/bcr2omr-mega2560-circuit/bcr2omr-mega2560-circuit-schematic.pdf dist/release/
+          cp dist/hardware/ks0005-protoshield-v3/ks0005-protoshield-v3-gerbers.zip dist/release/
+
+      - name: Upload hardware bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: bcr2omr-hardware-bundle
+          path: |
+            dist/hardware/
+            dist/release/
+          retention-days: 30
+
+  release:
+    name: Publish Hardware Release
+    needs: [hardware-check]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download hardware bundle artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: bcr2omr-hardware-bundle
+          path: dist
+
+      - name: Attach hardware bundle to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/release/bcr2omr-hardware-bundle.tar.gz
+            dist/release/bcr2omr-mega2560-circuit-gerbers.zip
+            dist/release/bcr2omr-mega2560-circuit-bom.csv
+            dist/release/bcr2omr-mega2560-circuit-schematic.pdf
+            dist/release/ks0005-protoshield-v3-gerbers.zip

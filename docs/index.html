@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BCR2OMR Mega2560 — Interactive KiCanvas Viewer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1117;
+      --panel: #171a23;
+      --border: #2a2f3d;
+      --text: #e6e9ef;
+      --muted: #9aa3b2;
+      --accent: #4c8bf5;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .brand span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    button.tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    button.tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .links {
+      display: flex;
+      gap: 0.75rem;
+      font-size: 0.82rem;
+    }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    main {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+    }
+    kicanvas-embed {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+  <script type="module" src="https://kicanvas.org/kicanvas/kicanvas.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>BCR2OMR Mega2560 &amp; KS0005 ProtoShield V3</h1>
+      <span>Interactive KiCad 10 schematic and PCB viewer powered by KiCanvas</span>
+    </div>
+    <nav aria-label="KiCad design views">
+      <button class="tab active" data-target="circuit-sch">Circuit Schematic</button>
+      <button class="tab" data-target="circuit-pcb">Circuit PCB</button>
+      <button class="tab" data-target="protoshield-pcb">KS0005 ProtoShield PCB</button>
+    </nav>
+    <div class="links">
+      <a id="external-link" href="https://kicanvas.org/" target="_blank" rel="noopener">Open on kicanvas.org</a>
+      <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+  </header>
+
+  <main id="viewer-root"></main>
+
+  <script>
+    const REPO = "DivitMittal/BCR2OMR-Mega2560-protoshield-v3";
+    const REF = new URLSearchParams(window.location.search).get("ref") || "main";
+    const IS_LOCAL = ["localhost", "127.0.0.1", ""].includes(window.location.hostname);
+
+    const TARGETS = {
+      "circuit-sch": {
+        path: "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_sch",
+        label: "Circuit Schematic"
+      },
+      "circuit-pcb": {
+        path: "hardware/BCR2OMR Mega2560 Circuit/BCR2OMR Mega2560 Circuit.kicad_pcb",
+        label: "Circuit PCB"
+      },
+      "protoshield-pcb": {
+        path: "hardware/protoshield-v3/KS0005-reference.kicad_pcb",
+        label: "KS0005 ProtoShield PCB"
+      }
+    };
+
+    function encodePath(path) {
+      return path.split("/").map(encodeURIComponent).join("/");
+    }
+
+    function resolveSrc(path) {
+      const encoded = encodePath(path);
+      if (IS_LOCAL) {
+        return `../${encoded}`;
+      }
+      return `https://raw.githubusercontent.com/${REPO}/${REF}/${encoded}`;
+    }
+
+    function renderTarget(key) {
+      const target = TARGETS[key] || TARGETS["circuit-sch"];
+      const root = document.getElementById("viewer-root");
+      const src = resolveSrc(target.path);
+
+      root.innerHTML = "";
+      const embed = document.createElement("kicanvas-embed");
+      embed.setAttribute("src", src);
+      embed.setAttribute("controls", "full");
+      embed.setAttribute("theme", "kicad");
+      root.appendChild(embed);
+
+      const githubBlob = `https://github.com/${REPO}/blob/${REF}/${encodePath(target.path)}`;
+      document.getElementById("external-link").href = `https://kicanvas.org/?github=${encodeURIComponent(githubBlob)}`;
+
+      document.querySelectorAll("button.tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.target === key);
+      });
+    }
+
+    document.querySelectorAll("button.tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.target;
+        const url = new URL(window.location.href);
+        url.searchParams.set("view", key);
+        window.history.replaceState({}, "", url);
+        renderTarget(key);
+      });
+    });
+
+    const initialView = new URLSearchParams(window.location.search).get("view") || "circuit-sch";
+    renderTarget(initialView);
+  </script>
+</body>
+</html>

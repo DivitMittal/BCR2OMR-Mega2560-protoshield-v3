@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/actions/workflows/flake-check.yml"><img src="https://img.shields.io/github/actions/workflow/status/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/flake-check.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=Flake%20check" alt="Flake check workflow status" /></a>
+  <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/actions/workflows/hardware-check.yml"><img src="https://img.shields.io/github/actions/workflow/status/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/hardware-check.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=Hardware%20check" alt="Hardware check workflow status" /></a>
   <a href="https://github.com/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/actions/workflows/flake-lock-update.yml"><img src="https://img.shields.io/github/actions/workflow/status/DivitMittal/BCR2OMR-Mega2560-protoshield-v3/flake-lock-update.yml?branch=main&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;label=Flake%20lock%20update" alt="Flake lock update workflow status" /></a>
 </p>
 
@@ -24,11 +25,13 @@
 ## Contents
 
 - [Overview](#overview)
+- [Interactive viewer](#interactive-viewer)
 - [Quick start](#quick-start)
 - [Design status](#design-status)
 - [Assembly plan](#assembly-plan)
 - [Project structure](#project-structure)
 - [Validation](#validation)
+- [Hackaday.io](#hackadayio)
 - [Coding agents and MCP](#coding-agents-and-mcp)
 - [Repository settings](#repository-settings)
 - [Documentation](#documentation)
@@ -47,6 +50,22 @@ model, query individual pads, and check its geometry against the circuit's Mega
 template. Separate placement and optimized jumper projects provide an editable
 assembly draft without changing the original electrical design. The repository
 contains hardware design sources and tooling; Arduino firmware is not included.
+
+## Interactive viewer
+
+Inspect the KiCad 10 schematic and PCBs directly in the browser using the lightweight [KiCanvas viewer (`docs/index.html`)](docs/index.html) (or serve the repo root locally with `python3 -m http.server` and open `http://localhost:8000/docs/`):
+
+- **BCR2OMR Mega2560 Circuit Schematic**: [Open in KiCanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FDivitMittal%2FBCR2OMR-Mega2560-protoshield-v3%2Fblob%2Fmain%2Fhardware%2FBCR2OMR%2520Mega2560%2520Circuit%2FBCR2OMR%2520Mega2560%2520Circuit.kicad_sch)
+- **BCR2OMR Mega2560 Circuit PCB**: [Open in KiCanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FDivitMittal%2FBCR2OMR-Mega2560-protoshield-v3%2Fblob%2Fmain%2Fhardware%2FBCR2OMR%2520Mega2560%2520Circuit%2FBCR2OMR%2520Mega2560%2520Circuit.kicad_pcb)
+- **KS0005 ProtoShield V3 Reference PCB**: [Open in KiCanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FDivitMittal%2FBCR2OMR-Mega2560-protoshield-v3%2Fblob%2Fmain%2Fhardware%2Fprotoshield-v3%2FKS0005-reference.kicad_pcb)
+
+To generate fabrication and render bundles locally (Gerbers + Excellon drills `.zip`, pick-and-place CSV, CSV BOM, schematic PDF, 3D STEP, and 3D PNG renders), run:
+
+```sh
+./tools/export-hardware.sh
+```
+
+The script uses local `kicad-cli` when available and automatically falls back to the `kicad/kicad:10.0` Docker image. Tagged releases (`v*`) automatically publish the full bundle via [`.github/workflows/hardware-check.yml`](.github/workflows/hardware-check.yml).
 
 ## Quick start
 
@@ -222,6 +241,16 @@ python tools/validate_assembly_crossovers.py
 
 Reproduction instructions in the assembly guides use the committed path
 overrides; rerunning the optimizer is optional.
+
+## Hackaday.io
+
+This repository is structured for publishing and maintaining a companion **Hackaday.io** project page:
+
+- **One-line pitch**: Reproducible KiCad 10 circuit design and KS0005 ProtoShield V3 assembly reference for the BCR2OMR Arduino Mega 2560 hardware interface.
+- **Interactive schematics & PCBs**: Embed or link [docs/index.html](docs/index.html) (KiCanvas) so builders can inspect nets, footprints, and protoboard coordinates without installing KiCad.
+- **Downloadable build files**: Attach the versioned `bcr2omr-hardware-bundle.tar.gz`, Gerber `.zip` archives, CSV BOM, and schematic PDF generated on each `v*` GitHub Release.
+- **Build log assets**: High-resolution renders (`docs/assets/protoshield-v3-top.png`, `docs/assembly-views/wiring-bottom.png`) and the [crossover minimization guide](docs/crossover-minimization.md) document the 23-to-2 jumper overpass reduction.
+- **License note**: Highlight the [BCR2OMR Non-AI Copyleft License 1.0](LICENSE) (source-available, non-OSI) on the Hackaday.io project page.
 
 ## Coding agents and MCP
 
